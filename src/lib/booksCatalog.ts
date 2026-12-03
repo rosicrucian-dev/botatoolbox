@@ -7,7 +7,7 @@
 
 import { z } from 'zod'
 
-import { BOOK_FILES, PDF_BASE_URL } from './books'
+import { BOOK_FILES, PDF_BASE_URL, TITLE_QUALIFIERS } from './books'
 import snapshot from './books-catalog.json'
 
 const CatalogBookSchema = z.object({
@@ -36,8 +36,10 @@ export const books: ReadonlyArray<ListedBook> = BOOK_FILES.map((file) => {
       `src/lib/books.ts lists ${file}, which src/lib/books-catalog.json lacks: run npm run sync:books`,
     )
   }
+  const qualifier = TITLE_QUALIFIERS[file]
   return {
     ...entry,
+    title: qualifier ? `${entry.title} • ${qualifier}` : entry.title,
     screenUrl: PDF_BASE_URL + entry.pdfs.screen,
     printUrl: PDF_BASE_URL + entry.pdfs.print,
   }

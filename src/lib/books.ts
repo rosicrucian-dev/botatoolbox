@@ -33,5 +33,14 @@ export const BOOK_FILES: ReadonlyArray<string> = [
   'true-and-invisible-rosicrucian-order-1927',
 ]
 
+/** A word after a book's title on the list, `title • word`, where the
+ *  title alone would pass for another book: Case's 1927 first edition of
+ *  The True and Invisible Rosicrucian Order is a different text from the
+ *  enlarged editions that kept its name. Toolbox's own: the catalog's
+ *  title stays the book's title (it is set on the PDF's title page). */
+export const TITLE_QUALIFIERS: Readonly<Record<string, string>> = {
+  'true-and-invisible-rosicrucian-order-1927': 'Original Edition',
+}
+
 export const PDF_BASE_URL = 'https://pdf.rosicrucian.dev/'
 export const BOOKS_CATALOG_URL = `${PDF_BASE_URL}catalog.json`

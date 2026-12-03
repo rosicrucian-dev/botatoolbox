@@ -165,7 +165,11 @@ published books toolbox shows and in what order, the site's own choice as
 rosicrucian.dev's and the Hermetic Order of Aquarius's lists are theirs.
 What each book is (its title and author) is that repository's
 catalog, snapshotted into `src/lib/books-catalog.json` by
-`npm run sync:books` and committed, so a build never needs the network;
+`npm run sync:books` and committed, so a build never needs the network.
+Where a title alone would pass for another book, `TITLE_QUALIFIERS` in
+`books.ts` adds a word after it on the list (`The True and Invisible
+Rosicrucian Order • Original Edition`); the catalog's title is left as the
+book's, since the PDF's title page is set from it.
 `src/lib/booksCatalog.ts` fails the build when the list names a book the
 snapshot lacks. Not ported as text pages: reading a book in the browser
 is the Hermetic Order of Aquarius's, which has the reader for it.
