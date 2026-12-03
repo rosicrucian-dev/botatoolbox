@@ -345,6 +345,16 @@ What a crawler is told, and where each part is decided (25 November
   description to the card a shared link shows, and names the site's
   image for it (`OG_IMAGES`): a page's own `openGraph` replaces the
   inherited one whole, image included.
+- **Breadcrumbs as structured data** (3 December 2026). `SetBreadcrumbs`
+  renders the page's trail as a schema.org `BreadcrumbList` in the
+  page's own HTML, so a result reads "botatoolbox.org › Tarot › The
+  Emperor". The visible trail is drawn by the Header from context after
+  an effect, which the export never runs, so without this the HTML had
+  no trail at all. Both come from one `useTrail` (Home, the derived
+  group crumb, the page's items), and a trail of Home alone emits
+  nothing. A page whose content waits on a `Suspense` boundary renders
+  `SetBreadcrumbs` outside it (the Gematria views), or the export
+  carries only the fallback.
 - **Redirect stubs** carry no canonical; they redirect (above), and a
   stub never points at another stub.
 - **The sitemap** (`src/app/sitemap.ts`) lists each address with its

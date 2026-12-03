@@ -12,9 +12,10 @@ import {
   useState,
 } from 'react'
 
+import { useLocale } from '@/components/locale/LocaleProvider'
 import { useLocalizedTitle, useNavData } from '@/components/nav/NavProvider'
 import { useT } from '@/content/messages/useT'
-import { stripLocale } from '@/lib/locales'
+import { localeHref, stripLocale, type Locale } from '@/lib/locales'
 
 // Breadcrumb trail for the top bar, ported from the Compass template and
 // adapted to the toolbox's shared Header. A page declares its trail by
@@ -66,7 +67,43 @@ export function SetBreadcrumbs({ items }: { items: Array<Crumb> }) {
   useEffect(() => {
     setEntry({ path: pathname, items: stableItems })
   }, [pathname, stableItems, setEntry])
-  return null
+  return <BreadcrumbJsonLd items={stableItems} />
+}
+
+const SITE = 'https://botatoolbox.org'
+
+// THE TRAIL FOR SEARCH ENGINES (3 December 2026), as schema.org
+// BreadcrumbList, so a result reads "botatoolbox.org › Tarot › The
+// Emperor" rather than a bare address. Rendered here, in the page's own
+// HTML, because the visible trail is not: the Header draws it from
+// context after an effect, which the static export never runs. The same
+// `useTrail` builds both, so the two cannot disagree. A page whose trail
+// is Home alone gets none: one crumb is no trail.
+function BreadcrumbJsonLd({ items }: { items: Array<Crumb> }) {
+  const { trail, locale, path } = useTrail(items)
+  const crumbs = trail.filter((c) => !c.muted)
+  if (crumbs.length < 2) return null
+  const url = (href: string) =>
+    SITE + localeHref(locale, href.endsWith('/') ? href : `${href}/`)
+  const list = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: c.label,
+      // The leaf is this page; its crumb carries no href.
+      item: url(i === crumbs.length - 1 ? path : (c.href ?? path)),
+    })),
+  }
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(list).replace(/</g, '\\u003c'),
+      }}
+    />
+  )
 }
 
 /** The live trail for the current route, or [] if the page set none. */
@@ -165,9 +202,7 @@ function Crumb({
   )
 }
 
-// Renders "Home / <Group> / …items". Home links to /; the group crumb links
-// to that group's landing page (dropped when we're already on it — the group
-// page's own leaf comes through `items`).
+// Renders the trail (`useTrail`) in the Header.
 //
 // Sizing is pure CSS — the full trail shows whenever it fits, with NO
 // measurement. Every ancestor crumb is shrink-0 (kept intact, since home /
@@ -175,8 +210,20 @@ function Crumb({
 // and ellipsis ("The Fo…") when the bar is too narrow. So it only ever
 // truncates when there genuinely isn't room, and it's always the far-right
 // detail that gives way (which is also the page's <h1>).
-export function BreadcrumbTrail({ items }: { items: Array<Crumb> }) {
+/**
+ * "Home / <Group> / …items" for the current route, labels localized,
+ * with the route's locale and its unprefixed path (trailing slash
+ * included). Home links to /; the group crumb links to that group's
+ * landing page (dropped when we're already on it — the group page's own
+ * leaf comes through `items`).
+ */
+function useTrail(items: Array<Crumb>): {
+  trail: Array<Crumb>
+  locale: Locale
+  path: string
+} {
   const pathname = usePathname()
+  const locale = useLocale()
   const { t } = useT()
   const nav = useNavData()
   const localizedTitle = useLocalizedTitle()
@@ -194,7 +241,11 @@ export function BreadcrumbTrail({ items }: { items: Array<Crumb> }) {
   // Under /de/ the pathname carries a locale prefix that nav hrefs never
   // have — strip it before any comparison (the crumb hrefs stay in
   // unprefixed English form; the locale-aware Link re-adds the prefix).
-  const { path } = stripLocale(pathname)
+  // English is built under /en/ and served from the root (hoist-en.ts),
+  // so the static render sees /en/ where a browser sees none: strip that
+  // too, or the exported trail would differ from the live one.
+  const stripped = stripLocale(pathname).path
+  const path = stripped.replace(/^\/en(?=\/|$)/, '') || '/'
   // trailingSlash: true means usePathname() returns "/devices/", so compare
   // against the group href with any trailing slash stripped (but keep "/").
   const normalized = path.replace(/(.)\/$/, '$1')
@@ -221,7 +272,11 @@ export function BreadcrumbTrail({ items }: { items: Array<Crumb> }) {
           : []),
         ...localizedItems,
       ]
+  return { trail, locale, path: normalized === '/' ? '/' : `${normalized}/` }
+}
 
+export function BreadcrumbTrail({ items }: { items: Array<Crumb> }) {
+  const { trail } = useTrail(items)
   return (
     <nav
       aria-label="Breadcrumb"

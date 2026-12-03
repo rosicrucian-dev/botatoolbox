@@ -20,24 +20,28 @@ const tool = toolFor('/gematria')
 
 export default function GematriaWordsPage() {
   return (
-    <Suspense
-      fallback={
-        <ToolLayout
-          title={tool.title}
-          tabs={tool.tabs}
-          active="/gematria/dictionary"
-        >
-          {null}
-        </ToolLayout>
-      }
-    >
+    <>
+      {/* Outside the Suspense boundary, so the exported HTML carries
+          the trail (structured data) and not just the fallback. */}
       <SetBreadcrumbs
         items={[
           { label: 'Gematria', href: '/gematria' },
           { label: 'Dictionary' },
         ]}
       />
-      <NumberDictionaryClient />
-    </Suspense>
+      <Suspense
+        fallback={
+          <ToolLayout
+            title={tool.title}
+            tabs={tool.tabs}
+            active="/gematria/dictionary"
+          >
+            {null}
+          </ToolLayout>
+        }
+      >
+        <NumberDictionaryClient />
+      </Suspense>
+    </>
   )
 }

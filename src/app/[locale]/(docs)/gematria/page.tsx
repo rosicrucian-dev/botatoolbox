@@ -37,15 +37,19 @@ export default async function Gematria({
 }) {
   const locale = toLocale((await params).locale)
   return (
-    <Suspense
-      fallback={
-        <ToolLayout title={tool.title} tabs={tool.tabs} active="/gematria">
-          {null}
-        </ToolLayout>
-      }
-    >
+    <>
+      {/* Outside the Suspense boundary, so the exported HTML carries
+          the trail (structured data) and not just the fallback. */}
       <SetBreadcrumbs items={[{ label: 'Gematria' }]} />
-      <GematriaClient cardByGlyph={cardByGlyph(locale)} />
-    </Suspense>
+      <Suspense
+        fallback={
+          <ToolLayout title={tool.title} tabs={tool.tabs} active="/gematria">
+            {null}
+          </ToolLayout>
+        }
+      >
+        <GematriaClient cardByGlyph={cardByGlyph(locale)} />
+      </Suspense>
+    </>
   )
 }
