@@ -1,0 +1,36 @@
+// THE BOOKS TOOLBOX LISTS (2 December 2026), at /books, a Library row.
+//
+// The books are Rosicrucian Developers' own editions: public-domain texts
+// kept as Markdown in the books repository
+// (github.com/rosicrucian-dev/books) and set by its release workflow as
+// two PDFs each, one for screens (a 6 × 8.5in page) and one for printing
+// (US Letter), published to pdf.rosicrucian.dev on every push there.
+// Nothing of a book is stored here: the PDFs stay on that host, and what
+// each book IS (its title and author) is the repository's catalog,
+// snapshotted into ./books-catalog.json by `npm run sync:books`.
+//
+// THIS LIST IS THE ONE THING EDITED BY HAND: which of the published books
+// toolbox shows, and in what order. It is the site's own choice, as
+// rosicrucian.dev's (../website, src/lib/books.ts) and the Hermetic Order
+// of Aquarius's (src/data/books.json) are theirs; it began as a copy of
+// rosicrucian.dev's seven. To add a book: publish it in the books
+// repository (its publication.json), add its print PDF's name here, then
+// `npm run sync:books`.
+//
+// Dependency-free (pure literals): scripts/sync-books.ts imports it under
+// plain node.
+
+/** Each book by its print PDF's name, without `.pdf`: the work, and the
+ *  edition where the work has more than one (the repository's rule). */
+export const BOOK_FILES: ReadonlyArray<string> = [
+  'chaldean-oracles-1895-westcott',
+  'cloud-upon-the-sanctuary-1909-de-steiger',
+  'confessio-fraternitatis-1887-vaughan-waite',
+  'fama-fraternitatis-1887-vaughan-waite',
+  'kybalion-1908',
+  'oracle-of-tarot',
+  'school-of-ageless-wisdom',
+]
+
+export const PDF_BASE_URL = 'https://pdf.rosicrucian.dev/'
+export const BOOKS_CATALOG_URL = `${PDF_BASE_URL}catalog.json`

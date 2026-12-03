@@ -1,0 +1,6 @@
+[submodule "content/data"]
+	path = content/data
+	url = https://github.com/rosicrucian-dev/data.git
+[submodule "content/recordings"]
+	path = content/recordings
+	url = https://github.com/rosicrucian-dev/recordings.git

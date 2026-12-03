@@ -1,0 +1,74 @@
+{
+  "books": [
+    {
+      "work": "chaldean-oracles",
+      "edition": "1895-westcott",
+      "title": "The Chaldæan Oracles of Zoroaster",
+      "author": "Collectanea Hermetica, Volume VI",
+      "pdfs": {
+        "print": "chaldean-oracles-1895-westcott.pdf",
+        "screen": "chaldean-oracles-1895-westcott-screen.pdf"
+      }
+    },
+    {
+      "work": "cloud-upon-the-sanctuary",
+      "edition": "1909-de-steiger",
+      "title": "The Cloud upon the Sanctuary",
+      "author": "Karl von Eckartshausen",
+      "pdfs": {
+        "print": "cloud-upon-the-sanctuary-1909-de-steiger.pdf",
+        "screen": "cloud-upon-the-sanctuary-1909-de-steiger-screen.pdf"
+      }
+    },
+    {
+      "work": "confessio-fraternitatis",
+      "edition": "1887-vaughan-waite",
+      "title": "Confessio Fraternitatis",
+      "author": "Rosicrucian Manifestos",
+      "pdfs": {
+        "print": "confessio-fraternitatis-1887-vaughan-waite.pdf",
+        "screen": "confessio-fraternitatis-1887-vaughan-waite-screen.pdf"
+      }
+    },
+    {
+      "work": "fama-fraternitatis",
+      "edition": "1887-vaughan-waite",
+      "title": "Fama Fraternitatis",
+      "author": "Rosicrucian Manifestos",
+      "pdfs": {
+        "print": "fama-fraternitatis-1887-vaughan-waite.pdf",
+        "screen": "fama-fraternitatis-1887-vaughan-waite-screen.pdf"
+      }
+    },
+    {
+      "work": "kybalion",
+      "edition": "1908",
+      "title": "The Kybalion",
+      "author": "Three Initiates",
+      "pdfs": {
+        "print": "kybalion-1908.pdf",
+        "screen": "kybalion-1908-screen.pdf"
+      }
+    },
+    {
+      "work": "oracle-of-tarot",
+      "edition": "typescript",
+      "title": "The Oracle of Tarot",
+      "author": "Paul Foster Case",
+      "pdfs": {
+        "print": "oracle-of-tarot.pdf",
+        "screen": "oracle-of-tarot-screen.pdf"
+      }
+    },
+    {
+      "work": "school-of-ageless-wisdom",
+      "edition": "typescript",
+      "title": "The School of Ageless Wisdom",
+      "author": "Paul Foster Case",
+      "pdfs": {
+        "print": "school-of-ageless-wisdom.pdf",
+        "screen": "school-of-ageless-wisdom-screen.pdf"
+      }
+    }
+  ]
+}
