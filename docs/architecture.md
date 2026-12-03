@@ -29,16 +29,16 @@ of the code it describes; the data layer has its own guide at
 `src/components/` is split by area so a newcomer can find the neighbours of
 any file:
 
-| Folder                                                                  | Holds                                                                                                                    |
-| ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| `layout/`                                                               | The app shell: `Layout`, `Header`, `Footer`, `Logo`, page headings and toolbars, gates, the service-worker registration. |
-| `ui/`                                                                   | Generic primitives: `Prose`, `Tabs`, `TextLink`, lists, patterns, `ErrorFallback`, `InlineCombobox`.                     |
-| `nav/`                                                                  | Sidebar and mobile navigation, `NavProvider`, breadcrumbs, prev/next links and gestures, home-page cards and pins.       |
-| `locale/`                                                               | `LocaleLink` (every internal link), `LocaleProvider`, the language switcher.                                             |
-| `search/`                                                               | The two search dialogs and their shared `SearchDialogShell`.                                                             |
-| `player/`                                                               | `SlidePlayer`, `TranscriptPlayer`, the recording player and their controls.                                              |
-| `gematria/` `tarot/` `astrology/` `cube/` `tree/` `keyboard/` `tattva/` | Feature widgets for one domain each.                                                                                     |
-| `catalyst/`                                                             | Vendored Tailwind Catalyst; see its README.                                                                              |
+| Folder                                                                                  | Holds                                                                                                                    |
+| --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| `layout/`                                                                               | The app shell: `Layout`, `Header`, `Footer`, `Logo`, page headings and toolbars, gates, the service-worker registration. |
+| `ui/`                                                                                   | Generic primitives: `Prose`, `Tabs`, `TextLink`, lists, patterns, `ErrorFallback`, `InlineCombobox`.                     |
+| `nav/`                                                                                  | Sidebar and mobile navigation, `NavProvider`, breadcrumbs, prev/next links and gestures, home-page cards and pins.       |
+| `locale/`                                                                               | `LocaleLink` (every internal link), `LocaleProvider`, the language switcher.                                             |
+| `search/`                                                                               | The two search dialogs and their shared `SearchDialogShell`.                                                             |
+| `player/`                                                                               | `SlidePlayer`, `TranscriptPlayer`, the recording player and their controls.                                              |
+| `gematria/` `tarot/` `astrology/` `cube/` `tree/` `keyboard/` `tattva/` `memorization/` | Feature widgets for one domain each.                                                                                     |
+| `catalyst/`                                                                             | Vendored Tailwind Catalyst; see its README.                                                                              |
 
 `src/lib/` keeps most modules at its root, with three groupings:
 `hooks/` (every `useX` hook), `stores/` (persisted preferences, all built
@@ -106,7 +106,9 @@ with `dynamicParams = false`, so only real locales build.
 - `(docs)` wraps pages in the navigation chrome (`NavProvider` + `Layout`)
   and has its own `error.tsx`.
 - `(player)` is chrome-free for full-screen experiences. Every `/play`,
-  `/expand`, and `/focus` route lives here, plus the quiz player.
+  `/expand`, and `/focus` route lives here. The quizzes do not: a quiz is
+  gone over at the reader's pace with a field to type in, not a
+  meditation, so it is a `(docs)` page (see Practice below).
 
 ### Page conventions
 
@@ -168,18 +170,51 @@ catalog, snapshotted into `src/lib/books-catalog.json` by
 snapshot lacks. Not ported as text pages: reading a book in the browser
 is the Hermetic Order of Aquarius's, which has the reader for it.
 
-**Practice** (25 November 2026) is two rows, each an index: Meditations
-and the Words of Power. The meditations were a sidebar group with a row
-each; `/meditations` lists them now, from `src/lib/meditations.ts`, which
-is also what puts them in the sitemap and the search index, with an
-integrity check that each is a real page. Two of the three stay at
+**Practice** (25 November 2026) is three rows, each an index:
+Meditations, Memorization and the Words of Power, alphabetical. The
+meditations were a sidebar group with a row each; `/meditations` lists
+them now, from `src/lib/meditations.ts`, which is also what puts them in
+the sitemap and the search index, with an integrity check that each is a
+real page. Two of the three stay at
 `/healing/planets` and `/healing/signs`, because that is what the
 practice is called, so those pages name `Practice` and `Meditations` in
 their own breadcrumbs: `/healing/` belongs to no nav row for the trail
 to derive a group from. The Words of Power came over from Reference. An
 earlier Practice group (the Quiz and the Words of Power) was retired on
-10 November 2026, which is why `/practice/quiz` and
-`/practice/words-of-power` are stubs under a group that exists.
+10 November 2026, which is why `/practice/quiz` (a stub to
+`/memorization` since 2 December 2026) and `/practice/words-of-power` are
+stubs under a group that exists.
+
+**Memorization** (2 December 2026) is the practices that build memory,
+a section per kind on `/memorization`; the one kind so far is the
+**Quizzes**, listed straight onto that page with no heading of their own
+while they are alone; a "Quizzes" heading goes back when flash cards come
+to stand beside them (at `/memorization/flashcards/…`).
+The quizzes are grouped as `/correspondences` groups the tables — the
+same `TABLE_GROUPS` headings and table order from `src/lib/tables.ts`,
+each table a subheading (its slug is the block's id) over a row per
+quiz — and a row opens `/memorization/quizzes/<table>/<quiz>/` with the
+first card dealt. They were retired here on 10 November 2026 because the
+Hermetic Order of Aquarius carried them; that site has since switched
+its Reference section off, so they came back, ported from its
+`src/lib/study/quizzes.ts`. `src/lib/quizzes.ts` builds them, **from each
+table's own data through the same accessors its page reads**, so a row
+fixed in `content/data/` fixes its quiz; every table must have a builder
+there (the build fails otherwise). Each card shows the table's FIRST
+column — the Key, the minor card, the letter (named under the glyph,
+but for the Name quiz), the symbol (the tattva drawn, for the Five
+Phases), the name for the Qabalah tables, the number — and the quiz that
+asks for that column's own name shows it alone. The player
+(`QuizClient.tsx`, beside the route) shuffles the round, brings a missed
+or shown card back three cards later, shows the verdict BESIDE the Next
+button so nothing jumps between cards, and scores and saves nothing.
+The addresses are `src/lib/memorization.ts`, dependency-free so the
+quiet "Quiz yourself on this table →" at the foot of each table's page
+(`TableQuizLink`) can link to `/memorization#<table>`. The quiz pages
+are `noindex` and are kept out of the sitemap and the search index:
+their cards are dealt in the browser, so the exported HTML holds only a
+heading. `test/quizzes.test.ts` holds the quiz set, the first-column
+rule and the foot links.
 
 **Tools** (`src/lib/tools.ts`) is one sidebar row per tool, and a tool's
 href IS one of its views: `/gematria` is the calculator, `/astrology` is
@@ -210,8 +245,8 @@ became Sephiroth, Three Veils and Four Worlds; Chakras folded into the
 Seven Forces, Tattvas and Elements into the Five Phases — each leaving a
 `MovedTo` stub. What does NOT match is the chrome and the tools: these
 tables are built from Catalyst and that site's from its own, the
-players and the focus views are this site's, and the quizzes are that
-site's. `src/components/ui/DataTable.tsx` is the one table component,
+players and the focus views are this site's, and the quizzes, which
+were that site's, are this site's again (Memorization, under Practice). `src/components/ui/DataTable.tsx` is the one table component,
 and takes the `head`/`rows` shape that site's does for exactly that
 reason. `src/lib/tables.ts` with the strings staying in the message catalog under the
 `nav.<href>.title` keys they always had. A table has no nav row, so that
@@ -249,6 +284,7 @@ to `/correspondences/phases` and not through `/correspondences/tattvas`:
 | `/correspondences/tattvas`, `/correspondences/elements`               | `/correspondences/phases`       |
 | `/files/lesser-ritual-of-the-pentagram`, `/files/tarot-back`          | `/archive`                      |
 | `/community`                                                          | `/about`                        |
+| `/practice/quiz`                                                      | `/memorization`                 |
 
 `/tarot/major-arcana` listed the 22 Keys as text beside a
 `/tarot/tableau` that drew them; one of the two had to be the index, and
@@ -296,7 +332,9 @@ What a crawler is told, and where each part is decided (25 November
 - **`noindex`** is set in two layouts: `[locale]/layout.tsx` for an
   unreleased locale, and `(player)/layout.tsx` for every `/play`,
   `/expand` and `/focus` page, which are views of a docs page and have
-  no text of their own in the HTML.
+  no text of their own in the HTML. The quiz pages
+  (`/memorization/quizzes/…`) set it in their own metadata, for the same
+  reason.
 - **A page under a `Suspense` boundary exports as its fallback.** The
   Gematria views read the query string, so their fallback is the
   tool's title row; with none, the exported file had no heading.

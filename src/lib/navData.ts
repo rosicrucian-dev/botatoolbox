@@ -80,14 +80,26 @@ export const navGroups: Array<RawNavGroup> = [
     // last in the Reference as the one row there that was not Tarot or
     // a diagram.
     //
+    // MEMORIZATION (2 December 2026, the user's call) is the quizzes on
+    // the correspondence tables, filed as a practice of their own
+    // because flash cards and other memory work are to stand beside
+    // them; /memorization lists them (src/lib/quizzes.ts). The quizzes
+    // were retired here on 10 November 2026 because the Hermetic Order
+    // carried them; that site has since switched its Reference section
+    // off, so this is their only home again.
+    //
     // There was a Practice group before, the Quiz and the Words of
-    // Power, retired on 10 November 2026 when the Quiz went to the
-    // school; /practice/quiz and /practice/words-of-power are still its
-    // stubs. Flat, because both rows keep their own top-level
-    // namespace.
+    // Power, retired on 10 November 2026; /practice/quiz (now a stub to
+    // /memorization) and /practice/words-of-power are its stubs. Flat,
+    // because every row keeps its own top-level namespace. Alphabetical:
+    // Meditations, Memorization, Words of Power.
     slug: 'practice',
     flat: true,
-    links: [{ href: '/meditations' }, { href: '/words-of-power' }],
+    links: [
+      { href: '/meditations' },
+      { href: '/memorization' },
+      { href: '/words-of-power' },
+    ],
   },
   {
     // REFERENCE: what is LOOKED UP. A row per thing rather than per

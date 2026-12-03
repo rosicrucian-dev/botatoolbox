@@ -1,4 +1,5 @@
 import { PageHeading } from '@/components/layout/PageHeading'
+import { TableQuizLink } from '@/components/memorization/TableQuizLink'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { getHouses } from '@/content/data'
@@ -38,6 +39,7 @@ export default async function HousesPage({
           h.definition,
         ])}
       />
+      <TableQuizLink href="/correspondences/houses" />
     </article>
   )
 }

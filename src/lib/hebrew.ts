@@ -34,6 +34,19 @@ export const letters: Record<string, LetterMeta> = {
   Tav: { glyph: 'ת', sofit: null },
 }
 
+// A letter's kind in the Sepher Yetzirah: three Mothers, seven Doubles,
+// twelve Singles. Derived from the name rather than stored, because the
+// division is fixed and naming it in the data would be a second place
+// for it to be wrong. Read by the Hebrew table and its Type quiz.
+export function letterType(letter: string): 'Mother' | 'Double' | 'Single' {
+  if (['Aleph', 'Mem', 'Shin'].includes(letter)) return 'Mother'
+  if (
+    ['Beth', 'Gimel', 'Daleth', 'Kaph', 'Peh', 'Resh', 'Tav'].includes(letter)
+  )
+    return 'Double'
+  return 'Single'
+}
+
 // BOTA romanization → letter name. Two-char codes (Ch / Sh / Th / Tz)
 // take priority over the single-char codes that share their first
 // letter. Yod is "I" per the tarot.json english field.

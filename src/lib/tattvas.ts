@@ -73,3 +73,16 @@ export const SUB_ORDER: Array<TattvaKind> = [
   'fire',
   'spirit',
 ]
+
+// The five simple letters carry sight, hearing, smell, taste and touch
+// (Sound and Color 12), and each tattva IS the subtle principle of one
+// of those senses — so the letter FOLLOWS FROM the sense and is not a
+// column of the data. This map is the whole of the inference, read by
+// the Five Phases table and its Letter quiz.
+export const LETTER_OF_SENSE: Readonly<Record<string, string>> = {
+  Sight: 'ה',
+  Hearing: 'ו',
+  Smell: 'ז',
+  Taste: 'ט',
+  Touch: 'י',
+}

@@ -1,9 +1,10 @@
 import { PageHeading } from '@/components/layout/PageHeading'
+import { TableQuizLink } from '@/components/memorization/TableQuizLink'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { TextLink } from '@/components/ui/TextLink'
 import { getTarot } from '@/content/data'
-import { letters } from '@/lib/hebrew'
+import { letters, letterType } from '@/lib/hebrew'
 import { toLocale } from '@/lib/locales'
 import { localizedMetadata } from '@/lib/nav'
 
@@ -17,18 +18,8 @@ export const generateMetadata = localizedMetadata(
 // carries the letter name, its transliteration, its significance and
 // its gematria; the glyph comes from the letters table in lib/hebrew.
 //
-// TYPE is the Sepher Yetzirah's division: three Mothers, seven Doubles,
-// twelve Singles. It is derived from the name rather than stored,
-// because the division is fixed and naming it in the data would be a
-// second place for it to be wrong.
-function letterType(letter: string): 'Mother' | 'Double' | 'Single' {
-  if (['Aleph', 'Mem', 'Shin'].includes(letter)) return 'Mother'
-  if (
-    ['Beth', 'Gimel', 'Daleth', 'Kaph', 'Peh', 'Resh', 'Tav'].includes(letter)
-  )
-    return 'Double'
-  return 'Single'
-}
+// TYPE is the Sepher Yetzirah's division (`letterType`, lib/hebrew),
+// derived from the name; the Hebrew quiz on /memorization reads the same.
 
 export default async function Hebrew({
   params,
@@ -73,6 +64,7 @@ export default async function Hebrew({
           </TextLink>,
         ])}
       />
+      <TableQuizLink href="/correspondences/hebrew" />
     </article>
   )
 }

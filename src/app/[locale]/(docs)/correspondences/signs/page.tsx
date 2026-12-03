@@ -1,4 +1,5 @@
 import { PageHeading } from '@/components/layout/PageHeading'
+import { TableQuizLink } from '@/components/memorization/TableQuizLink'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { LinkList } from '@/components/ui/TableCells'
@@ -71,6 +72,7 @@ export default async function SignsPage({
           s.color,
         ])}
       />
+      <TableQuizLink href="/correspondences/signs" />
     </article>
   )
 }

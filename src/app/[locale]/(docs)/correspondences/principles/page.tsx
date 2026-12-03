@@ -1,4 +1,5 @@
 import { PageHeading } from '@/components/layout/PageHeading'
+import { TableQuizLink } from '@/components/memorization/TableQuizLink'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { getGunas } from '@/content/data'
@@ -62,6 +63,7 @@ export default async function PrinciplesPage({
           g.principle,
         ])}
       />
+      <TableQuizLink href="/correspondences/principles" />
     </article>
   )
 }

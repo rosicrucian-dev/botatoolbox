@@ -7,6 +7,7 @@ import {
   TableRow,
 } from '@/components/catalyst/table'
 import { PageHeading } from '@/components/layout/PageHeading'
+import { TableQuizLink } from '@/components/memorization/TableQuizLink'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { getGrades, getSephiroth } from '@/content/data'
 import { toLocale } from '@/lib/locales'
@@ -63,13 +64,16 @@ export default async function GradesPage({
                 <TableCell className="text-zinc-500 tabular-nums dark:text-zinc-400">
                   {g.gradeNumber}
                 </TableCell>
-                <TableCell>{sephirah ? sephirah.hebrewName : <Dash />}</TableCell>
+                <TableCell>
+                  {sephirah ? sephirah.hebrewName : <Dash />}
+                </TableCell>
                 <TableCell>{g.intelligenceName ?? <Dash />}</TableCell>
               </TableRow>
             )
           })}
         </TableBody>
       </Table>
+      <TableQuizLink href="/correspondences/grades" />
     </article>
   )
 }

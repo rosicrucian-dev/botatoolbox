@@ -36,6 +36,11 @@ const nextConfig = {
   // don't clobber a running dev server's .next/. Defaults to .next as
   // usual; `verify:build` script sets this to .next-verify.
   distDir: process.env.NEXT_DIST_DIR ?? '.next',
+  // NO DISK CACHE FOR `next dev` (2 December 2026). Next 16 turns on
+  // Turbopack's persistent cache by default, and it only grows: here it
+  // reached 28 GB in .next/dev/cache/turbopack. Dev still caches in memory
+  // while it runs; what this gives up is a warm restart.
+  experimental: { turbopackFileSystemCacheForDev: false },
   images: { unoptimized: true },
   trailingSlash: true,
   // Dev-only: allow phone-on-LAN and cloudflared-tunnel connections to

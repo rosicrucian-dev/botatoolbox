@@ -1,4 +1,5 @@
 import { PageHeading } from '@/components/layout/PageHeading'
+import { TableQuizLink } from '@/components/memorization/TableQuizLink'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { TextLink } from '@/components/ui/TextLink'
@@ -63,6 +64,7 @@ export default async function MinorArcana({
           />
         </section>
       ))}
+      <TableQuizLink href="/correspondences/minor-arcana" />
     </article>
   )
 }

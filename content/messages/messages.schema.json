@@ -119,6 +119,9 @@
     "nav./meditations/pattern-trestleboard.title": {
       "type": "string"
     },
+    "nav./memorization.title": {
+      "type": "string"
+    },
     "nav./minor-arcana.title": {
       "type": "string"
     },
@@ -194,33 +197,6 @@
     "player.majorArcana.title": {
       "type": "string"
     },
-    "player.quiz.correct": {
-      "type": "string"
-    },
-    "player.quiz.finish": {
-      "type": "string"
-    },
-    "player.quiz.finished": {
-      "type": "string"
-    },
-    "player.quiz.imageProvidedBy": {
-      "type": "string"
-    },
-    "player.quiz.incorrect": {
-      "type": "string"
-    },
-    "player.quiz.score": {
-      "type": "string"
-    },
-    "player.quiz.show": {
-      "type": "string"
-    },
-    "player.quiz.title": {
-      "type": "string"
-    },
-    "player.quiz.typeToSearch": {
-      "type": "string"
-    },
     "player.tattva.title": {
       "type": "string"
     },
@@ -237,6 +213,51 @@
       "type": "string"
     },
     "prevNext.label": {
+      "type": "string"
+    },
+    "quiz.again": {
+      "type": "string"
+    },
+    "quiz.all": {
+      "type": "string"
+    },
+    "quiz.also": {
+      "type": "string"
+    },
+    "quiz.card": {
+      "type": "string"
+    },
+    "quiz.correct": {
+      "type": "string"
+    },
+    "quiz.incorrect": {
+      "type": "string"
+    },
+    "quiz.justMissed": {
+      "type": "string"
+    },
+    "quiz.missed": {
+      "type": "string"
+    },
+    "quiz.of": {
+      "type": "string"
+    },
+    "quiz.or": {
+      "type": "string"
+    },
+    "quiz.rightFirstTime": {
+      "type": "string"
+    },
+    "quiz.roundDone": {
+      "type": "string"
+    },
+    "quiz.show": {
+      "type": "string"
+    },
+    "quiz.tableLink": {
+      "type": "string"
+    },
+    "quiz.typeToSearch": {
       "type": "string"
     },
     "search.find": {

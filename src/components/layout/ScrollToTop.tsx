@@ -10,13 +10,20 @@ import { useEffect } from 'react'
 // router's scroll reset. This watches pathname and forces top, which is
 // what users expect when clicking into a new page from the sidebar.
 //
-// Doesn't run on hash navigation (e.g. /docs#section) — Next.js handles
-// those itself.
+// Doesn't run on same-page hash navigation (e.g. /docs#section) — the
+// pathname does not change, and Next.js handles those itself. A link
+// INTO another page at an anchor does change the pathname, so it lands
+// on the anchor instead of the top: the foot of each correspondence
+// table links to /memorization#<table> (2 December 2026), and forcing
+// the top there left the reader at the head of a long list.
 export function ScrollToTop() {
   const pathname = usePathname()
   useEffect(() => {
     if (typeof window === 'undefined') return
-    window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+    const id = decodeURIComponent(window.location.hash.slice(1))
+    const target = id ? document.getElementById(id) : null
+    if (target) target.scrollIntoView({ behavior: 'instant', block: 'start' })
+    else window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
   }, [pathname])
   return null
 }

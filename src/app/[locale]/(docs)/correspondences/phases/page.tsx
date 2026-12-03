@@ -1,13 +1,20 @@
 import { PageHeading } from '@/components/layout/PageHeading'
-import { PlayLink } from '@/components/nav/PlayLink'
+import { TableQuizLink } from '@/components/memorization/TableQuizLink'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
+import { PlayLink } from '@/components/nav/PlayLink'
 import { TattvaSymbol } from '@/components/tattva/TattvaSymbol'
 import { DataTable } from '@/components/ui/DataTable'
 import { Dash } from '@/components/ui/TableCells'
 import { getElements, getTattvas } from '@/content/data'
 import { toLocale } from '@/lib/locales'
 import { localizedMetadata } from '@/lib/nav'
-import { SUB_ORDER, tattvaByKind, tattvas, type TattvaKind } from '@/lib/tattvas'
+import {
+  LETTER_OF_SENSE,
+  SUB_ORDER,
+  tattvaByKind,
+  tattvas,
+  type TattvaKind,
+} from '@/lib/tattvas'
 
 export const generateMetadata = localizedMetadata(
   'Five Phases',
@@ -74,18 +81,6 @@ function ElementSymbol({ slug }: { slug: string }) {
   )
 }
 
-// The five simple letters carry sight, hearing, smell, taste and touch
-// (Sound and Color 12), and each tattva IS the subtle principle of one
-// of those senses — so the letter FOLLOWS FROM the sense and is not a
-// column of the data. This map is the whole of the inference.
-const LETTER_OF_SENSE: Record<string, string> = {
-  Sight: 'ה',
-  Hearing: 'ו',
-  Smell: 'ז',
-  Taste: 'ט',
-  Touch: 'י',
-}
-
 export default async function PhasesPage({
   params,
 }: {
@@ -123,7 +118,11 @@ export default async function PhasesPage({
         rows={tattvaRows.map((t) => {
           const w = western(t.kind)
           return [
-            <span key="sym" id={t.kind} className="block h-10 w-10 scroll-mt-24">
+            <span
+              key="sym"
+              id={t.kind}
+              className="block h-10 w-10 scroll-mt-24"
+            >
               <TattvaSymbol main={t.kind as TattvaKind} />
             </span>,
             w ? <ElementSymbol key="tri" slug={t.kind} /> : <Dash key="tri" />,
@@ -151,9 +150,8 @@ export default async function PhasesPage({
           main tattva, a row per sub; each one flashes for the afterimage.
         </p>
         <div className="grid grid-cols-5 gap-3 sm:gap-5">
-          {tattvas.map((main) =>
-            SUB_ORDER.map((sub, idx) => ({ main, sub, idx })),
-          )
+          {tattvas
+            .map((main) => SUB_ORDER.map((sub, idx) => ({ main, sub, idx })))
             .flat()
             .map(({ main, sub, idx }) => (
               <PlayLink
@@ -171,6 +169,7 @@ export default async function PhasesPage({
             ))}
         </div>
       </section>
+      <TableQuizLink href="/correspondences/phases" />
     </article>
   )
 }
