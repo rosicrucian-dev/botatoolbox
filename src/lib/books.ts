@@ -30,6 +30,7 @@ export const BOOK_FILES: ReadonlyArray<string> = [
   'kybalion-1908',
   'oracle-of-tarot',
   'school-of-ageless-wisdom',
+  'true-and-invisible-rosicrucian-order-1927',
 ]
 
 export const PDF_BASE_URL = 'https://pdf.rosicrucian.dev/'

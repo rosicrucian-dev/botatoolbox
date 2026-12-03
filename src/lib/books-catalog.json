@@ -69,6 +69,16 @@
         "print": "school-of-ageless-wisdom.pdf",
         "screen": "school-of-ageless-wisdom-screen.pdf"
       }
+    },
+    {
+      "work": "true-and-invisible-rosicrucian-order",
+      "edition": "1927",
+      "title": "The True and Invisible Rosicrucian Order",
+      "author": "Paul Case",
+      "pdfs": {
+        "print": "true-and-invisible-rosicrucian-order-1927.pdf",
+        "screen": "true-and-invisible-rosicrucian-order-1927-screen.pdf"
+      }
     }
   ]
 }
