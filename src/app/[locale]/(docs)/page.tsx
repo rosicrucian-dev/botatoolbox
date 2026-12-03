@@ -38,6 +38,11 @@ export async function generateMetadata({
   const locale = toLocale((await params).locale)
   const description = t(locale, 'meta./.description')
   return {
+    // The front page's title says what the site is, for someone who
+    // searches "Builders of the Adytum" without knowing its name; every
+    // other page is "<page> - BOTA Toolbox" (the root layout's template),
+    // which this one must not get, hence `absolute`.
+    title: { absolute: t(locale, 'meta./.title') },
     description,
     openGraph: {
       title: 'BOTA Toolbox',

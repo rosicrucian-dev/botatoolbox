@@ -362,6 +362,9 @@
     "title.Radio": {
       "type": "string"
     },
+    "meta./.title": {
+      "type": "string"
+    },
     "meta./.description": {
       "type": "string"
     },
