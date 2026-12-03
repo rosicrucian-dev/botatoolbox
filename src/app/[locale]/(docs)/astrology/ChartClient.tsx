@@ -159,20 +159,18 @@ export function ChartClient({
   return (
     <ToolLayout title={tool.title} tabs={tool.tabs} active="/astrology">
       {/* The stepper is a row of its own under the title, full width at
-          every size now that the title row carries the tool's tabs:
-          chevrons/Now stay fixed and the date/time fields flex to share
-          the rest (and squish when Now appears). From `sm` up the fields
-          have fixed widths, so the row is narrower than the page and is
-          centred over the wheel it steers. */}
+          every size, the width of the wheel it steers: chevrons/Now stay
+          fixed and the date/time fields flex to share the rest (and
+          squish when Now appears). */}
       <div className="flex w-full items-center justify-center gap-2">
-        {/* On mobile, Now sits between the time field and the › chevron
-            (order-1, with the chevron bumped to order-2) so the ‹ and ›
-            stay pinned to the screen edges. Desktop keeps DOM order. */}
+        {/* Now sits between the time field and the › chevron (order-1,
+            with the chevron bumped to order-2) so the ‹ and › stay pinned
+            to the row's ends. */}
         {pinned && (
           <StepButton
             label="Return to now"
             onClick={() => setPinned(false)}
-            className="order-1 sm:order-none"
+            className="order-1"
           >
             <ArrowUturnLeftIcon className="size-5" />
           </StepButton>
@@ -190,19 +188,19 @@ export function ChartClient({
           max="2100-12-31"
           value={instant ? toDateInputValue(instant) : ''}
           onChange={(e) => handleDateChange(e.target.value)}
-          className={`min-w-0 flex-1 sm:w-36 sm:flex-none ${fieldClasses}`}
+          className={`min-w-0 flex-1 ${fieldClasses}`}
         />
         <input
           type="time"
           aria-label="Chart time"
           value={instant ? toTimeInputValue(instant) : ''}
           onChange={(e) => handleTimeChange(e.target.value)}
-          className={`min-w-0 flex-1 sm:w-28 sm:flex-none ${fieldClasses}`}
+          className={`min-w-0 flex-1 ${fieldClasses}`}
         />
         <StepButton
           label="Next day"
           onClick={() => stepDay(1)}
-          className="order-2 sm:order-none"
+          className="order-2"
         >
           <ChevronRightIcon className="size-5" />
         </StepButton>
