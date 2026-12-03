@@ -53,13 +53,17 @@ CI runs all of these plus a full build on every pull request.
   audio in `audio/`, and everything else at the root.
 - **Links:** always `Link`/`PlainLink`/`useLocaleRouter` from
   `@/components/locale/LocaleLink`. ESLint blocks the raw Next.js imports.
-- **Page titles and canonical URLs:** a page named after its nav entry
-  exports `generateMetadata = localizedMetadata('Title', '/its-path')`
-  from `@/lib/nav` rather than hand-writing the params boilerplate. A
-  page that writes its own `generateMetadata` adds
-  `alternates: canonicalFor(locale, path)`. `npm test` fails if a docs
-  page declares no canonical, or if a `MovedTo` stub points at another
-  stub.
+- **Page titles, descriptions and canonical URLs:** a page named after
+  its nav entry exports
+  `generateMetadata = localizedMetadata('Title', '/its-path')` from
+  `@/lib/nav` rather than hand-writing the params boilerplate, and adds
+  its search description as `meta./its-path.description` to
+  `content/messages/en.json` and `de.json` (then `npm run gen:schemas`).
+  A page that writes its own `generateMetadata` returns
+  `pageMetadata(locale, { title, description, path })`, the description
+  built with `describe` from `@/lib/seo`. `npm test` fails if a docs
+  page declares no canonical, if a nav-titled page has no description,
+  or if a `MovedTo` stub points at another stub.
 - **Content changes** (new data file, text, translation) follow the
   steps in `src/content/data/README.md`. Consumers import only from the
   `@/content/data` barrel.

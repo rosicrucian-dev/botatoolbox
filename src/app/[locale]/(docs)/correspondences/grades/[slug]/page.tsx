@@ -20,7 +20,8 @@ import {
 } from '@/content/data'
 import { romanToLetters } from '@/lib/hebrew'
 import { DEFAULT_LOCALE, toLocale, type Locale } from '@/lib/locales'
-import { canonicalFor } from '@/lib/nav'
+import { pageMetadata } from '@/lib/nav'
+import { describe } from '@/lib/seo'
 
 // Structural (slug) enumeration — English source on purpose.
 const { grades } = getGrades(DEFAULT_LOCALE)
@@ -35,16 +36,22 @@ export async function generateMetadata({
   params: Promise<{ locale: string; slug: string }>
 }): Promise<Metadata> {
   const { locale: rawLocale, slug } = await params
-  const grade = getGrades(toLocale(rawLocale)).grades.find(
-    (g) => g.slug === slug,
-  )
-  return {
-    title: grade ? grade.name : 'Grade',
-    alternates: canonicalFor(
-      toLocale(rawLocale),
-      `/correspondences/grades/${slug}`,
-    ),
-  }
+  const locale = toLocale(rawLocale)
+  const grade = getGrades(locale).grades.find((g) => g.slug === slug)
+  const sephirah =
+    grade?.sephirah && getSephiroth(locale).sephirahBySlug[grade.sephirah]
+  return pageMetadata(locale, {
+    title: grade ? `${grade.name} ${grade.gradeNumber}` : 'Grade',
+    description:
+      grade &&
+      describe(
+        `${grade.name} ${grade.gradeNumber}, a grade of the Tree of Life`,
+        sephirah
+          ? `in ${sephirah.hebrewName} (${sephirah.name})${grade.intelligenceName ? `, the ${grade.intelligenceName} Intelligence` : ''}.`
+          : 'before the first Sephirah.',
+      ),
+    path: `/correspondences/grades/${slug}`,
+  })
 }
 
 // Strip of tarot key thumbnails (one per Hebrew letter) under a small

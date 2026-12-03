@@ -361,6 +361,144 @@
     },
     "title.Radio": {
       "type": "string"
+    },
+    "meta./.description": {
+      "type": "string"
+    },
+    "meta./about.description": {
+      "type": "string"
+    },
+    "meta./archive.description": {
+      "type": "string"
+    },
+    "meta./books.description": {
+      "type": "string"
+    },
+    "meta./recordings.description": {
+      "type": "string"
+    },
+    "meta./texts.description": {
+      "type": "string"
+    },
+    "meta./library.description": {
+      "type": "string"
+    },
+    "meta./practice.description": {
+      "type": "string"
+    },
+    "meta./meditations.description": {
+      "type": "string"
+    },
+    "meta./meditations/pattern-trestleboard.description": {
+      "type": "string"
+    },
+    "meta./memorization.description": {
+      "type": "string"
+    },
+    "meta./words-of-power.description": {
+      "type": "string"
+    },
+    "meta./reference.description": {
+      "type": "string"
+    },
+    "meta./correspondences.description": {
+      "type": "string"
+    },
+    "meta./correspondences/major-arcana.description": {
+      "type": "string"
+    },
+    "meta./correspondences/minor-arcana.description": {
+      "type": "string"
+    },
+    "meta./correspondences/hebrew.description": {
+      "type": "string"
+    },
+    "meta./correspondences/principles.description": {
+      "type": "string"
+    },
+    "meta./correspondences/phases.description": {
+      "type": "string"
+    },
+    "meta./correspondences/forces.description": {
+      "type": "string"
+    },
+    "meta./correspondences/channels.description": {
+      "type": "string"
+    },
+    "meta./correspondences/sephiroth.description": {
+      "type": "string"
+    },
+    "meta./correspondences/grades.description": {
+      "type": "string"
+    },
+    "meta./correspondences/three-veils.description": {
+      "type": "string"
+    },
+    "meta./correspondences/four-worlds.description": {
+      "type": "string"
+    },
+    "meta./correspondences/signs.description": {
+      "type": "string"
+    },
+    "meta./correspondences/planets.description": {
+      "type": "string"
+    },
+    "meta./correspondences/houses.description": {
+      "type": "string"
+    },
+    "meta./correspondences/numerology.description": {
+      "type": "string"
+    },
+    "meta./major-arcana.description": {
+      "type": "string"
+    },
+    "meta./minor-arcana.description": {
+      "type": "string"
+    },
+    "meta./cube-of-space.description": {
+      "type": "string"
+    },
+    "meta./tree-of-life.description": {
+      "type": "string"
+    },
+    "meta./tools.description": {
+      "type": "string"
+    },
+    "meta./astrology.description": {
+      "type": "string"
+    },
+    "meta./gematria.description": {
+      "type": "string"
+    },
+    "meta./gematria/dictionary.description": {
+      "type": "string"
+    },
+    "meta./keyboard.description": {
+      "type": "string"
+    },
+    "meta./keyboard/tableau.description": {
+      "type": "string"
+    },
+    "meta./freeform.description": {
+      "type": "string"
+    },
+    "meta./healing/planets.description": {
+      "type": "string"
+    },
+    "meta./healing/signs.description": {
+      "type": "string"
+    },
+    "meta./radio.description": {
+      "type": "string"
+    },
+    "meta./website.description": {
+      "type": "string"
+    },
+    "meta./files.description": {
+      "type": "string"
+    },
+    "meta./settings.description": {
+      "type": "string"
     }
   },
   "additionalProperties": false

@@ -1,13 +1,17 @@
 // What a search engine is told about each page, checked from the source
 // so a mistake fails here in seconds rather than in Search Console weeks
-// later (25 November 2026). Three rules:
+// later (25 November 2026). Four rules:
 //
 //   1. Every docs page that should be indexed declares its canonical URL
-//      (`canonicalFor` in src/lib/nav.ts, which `localizedMetadata` calls).
+//      (`canonicalFor` in src/lib/nav.ts, which `pageMetadata` and
+//      `localizedMetadata` call).
 //   2. A redirect stub (`MovedTo`) points at a real page, never at another
 //      stub.
 //   3. The sitemap lists the address the export serves, with its trailing
 //      slash, so no entry is a redirect.
+//   4. Every page titled from the nav has its own description
+//      (`meta.<path>.description` in the message catalog, src/lib/seo.ts),
+//      short enough that a search result shows all of it.
 //
 //   npm test
 
@@ -16,6 +20,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join, relative } from 'node:path'
 import { test } from 'node:test'
 
+import en from '../content/messages/en.json' with { type: 'json' }
 import sitemap from '../src/app/sitemap.ts'
 
 const docsDir = join(process.cwd(), 'src/app/[locale]/(docs)')
@@ -42,14 +47,16 @@ const all = pages(docsDir).map((file) => ({
 // and declares no canonical of its own.
 const isStub = (source: string) =>
   source.includes('<MovedTo') &&
-  !/canonicalFor\(|localizedMetadata\(/.test(source)
+  !/canonicalFor\(|localizedMetadata\(|pageMetadata\(/.test(source)
 
 test('every indexable docs page declares a canonical URL', () => {
   const missing = all
     .filter(({ source }) => !isStub(source))
     .filter(
       ({ source }) =>
-        !/canonicalFor\(|localizedMetadata\(|canonical:/.test(source),
+        !/canonicalFor\(|localizedMetadata\(|pageMetadata\(|canonical:/.test(
+          source,
+        ),
     )
     .map(({ route }) => route)
   assert.deepEqual(
@@ -65,6 +72,23 @@ test('a page that names its own path names the route it sits at', () => {
     return m && m[1] !== route ? [`${route} declares ${m[1]}`] : []
   })
   assert.deepEqual(wrong, [])
+})
+
+test('every page titled from the nav has its own description', () => {
+  const messages = en as Record<string, string>
+  const missing = all.flatMap(({ source }) => {
+    const m = source.match(/localizedMetadata\(\s*'[^']*',\s*'([^']*)',?\s*\)/)
+    return m && !messages[`meta.${m[1]}.description`] ? [m[1]] : []
+  })
+  assert.deepEqual(
+    missing,
+    [],
+    'add `meta.<path>.description` to content/messages/en.json (and de.json)',
+  )
+  const long = Object.entries(messages)
+    .filter(([key, text]) => key.startsWith('meta.') && text.length > 160)
+    .map(([key, text]) => `${key} (${text.length})`)
+  assert.deepEqual(long, [], 'a search result shows about 160 characters')
 })
 
 test('no redirect stub points at another stub', () => {

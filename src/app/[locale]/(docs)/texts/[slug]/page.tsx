@@ -9,7 +9,8 @@ import { Prose } from '@/components/ui/Prose'
 import { getTexts } from '@/content/data'
 import { readLocalizedMarkdown } from '@/content/markdown'
 import { DEFAULT_LOCALE, toLocale, type Locale } from '@/lib/locales'
-import { canonicalFor } from '@/lib/nav'
+import { pageMetadata } from '@/lib/nav'
+import { describe } from '@/lib/seo'
 
 // Structural (slug) enumeration — English source on purpose.
 const { texts } = getTexts(DEFAULT_LOCALE)
@@ -28,11 +29,19 @@ export async function generateMetadata({
   params: Promise<{ locale: string; slug: string }>
 }): Promise<Metadata> {
   const { locale: rawLocale, slug } = await params
-  const { textBySlug } = getTexts(toLocale(rawLocale))
-  return {
-    title: textBySlug[slug]?.title ?? 'Text',
-    alternates: canonicalFor(toLocale(rawLocale), `/texts/${slug}`),
-  }
+  const locale = toLocale(rawLocale)
+  const text = getTexts(locale).textBySlug[slug]
+  // Its opening words, which are what someone searching for it remembers.
+  const opening = text
+    ? readLocalizedMarkdown('texts', locale, slug)
+        .split(/\n\s*\n/)
+        .find((p) => p.trim() && !p.trim().startsWith('#'))
+    : undefined
+  return pageMetadata(locale, {
+    title: text?.title ?? 'Text',
+    description: text && describe(`${text.title}:`, opening),
+    path: `/texts/${slug}`,
+  })
 }
 
 // Compile the markdown body to HTML at build time (static export). Read

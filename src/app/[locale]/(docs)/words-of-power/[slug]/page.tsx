@@ -9,7 +9,8 @@ import { getTarot, getWords } from '@/content/data'
 import { downloadUrl } from '@/content/data/files'
 import { expandWord } from '@/lib/hebrew'
 import { DEFAULT_LOCALE, toLocale } from '@/lib/locales'
-import { canonicalFor } from '@/lib/nav'
+import { pageMetadata } from '@/lib/nav'
+import { describe } from '@/lib/seo'
 
 // Structural (slug) enumeration — English source on purpose.
 const { words } = getWords(DEFAULT_LOCALE)
@@ -25,10 +26,24 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale, slug } = await params
   const word = words.find((w) => w.slug === slug)
-  return {
-    title: word?.name ?? 'Word of Power',
-    alternates: canonicalFor(toLocale(locale), `/words-of-power/${slug}`),
-  }
+  const meaning = word?.meaning?.replace(/\.$/, '')
+  return pageMetadata(toLocale(locale), {
+    title: word
+      ? word.english
+        ? `${word.name} (${word.english})`
+        : word.name
+      : 'Word of Power',
+    description:
+      word &&
+      describe(
+        `${word.english ?? word.name}${meaning ? `, “${meaning}”` : ''}:`,
+        `a Hebrew Word of Power, spelled`,
+        `${word.letters.map((l) => l.letter).join(', ')} and intoned`,
+        `${word.letters.map((l) => l.pronunciation).join('-')}, with its notes`,
+        `and colors from the Tarot Keys, to practice aloud.`,
+      ),
+    path: `/words-of-power/${slug}`,
+  })
 }
 
 export default async function WordOfPowerPage({
@@ -62,9 +77,7 @@ export default async function WordOfPowerPage({
               AD Recording
             </a>
           )}
-          <PlayLink
-            href={`/words-of-power/${word.slug}/play?autoplay=1`}
-          >
+          <PlayLink href={`/words-of-power/${word.slug}/play?autoplay=1`}>
             Practice ▶
           </PlayLink>
         </div>
@@ -80,9 +93,7 @@ export default async function WordOfPowerPage({
       <DataList
         items={word.letters}
         getKey={(_, i) => String(i)}
-        getHref={(_, i) =>
-          `/words-of-power/${word.slug}/play?idx=${i}`
-        }
+        getHref={(_, i) => `/words-of-power/${word.slug}/play?idx=${i}`}
         player
         renderRow={(l) => (
           <>

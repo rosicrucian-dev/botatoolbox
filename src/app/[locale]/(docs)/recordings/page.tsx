@@ -4,9 +4,10 @@ import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { RecordingGroupList } from '@/components/player/RecordingGroupList'
 import { RecordingsSearch } from '@/components/search/RecordingsSearch'
 import { TextLink } from '@/components/ui/TextLink'
+import { t } from '@/content/messages'
 import { getSpeakers, groupsOf, speakerHref } from '@/content/recordings'
 import { toLocale } from '@/lib/locales'
-import { canonicalFor, localizedTitle } from '@/lib/nav'
+import { localizedTitle, pageMetadata } from '@/lib/nav'
 import { toolbarButtonSize } from '@/lib/toolbarButton'
 
 export async function generateMetadata({
@@ -15,10 +16,11 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>
 }) {
   const locale = toLocale((await params).locale)
-  return {
+  return pageMetadata(locale, {
     title: localizedTitle(locale, 'Recordings'),
-    alternates: canonicalFor(locale, '/recordings'),
-  }
+    description: t(locale, 'meta./recordings.description'),
+    path: '/recordings',
+  })
 }
 
 // Every speaker's groups, under the speaker's name, from the shared

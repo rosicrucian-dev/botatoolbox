@@ -17,7 +17,8 @@ import {
 } from '@/content/recordings'
 import { recordingAudioUrl } from '@/lib/audio/recordingsAudio'
 import { toLocale } from '@/lib/locales'
-import { canonicalFor } from '@/lib/nav'
+import { pageMetadata } from '@/lib/nav'
+import { describe } from '@/lib/seo'
 
 type Params = Promise<{
   locale: string
@@ -48,13 +49,39 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale, speaker, group, slug } = await params
   const found = find(speaker, group, slug)
-  return {
-    title: found ? recordingHeading(found.g, found.rec) : 'Recording',
-    alternates: canonicalFor(
-      toLocale(locale),
-      `/recordings/${speaker}/${group}/${slug}`,
+  const path = `/recordings/${speaker}/${group}/${slug}`
+  if (!found)
+    return pageMetadata(toLocale(locale), { title: 'Recording', path })
+  const { who, g, rec } = found
+  // A group that is one Key (Jason Lotterhand's) is named for the card
+  // alone; the number is what a student searches for.
+  const heading = `${g.key !== undefined ? `Key ${g.key}, ` : ''}${recordingHeading(g, rec)}`
+  // The date, unless it is already the talk's name (Jason Lotterhand's).
+  const given =
+    rec.date && !heading.includes(rec.date.slice(0, 4))
+      ? `, ${new Date(rec.date).toLocaleDateString('en-US', {
+          year: 'numeric',
+          month: 'long',
+          day: 'numeric',
+          timeZone: 'UTC',
+        })}`
+      : ''
+  // The speaker's name in the title and the talk's opening words in the
+  // description: what someone looking for a lecture searches with, and
+  // what tells them it is the one.
+  return pageMetadata(toLocale(locale), {
+    title: `${heading} — ${who.name}`,
+    description: describe(
+      `${who.name}, ${heading}${given}, transcribed in full:`,
+      // describe cuts it to length; a first paragraph can be one line.
+      // A tape that starts mid-sentence is transcribed with a leading
+      // "...", which reads as a fault in a search result.
+      ...transcriptOf(speaker, group, slug)
+        .paragraphs.slice(0, 3)
+        .map((p, i) => (i === 0 ? p.replace(/^[\s.…]+/, '') : p)),
     ),
-  }
+    path,
+  })
 }
 
 // One recording: its audio and its transcript, every paragraph

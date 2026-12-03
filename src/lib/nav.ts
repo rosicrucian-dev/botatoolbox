@@ -7,6 +7,8 @@
 // Structural consumers (integrity checks, breadcrumb segment mapping)
 // call `getNavigation(DEFAULT_LOCALE)` explicitly.
 
+import { type Metadata } from 'next'
+
 import { defineLocalized } from '@/content/data/localized'
 import { en as messages, tKey } from '@/content/messages'
 import {
@@ -142,6 +144,46 @@ export function canonicalFor(
 }
 
 /**
+ * A page's metadata: its title, its description (what a search result
+ * says under the title: src/lib/seo.ts), its canonical URL, and the same
+ * title and description for the card a shared link shows. Without a
+ * description the page keeps the site's own (the locale layout's).
+ */
+/**
+ * The card image of a shared link, the site's one
+ * (src/app/opengraph-image.png). Named here because a page that sets its
+ * own `openGraph` loses the image Next adds from that file: the page's
+ * object replaces the inherited one whole.
+ */
+export const OG_IMAGES = [
+  { url: '/opengraph-image.png', width: 1200, height: 630, type: 'image/png' },
+]
+
+export function pageMetadata(
+  locale: Locale,
+  {
+    title,
+    description,
+    path,
+  }: { title: string; description?: string; path: string },
+): Metadata {
+  const alternates = canonicalFor(locale, path)
+  return {
+    title,
+    ...(description && { description }),
+    alternates,
+    openGraph: {
+      title,
+      ...(description && { description }),
+      url: alternates.canonical,
+      siteName: 'BOTA Toolbox',
+      type: 'website',
+      images: OG_IMAGES,
+    },
+  }
+}
+
+/**
  * The `generateMetadata` export for a page whose title mirrors a nav entry —
  * which is nearly every non-detail page. Replaces the ten-line
  * params → toLocale → localizedTitle boilerplate:
@@ -149,19 +191,22 @@ export function canonicalFor(
  *   export const generateMetadata = localizedMetadata('Keyboard', '/keyboard')
  *
  * The second argument is the page's own unprefixed path, for its
- * canonical URL (see `canonicalFor`). Pages whose title comes from data
- * (a card, a text) still write their own.
+ * canonical URL (see `canonicalFor`) and its description, the catalog's
+ * `meta.<path>.description` (test/seo.test.ts fails if one is missing).
+ * Pages whose title comes from data (a card, a text) still write their
+ * own, with `pageMetadata`.
  */
 export function localizedMetadata(english: string, path: string) {
   return async function generateMetadata({
     params,
   }: {
     params: Promise<{ locale: string }>
-  }): Promise<{ title: string; alternates: { canonical: string } }> {
+  }): Promise<Metadata> {
     const locale = toLocale((await params).locale)
-    return {
+    return pageMetadata(locale, {
       title: localizedTitle(locale, english),
-      alternates: canonicalFor(locale, path),
-    }
+      description: tKey(locale, `meta.${path}.description`),
+      path,
+    })
   }
 }

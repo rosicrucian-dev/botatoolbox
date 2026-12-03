@@ -1,3 +1,4 @@
+import { type Metadata } from 'next'
 import { notFound } from 'next/navigation'
 
 import { PageHeading } from '@/components/layout/PageHeading'
@@ -19,7 +20,8 @@ import {
   type Speaker,
 } from '@/content/recordings'
 import { toLocale } from '@/lib/locales'
-import { canonicalFor } from '@/lib/nav'
+import { pageMetadata } from '@/lib/nav'
+import { describe } from '@/lib/seo'
 
 // The segment is a GROUP's id or a SERIES' slug (seriesOf keeps the two
 // apart): a series is a page of its own, listing every recording in it.
@@ -34,17 +36,38 @@ export async function generateMetadata({
   params,
 }: {
   params: Promise<{ locale: string; speaker: string; group: string }>
-}) {
+}): Promise<Metadata> {
   const { locale, speaker, group } = await params
+  const who = getSpeaker(speaker)
+  const one = getGroup(speaker, group)
+  const series = getSeries(speaker, group)
+  // Jason Lotterhand's groups are one Key each, and named for it: "Key 4"
+  // is what a student searches for.
+  const name = one?.title ?? series?.series
   const title =
-    getGroup(speaker, group)?.title ?? getSeries(speaker, group)?.series
-  return {
-    title: title ? `${title} — Recordings` : 'Recordings',
-    alternates: canonicalFor(
-      toLocale(locale),
-      `/recordings/${speaker}/${group}`,
-    ),
-  }
+    name && (one?.key !== undefined ? `Key ${one.key}, ${name}` : name)
+  const recordings = one
+    ? one.recordings
+    : (series?.groups.flatMap((g) => g.recordings) ?? [])
+  return pageMetadata(toLocale(locale), {
+    title: title && who ? `${title} — ${who.name}` : 'Recordings',
+    description:
+      title &&
+      who &&
+      describe(
+        `${who.name}, ${title}${one?.series ? ` (${one.series})` : ''}:`,
+        recordings.length === 1
+          ? 'one recording'
+          : `${recordings.length} recordings`,
+        `with full transcripts that follow the audio.`,
+        // The talks' names, where they are names and not dates.
+        one &&
+          one.key === undefined &&
+          recordings.length > 1 &&
+          `${recordings.map((r) => r.title).join(', ')}.`,
+      ),
+    path: `/recordings/${speaker}/${group}`,
+  })
 }
 
 function minutes(sec: number): string {

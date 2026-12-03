@@ -8,9 +8,10 @@ import { PrevNextGestures } from '@/components/nav/PrevNextGestures'
 import { PrevNextNav } from '@/components/nav/PrevNextNav'
 import { DefinitionList } from '@/components/ui/DefinitionList'
 import { TextLink } from '@/components/ui/TextLink'
-import { getAstrology } from '@/content/data'
+import { getAstrology, getTarot } from '@/content/data'
 import { DEFAULT_LOCALE, toLocale } from '@/lib/locales'
-import { canonicalFor } from '@/lib/nav'
+import { pageMetadata } from '@/lib/nav'
+import { describe } from '@/lib/seo'
 
 export function generateStaticParams() {
   // Structural (slug) enumeration — English source on purpose.
@@ -24,15 +25,34 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string; slug: string }>
 }): Promise<Metadata> {
-  const { locale, slug } = await params
-  const planet = getAstrology(toLocale(locale)).planetBySlug[slug]
-  return {
+  const { locale: rawLocale, slug } = await params
+  const locale = toLocale(rawLocale)
+  const { planetBySlug, signBySlug } = getAstrology(locale)
+  const planet = planetBySlug[slug]
+  const card =
+    planet && getTarot(locale).cardByAstrology[planet.name.toLowerCase()]
+  const rules = planet?.rules.map((r) => signBySlug[r]?.name ?? r).join(' and ')
+  const exalted = planet?.exaltedIn && signBySlug[planet.exaltedIn]?.name
+  // Pluto rules nothing here and has no exaltation or chakra.
+  const facts = [
+    rules && `Rules ${rules}`,
+    exalted && `exalted in ${exalted}`,
+    planet?.chakra && `the ${planet.chakra.toLowerCase()}`,
+  ]
+    .filter(Boolean)
+    .join('; ')
+  return pageMetadata(locale, {
     title: planet?.name ?? 'Planet',
-    alternates: canonicalFor(
-      toLocale(locale),
-      `/correspondences/planets/${slug}`,
-    ),
-  }
+    description:
+      planet &&
+      describe(
+        `${planet.name} ${planet.glyph}:`,
+        card && `Key ${card.num}, ${card.name}, and`,
+        `the Hebrew letter ${planet.letter}.`,
+        facts && `${facts}.`,
+      ),
+    path: `/correspondences/planets/${slug}`,
+  })
 }
 
 export default async function PlanetPage({

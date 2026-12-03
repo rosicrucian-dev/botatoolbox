@@ -1,3 +1,4 @@
+import { type Metadata } from 'next'
 import { notFound } from 'next/navigation'
 
 import { PageHeading } from '@/components/layout/PageHeading'
@@ -5,7 +6,8 @@ import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { RecordingGroupList } from '@/components/player/RecordingGroupList'
 import { getSpeaker, getSpeakers, groupsOf } from '@/content/recordings'
 import { toLocale } from '@/lib/locales'
-import { canonicalFor } from '@/lib/nav'
+import { pageMetadata } from '@/lib/nav'
+import { describe } from '@/lib/seo'
 
 // A SPEAKER: who they were, where the recordings come from, and their
 // groups (Ann Davies's series, Jason Lotterhand's Keys). The speaker is a
@@ -19,13 +21,20 @@ export async function generateMetadata({
   params,
 }: {
   params: Promise<{ locale: string; speaker: string }>
-}) {
+}): Promise<Metadata> {
   const { locale, speaker } = await params
   const who = getSpeaker(speaker)
-  return {
+  const count = groupsOf(speaker).reduce((n, g) => n + g.recordings.length, 0)
+  return pageMetadata(toLocale(locale), {
     title: who ? `${who.name} — Recordings` : 'Recordings',
-    alternates: canonicalFor(toLocale(locale), `/recordings/${speaker}`),
-  }
+    description:
+      who &&
+      describe(
+        `${count} recorded talks by ${who.name}, with full transcripts.`,
+        who.note,
+      ),
+    path: `/recordings/${speaker}`,
+  })
 }
 
 export default async function RecordingSpeaker({

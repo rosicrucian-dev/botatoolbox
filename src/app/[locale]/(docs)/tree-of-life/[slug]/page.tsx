@@ -17,7 +17,8 @@ import {
   getWords,
 } from '@/content/data'
 import { DEFAULT_LOCALE, toLocale } from '@/lib/locales'
-import { canonicalFor } from '@/lib/nav'
+import { pageMetadata } from '@/lib/nav'
+import { describe } from '@/lib/seo'
 
 // Structural (slug) enumeration — English source on purpose.
 const { sephirahBySlug, sephiroth } = getSephiroth(DEFAULT_LOCALE)
@@ -31,12 +32,33 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string; slug: string }>
 }): Promise<Metadata> {
-  const { locale, slug } = await params
-  const sephirah = sephirahBySlug[slug]
-  return {
-    title: sephirah?.hebrewName ?? 'Sephirah',
-    alternates: canonicalFor(toLocale(locale), `/tree-of-life/${slug}`),
+  const { locale: rawLocale, slug } = await params
+  const locale = toLocale(rawLocale)
+  const sephirah = getSephiroth(locale).sephirahBySlug[slug]
+  if (!sephirah) {
+    return pageMetadata(locale, {
+      title: 'Sephirah',
+      path: `/tree-of-life/${slug}`,
+    })
   }
+  const n = (SEPHIROTH_DESCENT_SLUGS as ReadonlyArray<string>).indexOf(slug) + 1
+  const name = getWords(locale).words.find(
+    (w) => w.slug === sephirah.mantraSlug,
+  )
+  const grade = getGrades(locale).grades.find((g) => g.sephirah === slug)
+  return pageMetadata(locale, {
+    title: `${sephirah.hebrewName} (${sephirah.name})`,
+    description: describe(
+      `${sephirah.hebrewName} (${sephirah.name}), Sephirah ${n} of the Tree`,
+      `of Life:`,
+      name &&
+        `the Name of God ${name.name}${name.english ? ` (${name.english})` : ''},`,
+      sephirah.astrological && `${sephirah.astrological},`,
+      `${sephirah.element}${grade ? `, the grade of ${grade.name} ${grade.gradeNumber}` : ''}.`,
+      sephirah.situationOnTree && `${sephirah.situationOnTree}.`,
+    ),
+    path: `/tree-of-life/${slug}`,
+  })
 }
 
 export default async function SephirahPage({
@@ -122,9 +144,7 @@ export default async function SephirahPage({
   rows.push({
     label: 'Name of God',
     value: mantra ? (
-      <TextLink href={`/words-of-power/${mantra.slug}`}>
-        {mantra.name}
-      </TextLink>
+      <TextLink href={`/words-of-power/${mantra.slug}`}>{mantra.name}</TextLink>
     ) : (
       '—'
     ),

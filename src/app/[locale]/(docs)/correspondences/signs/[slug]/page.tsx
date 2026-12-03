@@ -8,9 +8,10 @@ import { PrevNextGestures } from '@/components/nav/PrevNextGestures'
 import { PrevNextNav } from '@/components/nav/PrevNextNav'
 import { DefinitionList } from '@/components/ui/DefinitionList'
 import { TextLink } from '@/components/ui/TextLink'
-import { getAstrology } from '@/content/data'
+import { getAstrology, getTarot } from '@/content/data'
 import { DEFAULT_LOCALE, toLocale } from '@/lib/locales'
-import { canonicalFor } from '@/lib/nav'
+import { pageMetadata } from '@/lib/nav'
+import { describe } from '@/lib/seo'
 
 // Structural (slug) enumeration — English source on purpose.
 const { astrologySigns } = getAstrology(DEFAULT_LOCALE)
@@ -24,15 +25,28 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string; slug: string }>
 }): Promise<Metadata> {
-  const { locale, slug } = await params
-  const sign = getAstrology(toLocale(locale)).signBySlug[slug]
-  return {
+  const { locale: rawLocale, slug } = await params
+  const locale = toLocale(rawLocale)
+  const { signBySlug, planetBySlug } = getAstrology(locale)
+  const sign = signBySlug[slug]
+  const card = sign && getTarot(locale).cardByAstrology[sign.name.toLowerCase()]
+  const rulers = sign?.rulers
+    .map((r) => planetBySlug[r]?.name ?? r)
+    .join(' and ')
+  const exalted = sign?.exaltedBy && planetBySlug[sign.exaltedBy]?.name
+  return pageMetadata(locale, {
     title: sign?.name ?? 'Sign',
-    alternates: canonicalFor(
-      toLocale(locale),
-      `/correspondences/signs/${slug}`,
-    ),
-  }
+    description:
+      sign &&
+      describe(
+        `${sign.name} ${sign.glyph}, the ${sign.symbol}:`,
+        card && `Key ${card.num}, ${card.name}, and`,
+        `the Hebrew letter ${sign.letter}. A ${sign.quality.toLowerCase()} sign`,
+        `ruled by ${rulers}${exalted ? `, ${exalted} exalted` : ''};`,
+        `${sign.alchemicalStage}; the ${sign.bodyPart.toLowerCase()}.`,
+      ),
+    path: `/correspondences/signs/${slug}`,
+  })
 }
 
 export default async function SignPage({

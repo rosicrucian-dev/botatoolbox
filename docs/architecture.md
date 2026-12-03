@@ -119,8 +119,10 @@ Interactive parts are handed to a colocated client component. A page whose
 title mirrors its nav entry exports
 `generateMetadata = localizedMetadata('Keyboard', '/keyboard')` from
 `@/lib/nav`; pages whose title comes from data write their own
-`generateMetadata`. Either way the page names its own path, for its
-canonical URL (see Search engines below).
+`generateMetadata`, returning `pageMetadata(locale, { title,
+description, path })`. Either way the page names its own path, for its
+canonical URL, and has a description of its own (see Search engines
+below).
 
 **Colocation rule:** a component used by exactly one route lives next to
 that route's `page.tsx`, named `*Client.tsx` when it is `'use client'`.
@@ -318,7 +320,7 @@ Markdown page convention that works in any navigation group.
 ## Search engines
 
 What a crawler is told, and where each part is decided (25 November
-2026). `test/seo.test.ts` checks the first three from the source.
+2026). `test/seo.test.ts` checks the first four from the source.
 
 - **Canonical URL, per page.** Every docs page that should be indexed
   declares one through `canonicalFor(locale, path)` in `src/lib/nav.ts`
@@ -327,6 +329,22 @@ What a crawler is told, and where each part is decided (25 November
   page. It is per page because a layout cannot know the path, and
   Next's relative `./` form resolves against the build path, which for
   English is under `/en/` until `hoist-en.ts` runs.
+- **A description, per page** (3 December 2026). What a search result
+  says under the title; every page carried the site's one until then,
+  so Google wrote its own snippets. Written for BOTA members looking
+  something up, in their words: a Key's title is "The Emperor, Key 4"
+  and Jason Lotterhand's talks carry their Key number too. A page
+  titled from the nav takes `meta.<path>.description` from the message
+  catalog (`localizedMetadata`; the test fails if one is missing or
+  over 160 characters). A page drawn from data builds its own with
+  `describe` (`src/lib/seo.ts`), from what the page shows: a Key's
+  letter, sign, path and intelligence, a Sephirah's Name of God and
+  grade, a lecture's speaker and opening words. Those are English
+  whatever the locale, German being unreleased and noindex.
+  `pageMetadata` (`src/lib/nav.ts`) gives the same title and
+  description to the card a shared link shows, and names the site's
+  image for it (`OG_IMAGES`): a page's own `openGraph` replaces the
+  inherited one whole, image included.
 - **Redirect stubs** carry no canonical; they redirect (above), and a
   stub never points at another stub.
 - **The sitemap** (`src/app/sitemap.ts`) lists each address with its

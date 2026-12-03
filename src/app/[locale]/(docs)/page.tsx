@@ -6,7 +6,9 @@ import { PageHeading } from '@/components/layout/PageHeading'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { HeroPattern } from '@/components/ui/HeroPattern'
 import { Prose } from '@/components/ui/Prose'
+import { t } from '@/content/messages'
 import { DEFAULT_LOCALE, RELEASED_LOCALES, toLocale } from '@/lib/locales'
+import { OG_IMAGES } from '@/lib/nav'
 import { NavSections } from './NavSections'
 import { TableOfContents } from './TableOfContents'
 
@@ -34,7 +36,17 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>
 }) {
   const locale = toLocale((await params).locale)
+  const description = t(locale, 'meta./.description')
   return {
+    description,
+    openGraph: {
+      title: 'BOTA Toolbox',
+      description,
+      url: localeUrl(locale),
+      siteName: 'BOTA Toolbox',
+      type: 'website',
+      images: OG_IMAGES,
+    },
     alternates: {
       canonical: localeUrl(locale),
       languages: {
