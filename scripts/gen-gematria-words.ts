@@ -16,14 +16,14 @@
 // Run with the repo's script runner: node --experimental-strip-types. It reads/
 // writes JSON directly (the @/@content path aliases don't resolve under node).
 
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 
+import { GematriaWordsSchema } from '../content/data/schemas.ts'
 import {
   GEMATRIA_SOURCES,
   type GematriaSourceId,
 } from '../src/content/data/gematria-sources.ts'
-import { GematriaWordsSchema } from '../content/data/schemas.ts'
 import {
   LETTER_VALUE,
   ROMAN_TO_BASE_GLYPH,
@@ -37,7 +37,12 @@ const STRONGS = join(ROOT, 'scripts/vendor/strongs-hebrew.source.json')
 // Files may be absent (a source still being extracted) — treated as empty.
 const NOTE_FILES: Record<string, string> = {
   'case-fundamentals': join(ROOT, 'scripts/vendor/paul-case.json'),
+  'case-notebooks': join(ROOT, 'scripts/vendor/gematria-notebooks.json'),
 }
+// A `sharded` note source's text, a file per hundred numbers:
+// public/data/gematria-notes/<id>/<n div 100>.json ({ number → text }).
+const SHARDS = join(ROOT, 'public/data/gematria-notes')
+const SHARD_SIZE = 100
 // Shipped as a STATIC FILE (not a bundled import): it's large — every value's
 // Crowley plus the full Hebrew Bible — so the app fetches it on demand instead
 // of inlining it into the gematria pages' JS. Hence /public, served at /data/….
@@ -64,6 +69,7 @@ interface OutEntry {
   significance?: string
   notes?: Record<string, string>
   words?: Record<string, Array<OutWord>>
+  sharded?: Array<string>
 }
 
 // Keep only Hebrew letters + single spaces (drops niqqud, abbreviation colons,
@@ -112,6 +118,7 @@ function setNote(value: number, id: GematriaSourceId, text: string) {
 // and may contain paragraph breaks we must preserve — so it is NOT run through
 // clean() (which collapses whitespace).
 let noteCount = 0
+const shards: Record<string, Map<number, Record<number, string>>> = {}
 for (const src of GEMATRIA_SOURCES) {
   if (src.kind !== 'note') continue
   const file = NOTE_FILES[src.id]
@@ -127,7 +134,16 @@ for (const src of GEMATRIA_SOURCES) {
     const value = Number(num)
     const t = (text ?? '').trim()
     if (!(Number.isInteger(value) && value > 0 && t)) continue
-    setNote(value, src.id, t)
+    if (src.sharded) {
+      // Into its hundred's file; the dictionary only records that it's there.
+      const shard = Math.floor(value / SHARD_SIZE)
+      const bucket = (shards[src.id] ??= new Map()).get(shard) ?? {}
+      bucket[value] = t
+      shards[src.id].set(shard, bucket)
+      ;(entryFor(value).sharded ??= []).push(src.id)
+    } else {
+      setNote(value, src.id, t)
+    }
     noteCount++
   }
 }
@@ -229,6 +245,7 @@ for (const value of [...entries.keys()].sort((a, b) => a - b)) {
     ...(e.significance ? { significance: e.significance } : null),
     ...(e.notes ? { notes: e.notes } : null),
     ...(e.words ? { words: e.words } : null),
+    ...(e.sharded ? { sharded: e.sharded } : null),
   }
 }
 
@@ -239,11 +256,26 @@ GematriaWordsSchema.parse(out)
 mkdirSync(dirname(OUT), { recursive: true })
 writeFileSync(OUT, JSON.stringify(out, null, 2) + '\n')
 
+// The shards: written afresh, so a hundred that no longer has text goes.
+rmSync(SHARDS, { recursive: true, force: true })
+let shardFiles = 0
+for (const [id, byShard] of Object.entries(shards)) {
+  mkdirSync(join(SHARDS, id), { recursive: true })
+  for (const [shard, bucket] of byShard) {
+    writeFileSync(
+      join(SHARDS, id, `${shard}.json`),
+      JSON.stringify(bucket) + '\n',
+    )
+    shardFiles++
+  }
+}
+
 console.log(
   `Wrote ${Object.keys(out).length} numbers → ${OUT.replace(ROOT + '/', '')}\n` +
     `  Notes (Paul Case): ${noteCount} entries across ${
       GEMATRIA_SOURCES.filter((s) => s.kind === 'note').length
     } sources\n` +
+    `  Shards: ${shardFiles} files → ${SHARDS.replace(ROOT + '/', '')}\n` +
     `  Crowley: ${crowleyWords} words\n` +
     `  Strong's: ${strongsWords} words across ${strongsByValue.size} values\n` +
     `  skipped ${skipped} Crowley source words with no usable Hebrew`,

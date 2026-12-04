@@ -7,7 +7,7 @@ import {
   GematriaActionKey,
   keypadTileClass,
 } from '@/components/gematria/GematriaKeypad'
-import { GematriaNoteSection } from '@/components/gematria/GematriaNoteSection'
+import { GematriaNoteSource } from '@/components/gematria/GematriaNoteSection'
 import { GematriaSources } from '@/components/gematria/GematriaSources'
 import { GematriaWordSection } from '@/components/gematria/GematriaWordSection'
 import { ToolLayout } from '@/components/layout/ToolLayout'
@@ -128,6 +128,10 @@ export function NumberDictionaryClient() {
         hasInput={!!digits}
         status={status}
         retry={retry}
+        onNumber={(n) => {
+          setDigits(String(n))
+          window.scrollTo({ top: 0, behavior: 'smooth' })
+        }}
       />
 
       {entry && entryHasContent(entry) && <GematriaSources />}
@@ -154,6 +158,7 @@ function isLinkable(
 function entryHasContent(entry: GematriaNumberEntry): boolean {
   if (entry.significance) return true
   if (entry.notes && Object.keys(entry.notes).length > 0) return true
+  if (entry.sharded && entry.sharded.length > 0) return true
   if (entry.words && Object.values(entry.words).some((w) => w.length > 0))
     return true
   return false
@@ -199,12 +204,14 @@ function Results({
   hasInput,
   status,
   retry,
+  onNumber,
 }: {
   number: number
   entry: ReturnType<typeof wordsForNumber>
   hasInput: boolean
   status: 'loading' | 'ready' | 'error'
   retry: () => void
+  onNumber: (n: number) => void
 }) {
   if (!hasInput) {
     return (
@@ -229,21 +236,22 @@ function Results({
   }
 
   // Each source's take on this number, in registry order: Paul Case notes
-  // first (number-keyed prose), then Crowley and Strong's word lists. Nothing
-  // is merged — every source is listed on its own.
+  // first (number-keyed prose: Occult Fundamentals, then the Gematria
+  // Notebooks, fetched from their shard), then Crowley and Strong's word
+  // lists. Nothing is merged — every source is listed on its own.
   return (
     <div className="space-y-6">
       {GEMATRIA_SOURCES.map((source) => {
         if (source.kind === 'note') {
-          const text = entry.notes?.[source.id]
-          return text ? (
-            <GematriaNoteSection
+          return (
+            <GematriaNoteSource
               key={source.id}
-              label={source.label}
-              text={text}
+              source={source}
+              entry={entry}
               number={number}
+              onNumber={onNumber}
             />
-          ) : null
+          )
         }
         const words = entry.words?.[source.id] ?? []
         // The number's own Sepher Sephiroth note is Crowley-sourced, so it

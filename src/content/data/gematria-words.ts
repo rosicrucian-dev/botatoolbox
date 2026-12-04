@@ -17,8 +17,11 @@
 import type { z } from 'zod'
 
 import { skeleton } from '@/lib/hebrewLetters'
+import type {
+  GematriaNumberEntrySchema,
+  GematriaWordSchema,
+} from '@content/data/schemas'
 import { type GematriaSourceId } from './gematria-sources'
-import type { GematriaNumberEntrySchema, GematriaWordSchema } from '@content/data/schemas'
 
 export type GematriaWord = z.infer<typeof GematriaWordSchema>
 export type GematriaNumberEntry = z.infer<typeof GematriaNumberEntrySchema>
@@ -71,4 +74,42 @@ export function wordMatchesForSpelling(
     if (matches.length) out[id as GematriaSourceId] = matches
   }
   return out
+}
+
+// ── Sharded note sources (gematria-sources.ts: `sharded`) ──────────────────
+// Their text is not in the dictionary file but in a file per hundred numbers,
+// /data/gematria-notes/<id>/<n div 100>.json, fetched when a number of that
+// hundred is shown and cached for the page session, like the dictionary.
+
+const SHARD_SIZE = 100
+const shardCache = new Map<string, Promise<Record<string, string>>>()
+
+// Whether `entry` has text from note source `id`, inline or in a shard.
+export function hasNote(
+  entry: GematriaNumberEntry | undefined,
+  id: GematriaSourceId,
+): boolean {
+  return !!entry?.notes?.[id] || !!entry?.sharded?.includes(id)
+}
+
+// The text of sharded note source `id` for number `n` (undefined if none).
+export function fetchShardedNote(
+  id: GematriaSourceId,
+  n: number,
+): Promise<string | undefined> {
+  const url = `/data/gematria-notes/${id}/${Math.floor(n / SHARD_SIZE)}.json`
+  let shard = shardCache.get(url)
+  if (!shard) {
+    shard = fetch(url)
+      .then((r) => {
+        if (!r.ok) throw new Error(`gematria notes: HTTP ${r.status}`)
+        return r.json() as Promise<Record<string, string>>
+      })
+      .catch((err) => {
+        shardCache.delete(url) // a failure is not cached: a retry refetches
+        throw err
+      })
+    shardCache.set(url, shard)
+  }
+  return shard.then((s) => s[String(n)])
 }

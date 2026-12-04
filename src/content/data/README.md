@@ -123,8 +123,10 @@ in `schemas.ts`, but a large generated file (e.g. `gematria-words.json`)
 is validated **once in the generator** rather than `.parse()`'d at
 runtime — the data module casts and infers its types from the schema.
 These files are large, so they live in `public/` and are **fetched on
-demand** (via `fetchGematriaDict`) instead of bundled. The gematria output
-is committed; the search indexes (`*-search*.json`, `recordings-snippets/`)
+demand** (via `fetchGematriaDict`) instead of bundled; a note source too
+large even for that (the Gematria Notebooks) is `sharded` into a file per
+hundred numbers, fetched when a number is shown (`fetchShardedNote`). The
+gematria output is committed; the search indexes (`*-search*.json`, `recordings-snippets/`)
 are gitignored and rebuilt by `prebuild` on every build. See
 `public/data/README.md` for the file ↔ generator ↔ source table.
 

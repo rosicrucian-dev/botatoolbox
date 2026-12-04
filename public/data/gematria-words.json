@@ -1,6 +1,9 @@
 {
   "1": {
-    "significance": "The Mystic number of Kether. S. P. M."
+    "significance": "The Mystic number of Kether. S. P. M.",
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "2": {
     "significance": "S. S. F.",
@@ -11,7 +14,10 @@
           "text": "[Abbreviation for 422, ARYK ANPYN, q.v.]"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "3": {
     "significance": "♄. The Mystic Number of Chokmah",
@@ -46,7 +52,10 @@
           "ref": "H3"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "4": {
     "significance": "The Number of Abra-Melin Princes. ♃.",
@@ -75,7 +84,10 @@
           "ref": "H1341"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "5": {
     "significance": "♂",
@@ -145,7 +157,10 @@
           "ref": "H1668"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "6": {
     "significance": "☉. The Mystic Number of Binah",
@@ -208,7 +223,10 @@
           "ref": "H1887"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "7": {
     "significance": "♀",
@@ -318,7 +336,10 @@
           "ref": "H1709"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "8": {
     "significance": "The Number of Abra-Melin Sub-Princes, and of the Servitors of Oriens. ☿",
@@ -427,7 +448,10 @@
           "ref": "H1717"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "9": {
     "significance": "♄. ☽",
@@ -572,7 +596,10 @@
           "ref": "H1906"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "10": {
     "significance": "The Mystic Number of Chesed. Elementorum Sphaera. The Number of Abra-Melin Servitors of Amaimon and Ariton",
@@ -706,7 +733,10 @@
           "ref": "H2243"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "11": {
     "notes": {
@@ -848,7 +878,10 @@
           "ref": "H2869"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "12": {
     "notes": {
@@ -1045,7 +1078,10 @@
           "ref": "H2868"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "13": {
     "notes": {
@@ -1262,7 +1298,10 @@
           "ref": "H2968"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "14": {
     "notes": {
@@ -1425,7 +1464,10 @@
           "ref": "H3028"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "15": {
     "significance": "SUM (1 - (3x3)) / 3. The Mystic Number of Geburah. The Number of Abra-Melin Servitors of Asmodee and Magot, and of Paimon",
@@ -1603,7 +1645,10 @@
           "ref": "H3050"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "16": {
     "significance": "The Number of Abra-Melin Servitors of Asmodee",
@@ -1755,7 +1800,10 @@
           "ref": "H2969"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "17": {
     "words": {
@@ -1989,7 +2037,10 @@
           "ref": "H3053"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "18": {
     "notes": {
@@ -2100,7 +2151,10 @@
           "ref": "H3102"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "19": {
     "notes": {
@@ -2286,7 +2340,10 @@
           "ref": "H3097"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "20": {
     "significance": "The Number of Abra-Melin Servitors of Amaimon",
@@ -2407,7 +2464,10 @@
           "ref": "H3103"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "21": {
     "significance": "The Mystic Number of Tiphareth",
@@ -2523,7 +2583,10 @@
           "ref": "H3191"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "22": {
     "significance": "The Number of Abra-Melin Servitors of Ariton",
@@ -2646,7 +2709,10 @@
           "ref": "H3162"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "23": {
     "words": {
@@ -2770,7 +2836,10 @@
           "ref": "H3511"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "24": {
     "significance": "The Number of the 'Elders' in the Apocalypse",
@@ -2894,7 +2963,10 @@
           "ref": "H3537"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "25": {
     "words": {
@@ -3011,7 +3083,10 @@
           "ref": "H3542"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "26": {
     "significance": "The Numbers of the Sephiroth of the Middle Pillar, 1 + 6 + 9 + 10",
@@ -3113,7 +3188,10 @@
           "ref": "H3551"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "27": {
     "significance": "3rd Rt",
@@ -3169,7 +3247,10 @@
           "ref": "H3518"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "28": {
     "significance": "The Mystic Number of Netzach",
@@ -3263,7 +3344,10 @@
           "ref": "H3581"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "29": {
     "words": {
@@ -3324,7 +3408,10 @@
           "ref": "H3577"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "30": {
     "words": {
@@ -3423,7 +3510,10 @@
           "ref": "H3588"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "31": {
     "words": {
@@ -3524,7 +3614,10 @@
           "ref": "H3809"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "32": {
     "significance": "The Number of Abramelin Servitors 25 of Astarot",
@@ -3642,7 +3735,10 @@
           "ref": "H3820"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "33": {
     "notes": {
@@ -3749,7 +3845,10 @@
           "ref": "H3849"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "34": {
     "significance": "SUM (1 - (4 x 4)) / 4. ♃",
@@ -3870,7 +3969,10 @@
           "ref": "H3850"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "35": {
     "notes": {
@@ -3933,7 +4035,10 @@
           "ref": "H3065"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "36": {
     "significance": "= ☉. The Mystic Number of Hod",
@@ -4078,7 +4183,10 @@
           "ref": "H3812"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "37": {
     "notes": {
@@ -4282,7 +4390,10 @@
           "ref": "H3863"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "38": {
     "words": {
@@ -4412,7 +4523,10 @@
           "ref": "H3893"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "39": {
     "words": {
@@ -4524,7 +4638,10 @@
           "ref": "H3910"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "40": {
     "notes": {
@@ -4688,7 +4805,10 @@
           "ref": "H3865"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "41": {
     "words": {
@@ -4859,7 +4979,10 @@
           "ref": "H3964"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "42": {
     "significance": "The Number of the letters of a great name of GOD terrible and strong, and of the Assessors of the Dead",
@@ -5015,7 +5138,10 @@
           "ref": "H3852"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "43": {
     "words": {
@@ -5113,7 +5239,10 @@
           "ref": "H3870"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "44": {
     "significance": "220 / 5",
@@ -5300,7 +5429,10 @@
           "ref": "H4055"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "45": {
     "significance": "The Mystic Number of Jesod",
@@ -5485,7 +5617,10 @@
           "ref": "H4101"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "46": {
     "words": {
@@ -5625,7 +5760,10 @@
           "ref": "H3969"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "47": {
     "words": {
@@ -5728,7 +5866,10 @@
           "ref": "H4022"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "48": {
     "notes": {
@@ -5922,7 +6063,10 @@
           "ref": "H4221"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "49": {
     "significance": "The Number of Abra-Melin Servitors of Beelzebub. ♀",
@@ -6105,7 +6249,10 @@
           "ref": "H4223"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "50": {
     "notes": {
@@ -6278,7 +6425,10 @@
           "ref": "H4310"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "51": {
     "words": {
@@ -6414,7 +6564,10 @@
           "ref": "H4996"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "52": {
     "notes": {
@@ -6625,7 +6778,10 @@
           "ref": "H5011"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "53": {
     "significance": "The Number of Abra-Melin Servitors of Astarot and Asmodee",
@@ -6750,7 +6906,10 @@
           "ref": "H5013"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "54": {
     "words": {
@@ -6906,7 +7065,10 @@
           "ref": "H5067"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "55": {
     "significance": "The Mystic Number of Malkuth",
@@ -7108,7 +7270,10 @@
           "ref": "H5089"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "56": {
     "notes": {
@@ -7239,7 +7404,10 @@
           "ref": "H5070"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "57": {
     "notes": {
@@ -7438,7 +7606,10 @@
           "ref": "H5106"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "58": {
     "words": {
@@ -7662,7 +7833,10 @@
           "ref": "H5146"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "59": {
     "words": {
@@ -7766,7 +7940,10 @@
           "ref": "H5079"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "60": {
     "words": {
@@ -7966,7 +8143,10 @@
           "ref": "H5204"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "61": {
     "notes": {
@@ -8133,7 +8313,10 @@
           "ref": "H5116"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "62": {
     "words": {
@@ -8237,7 +8420,10 @@
           "ref": "H5137"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "63": {
     "words": {
@@ -8413,7 +8599,10 @@
           "ref": "H5435"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "64": {
     "significance": "= 4 to the 3rd power = 2 to the 6th power. ☿",
@@ -8537,7 +8726,10 @@
           "ref": "H5465"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "65": {
     "significance": "SUM (1 - (5 x 5)) / 5. The Number of Abra-Melin Servitors of Magot and Kore",
@@ -8693,7 +8885,10 @@
           "ref": "H5120"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "66": {
     "significance": "The Mystic Number of the Qliphoth, and of the Great Work.",
@@ -8844,7 +9039,10 @@
           "ref": "H5429"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "67": {
     "notes": {
@@ -8978,7 +9176,10 @@
           "ref": "H5471"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "68": {
     "words": {
@@ -9096,7 +9297,10 @@
           "ref": "H5109"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "69": {
     "words": {
@@ -9211,7 +9415,10 @@
           "ref": "H5473"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "70": {
     "words": {
@@ -9358,7 +9565,10 @@
           "ref": "H5498"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "71": {
     "words": {
@@ -9552,7 +9762,10 @@
           "ref": "H5218"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "72": {
     "significance": "[72 x 3 = 216, ARYH; vide K.D. L.C.K. p. 151.] There are 72 quinaries (spaces of 5 Degree) in the Zodiac. The Shemhamphorasch or 'divided name' of GOD consists of 72 triliteral names, which by adding YH or AL give 72 angels. Vide Lib. DCCLXXVII",
@@ -9680,7 +9893,10 @@
           "ref": "H5646"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "73": {
     "notes": {
@@ -9821,7 +10037,10 @@
           "ref": "H5509"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "74": {
     "notes": {
@@ -9952,7 +10171,10 @@
           "ref": "H5708"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "75": {
     "words": {
@@ -10133,7 +10355,10 @@
           "ref": "H5709"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "76": {
     "words": {
@@ -10268,7 +10493,10 @@
           "ref": "H5652"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "77": {
     "words": {
@@ -10390,7 +10618,10 @@
           "ref": "H5797"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "78": {
     "significance": "There are 78 cards in the Tarot. The Mystic Number of Kether as Hua. The sum of the Key-Numbers of the Supernal Beard.",
@@ -10615,7 +10846,10 @@
           "ref": "H5798"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "79": {
     "words": {
@@ -10752,7 +10986,10 @@
           "ref": "H5842"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "80": {
     "notes": {
@@ -10917,7 +11154,10 @@
           "ref": "H5857"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "81": {
     "significance": "= 4 Rt. 3 to the 4 power . ☽",
@@ -11087,7 +11327,10 @@
           "ref": "H5755"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "82": {
     "words": {
@@ -11229,7 +11472,10 @@
           "ref": "H5804"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "83": {
     "words": {
@@ -11403,7 +11649,10 @@
           "ref": "H6291"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "84": {
     "significance": "7 x 12; or (2 to the 2nd power +3)x (2 to the 2ndpower x 3) — hence esteemed by some",
@@ -11573,7 +11822,10 @@
           "ref": "H5844"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "85": {
     "notes": {
@@ -11704,7 +11956,10 @@
           "ref": "H6311"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "86": {
     "notes": {
@@ -11819,7 +12074,10 @@
           "ref": "H6285"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "87": {
     "words": {
@@ -12024,7 +12282,10 @@
           "ref": "H6337"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "88": {
     "words": {
@@ -12157,7 +12418,10 @@
           "ref": "H6341"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "89": {
     "words": {
@@ -12276,7 +12540,10 @@
           "ref": "H6313"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "90": {
     "notes": {
@@ -12466,7 +12733,10 @@
           "ref": "H5808"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "91": {
     "significance": "The Mystic Number of Kether as Achad. The Number of Paths in the Supernal Beard; according to the number of the Letters, כ = 11, etc.",
@@ -12685,7 +12955,10 @@
           "ref": "H5673"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "92": {
     "notes": {
@@ -12826,7 +13099,10 @@
           "ref": "H6632"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "93": {
     "words": {
@@ -12968,7 +13244,10 @@
           "ref": "H6635"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "94": {
     "words": {
@@ -13138,7 +13417,10 @@
           "ref": "H6655"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "95": {
     "words": {
@@ -13360,7 +13642,10 @@
           "ref": "H6656"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "96": {
     "words": {
@@ -13507,7 +13792,10 @@
           "ref": "H6673"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "97": {
     "words": {
@@ -13710,7 +13998,10 @@
           "ref": "H6674"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "98": {
     "words": {
@@ -13873,7 +14164,10 @@
           "ref": "H6703"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "99": {
     "words": {
@@ -13952,7 +14246,10 @@
           "ref": "H6678"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "100": {
     "notes": {
@@ -14183,7 +14480,10 @@
           "ref": "H6716"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "101": {
     "words": {
@@ -14329,7 +14629,10 @@
           "ref": "H6892"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "102": {
     "words": {
@@ -14462,7 +14765,10 @@
           "ref": "H6894"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "103": {
     "words": {
@@ -14638,7 +14944,10 @@
           "ref": "H6717"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "104": {
     "notes": {
@@ -14788,7 +15097,10 @@
           "ref": "H6895"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "105": {
     "words": {
@@ -14974,7 +15286,10 @@
           "ref": "H6723"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "106": {
     "notes": {
@@ -15109,7 +15424,10 @@
           "ref": "H6957"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "107": {
     "words": {
@@ -15239,7 +15557,10 @@
           "ref": "H6958"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "108": {
     "significance": "x 3 to the 3rd power : hence used as the number of beads of a rosary by some sects",
@@ -15412,7 +15733,10 @@
           "ref": "H6915"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "109": {
     "words": {
@@ -15538,7 +15862,10 @@
           "ref": "H6985"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "110": {
     "words": {
@@ -15762,7 +16089,10 @@
           "ref": "H6949"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "111": {
     "significance": "The Number of Abra-Melin Servitors of O.P.A.A. SUM (1 - (6 x 6))/6. ☉",
@@ -15952,7 +16282,10 @@
           "ref": "H6987"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "112": {
     "words": {
@@ -16048,7 +16381,10 @@
           "ref": "H6919"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "113": {
     "words": {
@@ -16178,7 +16514,10 @@
           "ref": "H6389"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "114": {
     "words": {
@@ -16307,7 +16646,10 @@
           "ref": "H5978"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "115": {
     "words": {
@@ -16501,7 +16843,10 @@
           "ref": "H7006"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "116": {
     "words": {
@@ -16609,7 +16954,10 @@
           "ref": "H6706"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "117": {
     "words": {
@@ -16704,7 +17052,10 @@
           "ref": "H6396"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "118": {
     "words": {
@@ -16858,7 +17209,10 @@
           "ref": "H6990"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "119": {
     "words": {
@@ -17001,7 +17355,10 @@
           "ref": "H7007"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "120": {
     "significance": ": 5 = SUM (1 - 15): — ה being the 5th Path",
@@ -17240,7 +17597,10 @@
           "ref": "H6738"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "121": {
     "words": {
@@ -17379,7 +17739,10 @@
           "ref": "H6739"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "122": {
     "words": {
@@ -17455,7 +17818,10 @@
           "ref": "H6025"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "123": {
     "words": {
@@ -17553,7 +17919,10 @@
           "ref": "H6028"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "124": {
     "words": {
@@ -17658,7 +18027,10 @@
           "ref": "H6029"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "125": {
     "words": {
@@ -17803,7 +18175,10 @@
           "ref": "H6741"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "126": {
     "words": {
@@ -17914,7 +18289,10 @@
           "ref": "H6708"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "127": {
     "words": {
@@ -17955,7 +18333,10 @@
           "ref": "H5821"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "128": {
     "words": {
@@ -18068,7 +18449,10 @@
           "ref": "H6744"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "129": {
     "words": {
@@ -18159,7 +18543,10 @@
           "ref": "H6412"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "130": {
     "notes": {
@@ -18412,7 +18799,10 @@
           "ref": "H7032"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "131": {
     "words": {
@@ -18597,7 +18987,10 @@
           "ref": "H6772"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "132": {
     "words": {
@@ -18677,7 +19070,10 @@
           "ref": "H6905"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "133": {
     "words": {
@@ -18751,7 +19147,10 @@
           "ref": "H6745"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "134": {
     "words": {
@@ -18853,7 +19252,10 @@
           "ref": "H6776"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "135": {
     "words": {
@@ -19031,7 +19433,10 @@
           "ref": "H7035"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "136": {
     "significance": "♃",
@@ -19145,7 +19550,10 @@
           "ref": "H6963"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "137": {
     "words": {
@@ -19214,7 +19622,10 @@
           "ref": "H5242"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "138": {
     "words": {
@@ -19395,7 +19806,10 @@
           "ref": "H6780"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "139": {
     "words": {
@@ -19512,7 +19926,10 @@
           "ref": "H7038"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "140": {
     "words": {
@@ -19749,7 +20166,10 @@
           "ref": "H7040"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "141": {
     "words": {
@@ -19875,7 +20295,10 @@
           "ref": "H6792"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "142": {
     "words": {
@@ -19953,7 +20376,10 @@
           "ref": "H5822"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "143": {
     "words": {
@@ -20024,7 +20450,10 @@
           "ref": "H6636"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "144": {
     "words": {
@@ -20100,7 +20529,10 @@
           "ref": "H6925"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "145": {
     "significance": "The numerical value of the 13 Paths of the Beard of Microprosophus",
@@ -20205,7 +20637,10 @@
           "ref": "H7054"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "146": {
     "words": {
@@ -20315,7 +20750,10 @@
           "ref": "H6965"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "147": {
     "significance": "The four Names in the Lesser Ritual of the Pentagram;",
@@ -20363,7 +20801,10 @@
           "ref": "H5876"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "148": {
     "notes": {
@@ -20532,7 +20973,10 @@
           "ref": "H7058"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "149": {
     "words": {
@@ -20593,7 +21037,10 @@
           "ref": "H7059"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "150": {
     "words": {
@@ -20807,7 +21254,10 @@
           "ref": "H7064"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "151": {
     "words": {
@@ -20955,7 +21405,10 @@
           "ref": "H7067"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "152": {
     "words": {
@@ -21005,7 +21458,10 @@
           "ref": "H5346"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "153": {
     "words": {
@@ -21062,7 +21518,10 @@
           "ref": "H6709"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "154": {
     "words": {
@@ -21154,7 +21613,10 @@
           "ref": "H6933"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "155": {
     "words": {
@@ -21270,7 +21732,10 @@
           "ref": "H7071"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "156": {
     "significance": "12 x 13, the number of letters in each 'tablet of Enoch'",
@@ -21438,7 +21903,10 @@
           "ref": "H7068"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "157": {
     "words": {
@@ -21553,7 +22021,10 @@
           "ref": "H7073"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "158": {
     "words": {
@@ -21613,7 +22084,10 @@
           "ref": "H5599"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "159": {
     "words": {
@@ -21684,7 +22158,10 @@
           "ref": "H6997"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "160": {
     "significance": "[Vide I.R.Q. 652]",
@@ -21942,7 +22419,10 @@
           "ref": "H7044"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "161": {
     "words": {
@@ -21992,7 +22472,10 @@
           "ref": "H6326"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "162": {
     "significance": "Nine Paths of the Inferior Beard; 14 + 15 + ... + 22 =",
@@ -22078,7 +22561,10 @@
           "ref": "H6648"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "163": {
     "words": {
@@ -22104,7 +22590,10 @@
           "ref": "H4253"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "164": {
     "words": {
@@ -22158,7 +22647,10 @@
           "ref": "H6806"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "165": {
     "words": {
@@ -22281,7 +22773,10 @@
           "ref": "H7045"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "166": {
     "words": {
@@ -22388,7 +22883,10 @@
           "ref": "H5983"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "167": {
     "words": {
@@ -22414,7 +22912,10 @@
           "ref": "H7074"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "168": {
     "words": {
@@ -22446,7 +22947,10 @@
           "ref": "H6641"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "169": {
     "words": {
@@ -22478,7 +22982,10 @@
           "ref": "H6807"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "170": {
     "words": {
@@ -22729,7 +23236,10 @@
           "ref": "H7060"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "171": {
     "words": {
@@ -22788,7 +23298,10 @@
           "ref": "H4688"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "172": {
     "words": {
@@ -22872,7 +23385,10 @@
           "ref": "H6906"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "173": {
     "words": {
@@ -22903,7 +23419,10 @@
           "ref": "H4254"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "174": {
     "words": {
@@ -22944,7 +23463,10 @@
           "ref": "H6821"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "175": {
     "significance": "SUM (1 - (7 x 7))/7) ♀",
@@ -23024,7 +23546,10 @@
           "ref": "H6824"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "176": {
     "words": {
@@ -23129,7 +23654,10 @@
           "ref": "H6970"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "177": {
     "words": {
@@ -23197,7 +23725,10 @@
           "ref": "H7055"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "178": {
     "words": {
@@ -23262,7 +23793,10 @@
           "ref": "H6959"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "179": {
     "words": {
@@ -23289,7 +23823,10 @@
           "ref": "H5196"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "180": {
     "words": {
@@ -23391,7 +23928,10 @@
           "ref": "H6798"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "181": {
     "words": {
@@ -23433,7 +23973,10 @@
           "ref": "H7087"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "182": {
     "words": {
@@ -23481,7 +24024,10 @@
           "ref": "H6631"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "183": {
     "words": {
@@ -23492,7 +24038,10 @@
           "ref": "H4255"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "184": {
     "words": {
@@ -23544,7 +24093,10 @@
           "ref": "H7088"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "185": {
     "words": {
@@ -23696,7 +24248,10 @@
           "ref": "H7036"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "187": {
     "words": {
@@ -23741,7 +24296,10 @@
           "ref": "H6774"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "188": {
     "words": {
@@ -23787,7 +24345,10 @@
           "ref": "H6493"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "189": {
     "words": {
@@ -23828,7 +24389,10 @@
           "ref": "H7089"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "190": {
     "words": {
@@ -24025,7 +24589,10 @@
           "ref": "H7093"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "191": {
     "words": {
@@ -24074,7 +24641,10 @@
           "ref": "H6630"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "192": {
     "words": {
@@ -24125,7 +24695,10 @@
           "ref": "H7095"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "193": {
     "words": {
@@ -24146,7 +24719,10 @@
           "ref": "H7091"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "194": {
     "words": {
@@ -24178,7 +24754,10 @@
           "ref": "H6664"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "195": {
     "words": {
@@ -24254,7 +24833,10 @@
           "ref": "H7098"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "196": {
     "words": {
@@ -24340,7 +24922,10 @@
           "ref": "H7099"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "197": {
     "words": {
@@ -24366,7 +24951,10 @@
           "ref": "H6910"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "198": {
     "words": {
@@ -24403,7 +24991,10 @@
           "ref": "H7100"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "199": {
     "words": {
@@ -24425,7 +25016,10 @@
           "ref": "H6666"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "200": {
     "words": {
@@ -24616,7 +25210,10 @@
           "ref": "H7081"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "201": {
     "words": {
@@ -24638,7 +25235,10 @@
           "ref": "H6977"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "202": {
     "words": {
@@ -24735,7 +25335,10 @@
           "ref": "H7230"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "203": {
     "words": {
@@ -24842,7 +25445,10 @@
           "ref": "H6494"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "204": {
     "words": {
@@ -24947,7 +25553,10 @@
           "ref": "H7232"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "205": {
     "words": {
@@ -25096,7 +25705,10 @@
           "ref": "H7263"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "206": {
     "words": {
@@ -25220,7 +25832,10 @@
           "ref": "H7299"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "207": {
     "notes": {
@@ -25417,7 +26032,10 @@
           "ref": "H7328"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "208": {
     "words": {
@@ -25606,7 +26224,10 @@
           "ref": "H7286"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "209": {
     "words": {
@@ -25785,7 +26406,10 @@
           "ref": "H7287"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "210": {
     "words": {
@@ -26211,7 +26835,10 @@
           "ref": "H7377"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "211": {
     "words": {
@@ -26382,7 +27009,10 @@
           "ref": "H7373"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "212": {
     "words": {
@@ -26545,7 +27175,10 @@
           "ref": "H7379"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "213": {
     "words": {
@@ -26670,7 +27303,10 @@
           "ref": "H7347"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "214": {
     "words": {
@@ -26813,7 +27449,10 @@
           "ref": "H7307"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "215": {
     "words": {
@@ -26981,7 +27620,10 @@
           "ref": "H7269"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "216": {
     "significance": "3rd Rt.of",
@@ -27120,7 +27762,10 @@
           "ref": "H7242"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "217": {
     "words": {
@@ -27265,7 +27910,10 @@
           "ref": "H7334"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "218": {
     "words": {
@@ -27396,7 +28044,10 @@
           "ref": "H7381"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "219": {
     "words": {
@@ -27652,7 +28303,10 @@
           "ref": "H7391"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "221": {
     "significance": "Left-handed Svastika, drawn on the square of ♂ given by Agrippa. Cf. 231",
@@ -27759,7 +28413,10 @@
           "ref": "H7310"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "222": {
     "words": {
@@ -27891,7 +28548,10 @@
           "ref": "H7395"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "223": {
     "words": {
@@ -27917,7 +28577,10 @@
           "ref": "H6909"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "224": {
     "words": {
@@ -27995,7 +28658,10 @@
           "ref": "H4663"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "225": {
     "words": {
@@ -28097,7 +28763,10 @@
           "ref": "H7397"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "226": {
     "words": {
@@ -28139,7 +28808,10 @@
           "ref": "H6829"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "227": {
     "words": {
@@ -28243,7 +28915,10 @@
           "ref": "H7396"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "228": {
     "words": {
@@ -28332,7 +29007,10 @@
           "ref": "H7398"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "230": {
     "words": {
@@ -28460,7 +29138,10 @@
           "ref": "H7062"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "231": {
     "significance": "Right-handed Svastika, drawn on Sq. of ♂",
@@ -28492,7 +29173,10 @@
           "ref": "H5313"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "232": {
     "significance": "Sum of the Four Ways of spelling TETRAGRAMMATON in the Four Worlds",
@@ -28557,7 +29241,10 @@
           "ref": "H3524"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "233": {
     "words": {
@@ -28633,7 +29320,10 @@
           "ref": "H7272"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "234": {
     "words": {
@@ -28655,7 +29345,10 @@
           "ref": "H6450"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "235": {
     "words": {
@@ -28687,7 +29380,10 @@
           "ref": "H6846"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "236": {
     "words": {
@@ -28758,7 +29454,10 @@
           "ref": "H6837"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "237": {
     "words": {
@@ -28805,7 +29504,10 @@
           "ref": "H7247"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "238": {
     "words": {
@@ -28841,7 +29543,10 @@
           "ref": "H7354"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "239": {
     "words": {
@@ -28875,7 +29580,10 @@
           "ref": "H1486"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "240": {
     "words": {
@@ -29012,7 +29720,10 @@
           "ref": "H7410"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "241": {
     "words": {
@@ -29109,7 +29820,10 @@
           "ref": "H7214"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "242": {
     "words": {
@@ -29175,7 +29889,10 @@
           "ref": "H6911"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "243": {
     "words": {
@@ -29279,7 +29996,10 @@
           "ref": "H7276"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "244": {
     "words": {
@@ -29330,7 +30050,10 @@
           "ref": "H7290"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "245": {
     "words": {
@@ -29440,7 +30163,10 @@
           "ref": "H7415"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "246": {
     "words": {
@@ -29557,7 +30283,10 @@
           "ref": "H7315"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "247": {
     "words": {
@@ -29660,7 +30389,10 @@
           "ref": "H7335"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "248": {
     "words": {
@@ -29815,7 +30547,10 @@
           "ref": "H7420"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "249": {
     "words": {
@@ -29880,7 +30615,10 @@
           "ref": "H4804"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "250": {
     "words": {
@@ -30025,7 +30763,10 @@
           "ref": "H7438"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "251": {
     "words": {
@@ -30120,7 +30861,10 @@
           "ref": "H7317"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "252": {
     "words": {
@@ -30187,7 +30931,10 @@
           "ref": "H7208"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "253": {
     "words": {
@@ -30283,7 +31030,10 @@
           "ref": "H7361"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "254": {
     "words": {
@@ -30383,7 +31133,10 @@
           "ref": "H7349"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "255": {
     "words": {
@@ -30531,7 +31284,10 @@
           "ref": "H7441"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "256": {
     "significance": "= 4th Rt 8th Rt. 4 to the 4th power = 2 to the 8th power = 256",
@@ -30594,7 +31350,10 @@
           "ref": "H7020"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "257": {
     "words": {
@@ -30692,7 +31451,10 @@
           "ref": "H7336"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "258": {
     "words": {
@@ -30752,7 +31514,10 @@
           "ref": "H5170"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "259": {
     "words": {
@@ -30812,7 +31577,10 @@
           "ref": "H7205"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "260": {
     "significance": "SUM (1 - (8 x 8))/8. ☿",
@@ -31002,7 +31770,10 @@
           "ref": "H7424"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "261": {
     "words": {
@@ -31068,7 +31839,10 @@
           "ref": "H4179"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "262": {
     "words": {
@@ -31151,7 +31925,10 @@
           "ref": "H5621"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "263": {
     "words": {
@@ -31209,7 +31986,10 @@
           "ref": "H7333"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "264": {
     "words": {
@@ -31282,7 +32062,10 @@
           "ref": "H5624"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "265": {
     "significance": "::6",
@@ -31373,7 +32156,10 @@
           "ref": "H7446"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "266": {
     "words": {
@@ -31428,7 +32214,10 @@
           "ref": "H5495"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "267": {
     "words": {
@@ -31482,7 +32271,10 @@
           "ref": "H5139"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "268": {
     "words": {
@@ -31569,7 +32361,10 @@
           "ref": "H5629"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "269": {
     "words": {
@@ -31614,7 +32409,10 @@
           "ref": "H7206"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "270": {
     "words": {
@@ -31751,7 +32549,10 @@
           "ref": "H7455"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "271": {
     "words": {
@@ -31796,7 +32597,10 @@
           "ref": "H4351"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "272": {
     "words": {
@@ -31974,7 +32778,10 @@
           "ref": "H7458"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "273": {
     "words": {
@@ -32067,7 +32874,10 @@
           "ref": "H7282"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "274": {
     "words": {
@@ -32218,7 +33028,10 @@
           "ref": "H7465"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "276": {
     "words": {
@@ -32313,7 +33126,10 @@
           "ref": "H7466"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "277": {
     "words": {
@@ -32411,7 +33227,10 @@
           "ref": "H6161"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "278": {
     "words": {
@@ -32475,7 +33294,10 @@
           "ref": "H5830"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "279": {
     "words": {
@@ -32497,7 +33319,10 @@
           "ref": "H5849"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "280": {
     "significance": "[7 x 40, the Squares of the walls of the Vault. See Equinox I. 3. p. 222]",
@@ -32683,7 +33508,10 @@
           "ref": "H7473"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "281": {
     "words": {
@@ -32794,7 +33622,10 @@
           "ref": "H7498"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "282": {
     "words": {
@@ -32845,7 +33676,10 @@
           "ref": "H6163"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "283": {
     "words": {
@@ -32920,7 +33754,10 @@
           "ref": "H7274"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "284": {
     "words": {
@@ -33001,7 +33838,10 @@
           "ref": "H7502"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "285": {
     "words": {
@@ -33082,7 +33922,10 @@
           "ref": "H7504"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "286": {
     "words": {
@@ -33149,7 +33992,10 @@
           "ref": "H7499"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "287": {
     "words": {
@@ -33208,7 +34054,10 @@
           "ref": "H7505"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "288": {
     "words": {
@@ -33312,7 +34161,10 @@
           "ref": "H7506"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "289": {
     "words": {
@@ -33393,7 +34245,10 @@
           "ref": "H6528"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "290": {
     "words": {
@@ -33515,7 +34370,10 @@
           "ref": "H7518"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "291": {
     "words": {
@@ -33592,7 +34450,10 @@
           "ref": "H7519"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "292": {
     "words": {
@@ -33717,7 +34578,10 @@
           "ref": "H7258"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "293": {
     "words": {
@@ -33744,7 +34608,10 @@
           "ref": "H4210"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "294": {
     "words": {
@@ -33789,7 +34656,10 @@
           "ref": "H7520"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "295": {
     "words": {
@@ -33859,7 +34729,10 @@
           "ref": "H7521"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "296": {
     "words": {
@@ -33939,7 +34812,10 @@
           "ref": "H7417"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "297": {
     "words": {
@@ -34035,7 +34911,10 @@
           "ref": "H6677"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "298": {
     "words": {
@@ -34154,7 +35033,10 @@
           "ref": "H7524"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "299": {
     "words": {
@@ -34191,7 +35073,10 @@
           "ref": "H7507"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "300": {
     "words": {
@@ -34441,7 +35326,10 @@
           "ref": "H7536"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "301": {
     "words": {
@@ -34536,7 +35424,10 @@
           "ref": "H7525"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "302": {
     "words": {
@@ -34654,7 +35545,10 @@
           "ref": "H7538"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "303": {
     "words": {
@@ -34706,7 +35600,10 @@
           "ref": "H7614"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "304": {
     "words": {
@@ -34835,7 +35732,10 @@
           "ref": "H7701"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "305": {
     "words": {
@@ -34975,7 +35875,10 @@
           "ref": "H7716"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "306": {
     "words": {
@@ -35104,7 +36007,10 @@
           "ref": "H7683"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "307": {
     "words": {
@@ -35185,7 +36091,10 @@
           "ref": "H7724"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "308": {
     "words": {
@@ -35402,7 +36311,10 @@
           "ref": "H7808"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "309": {
     "words": {
@@ -35501,7 +36413,10 @@
           "ref": "H7846"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "310": {
     "words": {
@@ -35782,7 +36697,10 @@
           "ref": "H7862"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "311": {
     "words": {
@@ -35925,7 +36843,10 @@
           "ref": "H7864"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "312": {
     "significance": "26 x 12, the Twelve Banners",
@@ -36051,7 +36972,10 @@
           "ref": "H7869"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "313": {
     "words": {
@@ -36113,7 +37037,10 @@
           "ref": "H7873"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "314": {
     "words": {
@@ -36232,7 +37159,10 @@
           "ref": "H7875"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "315": {
     "words": {
@@ -36375,7 +37305,10 @@
           "ref": "H7876"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "316": {
     "significance": "The Number of Servitors of Abra-Melin Sub-Princes",
@@ -36480,7 +37413,10 @@
           "ref": "H7817"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "317": {
     "words": {
@@ -36588,7 +37524,10 @@
           "ref": "H7872"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "318": {
     "words": {
@@ -36694,7 +37633,10 @@
           "ref": "H7880"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "319": {
     "words": {
@@ -36740,7 +37682,10 @@
           "ref": "H7885"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "320": {
     "words": {
@@ -36894,7 +37839,10 @@
           "ref": "H7900"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "321": {
     "words": {
@@ -36948,7 +37896,10 @@
           "ref": "H6502"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "322": {
     "words": {
@@ -37028,7 +37979,10 @@
           "ref": "H7901"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "323": {
     "words": {
@@ -37073,7 +38027,10 @@
           "ref": "H7882"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "324": {
     "words": {
@@ -37110,7 +38067,10 @@
           "ref": "H7747"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "325": {
     "significance": "♂",
@@ -37185,7 +38145,10 @@
           "ref": "H7905"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "326": {
     "words": {
@@ -37246,7 +38209,10 @@
           "ref": "H7906"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "327": {
     "words": {
@@ -37291,7 +38257,10 @@
           "ref": "H7902"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "328": {
     "significance": "4 Princes + 8 Sub-Princes + 316 servient to Spirits",
@@ -37398,7 +38367,10 @@
           "ref": "H7913"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "329": {
     "words": {
@@ -37425,7 +38397,10 @@
           "ref": "H2967"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "330": {
     "words": {
@@ -37525,7 +38500,10 @@
           "ref": "H7945"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "331": {
     "words": {
@@ -37590,7 +38568,10 @@
           "ref": "H7755"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "332": {
     "words": {
@@ -37684,7 +38665,10 @@
           "ref": "H7948"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "333": {
     "words": {
@@ -37759,7 +38743,10 @@
           "ref": "H7950"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "334": {
     "words": {
@@ -37806,7 +38793,10 @@
           "ref": "H5991"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "335": {
     "words": {
@@ -37886,7 +38876,10 @@
           "ref": "H7956"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "336": {
     "words": {
@@ -37987,7 +38980,10 @@
           "ref": "H7961"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "337": {
     "words": {
@@ -38038,7 +39034,10 @@
           "ref": "H7586"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "338": {
     "words": {
@@ -38137,7 +39136,10 @@
           "ref": "H7975"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "339": {
     "words": {
@@ -38173,7 +39175,10 @@
           "ref": "H7982"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "340": {
     "words": {
@@ -38400,7 +39405,10 @@
           "ref": "H8036"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "341": {
     "significance": "The sum of the 3 Mother Letters; א, מ, and ש",
@@ -38504,7 +39512,10 @@
           "ref": "H8037"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "342": {
     "words": {
@@ -38563,7 +39574,10 @@
           "ref": "H7643"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "343": {
     "significance": "3 Rt.",
@@ -38630,7 +39644,10 @@
           "ref": "H7976"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "344": {
     "words": {
@@ -38692,7 +39709,10 @@
           "ref": "H8046"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "345": {
     "words": {
@@ -38845,7 +39865,10 @@
           "ref": "H8048"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "346": {
     "words": {
@@ -38940,7 +39963,10 @@
           "ref": "H8039"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "347": {
     "words": {
@@ -38967,7 +39993,10 @@
           "ref": "H7587"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "348": {
     "words": {
@@ -39078,7 +40107,10 @@
           "ref": "H8056"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "349": {
     "words": {
@@ -39139,7 +40171,10 @@
           "ref": "H8058"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "350": {
     "words": {
@@ -39366,7 +40401,10 @@
           "ref": "H8129"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "351": {
     "words": {
@@ -39488,7 +40526,10 @@
           "ref": "H8133"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "352": {
     "words": {
@@ -39562,7 +40603,10 @@
           "ref": "H7133"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "353": {
     "words": {
@@ -39656,7 +40700,10 @@
           "ref": "H8134"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "354": {
     "words": {
@@ -39727,7 +40774,10 @@
           "ref": "H8059"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "355": {
     "words": {
@@ -39828,7 +40878,10 @@
           "ref": "H8142"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "356": {
     "words": {
@@ -39911,7 +40964,10 @@
           "ref": "H8135"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "357": {
     "words": {
@@ -39952,7 +41008,10 @@
           "ref": "H7588"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "358": {
     "words": {
@@ -40020,7 +41079,10 @@
           "ref": "H7539"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "359": {
     "words": {
@@ -40065,7 +41127,10 @@
           "ref": "H7854"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "360": {
     "notes": {
@@ -40298,7 +41363,10 @@
           "ref": "H8145"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "361": {
     "significance": "* 3 * * * * 6 * * * 1 * *",
@@ -40356,7 +41424,10 @@
           "ref": "H8146"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "362": {
     "words": {
@@ -40382,7 +41453,10 @@
           "ref": "H5385"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "363": {
     "words": {
@@ -40419,7 +41493,10 @@
           "ref": "H5898"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "364": {
     "words": {
@@ -40488,7 +41565,10 @@
           "ref": "H7856"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "365": {
     "words": {
@@ -40554,7 +41634,10 @@
           "ref": "H8154"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "366": {
     "words": {
@@ -40626,7 +41709,10 @@
           "ref": "H7765"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "367": {
     "words": {
@@ -40657,7 +41743,10 @@
           "ref": "H7866"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "368": {
     "words": {
@@ -40694,7 +41783,10 @@
           "ref": "H7822"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "369": {
     "significance": "SUM (1 - (9 x 9))/9. ☽",
@@ -40730,7 +41822,10 @@
           "ref": "H7692"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "370": {
     "words": {
@@ -41064,7 +42159,10 @@
           "ref": "H8006"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "371": {
     "words": {
@@ -41116,7 +42214,10 @@
           "ref": "H8041"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "372": {
     "words": {
@@ -41223,7 +42324,10 @@
           "ref": "H7652"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "373": {
     "words": {
@@ -41254,7 +42358,10 @@
           "ref": "H7696"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "374": {
     "words": {
@@ -41270,7 +42377,10 @@
           "ref": "H5742"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "375": {
     "words": {
@@ -41375,7 +42485,10 @@
           "ref": "H8160"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "376": {
     "words": {
@@ -41479,7 +42592,10 @@
           "ref": "H7967"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "377": {
     "words": {
@@ -41535,7 +42651,10 @@
           "ref": "H8050"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "378": {
     "words": {
@@ -41580,7 +42699,10 @@
           "ref": "H7823"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "379": {
     "words": {
@@ -41780,7 +42902,10 @@
           "ref": "H8076"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "381": {
     "words": {
@@ -41832,7 +42957,10 @@
           "ref": "H8043"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "382": {
     "words": {
@@ -41854,7 +42982,10 @@
           "ref": "H4017"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "383": {
     "words": {
@@ -41876,7 +43007,10 @@
           "ref": "H7621"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "384": {
     "words": {
@@ -41902,7 +43036,10 @@
           "ref": "H8161"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "385": {
     "words": {
@@ -41996,7 +43133,10 @@
           "ref": "H8194"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "386": {
     "words": {
@@ -42066,7 +43206,10 @@
           "ref": "H8195"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "387": {
     "words": {
@@ -42082,7 +43225,10 @@
           "ref": "H7805"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "388": {
     "words": {
@@ -42162,7 +43308,10 @@
           "ref": "H7979"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "389": {
     "words": {
@@ -42228,7 +43377,10 @@
           "ref": "H8202"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "390": {
     "words": {
@@ -42355,7 +43507,10 @@
           "ref": "H8205"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "391": {
     "words": {
@@ -42396,7 +43551,10 @@
           "ref": "H5396"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "392": {
     "words": {
@@ -42432,7 +43590,10 @@
           "ref": "H7661"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "393": {
     "words": {
@@ -42458,7 +43619,10 @@
           "ref": "H8198"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "394": {
     "words": {
@@ -42480,7 +43644,10 @@
           "ref": "H5846"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "395": {
     "words": {
@@ -42572,7 +43739,10 @@
           "ref": "H8196"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "396": {
     "words": {
@@ -42604,7 +43774,10 @@
           "ref": "H7766"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "397": {
     "words": {
@@ -42635,7 +43808,10 @@
           "ref": "H4860"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "398": {
     "words": {
@@ -42689,7 +43865,10 @@
           "ref": "H7830"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "399": {
     "words": {
@@ -42711,7 +43890,10 @@
           "ref": "H6361"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "400": {
     "words": {
@@ -42873,7 +44055,10 @@
           "ref": "H8243"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "401": {
     "words": {
@@ -42943,7 +44128,10 @@
           "ref": "H8372"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "402": {
     "words": {
@@ -43030,7 +44218,10 @@
           "ref": "H7662"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "403": {
     "words": {
@@ -43087,7 +44278,10 @@
           "ref": "H8374"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "404": {
     "words": {
@@ -43178,7 +44372,10 @@
           "ref": "H8247"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "405": {
     "words": {
@@ -43244,7 +44441,10 @@
           "ref": "H8248"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "406": {
     "notes": {
@@ -43395,7 +44595,10 @@
           "ref": "H8420"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "407": {
     "words": {
@@ -43461,7 +44664,10 @@
           "ref": "H8392"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "408": {
     "words": {
@@ -43571,7 +44777,10 @@
           "ref": "H8421"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "409": {
     "words": {
@@ -43615,7 +44824,10 @@
           "ref": "H8253"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "410": {
     "words": {
@@ -43854,7 +45066,10 @@
           "ref": "H8217"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "411": {
     "words": {
@@ -43951,7 +45166,10 @@
           "ref": "H8429"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "412": {
     "notes": {
@@ -44021,7 +45239,10 @@
           "ref": "H8379"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "413": {
     "words": {
@@ -44057,7 +45278,10 @@
           "ref": "H2847"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "414": {
     "notes": {
@@ -44144,7 +45368,10 @@
           "ref": "H8459"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "415": {
     "words": {
@@ -44252,7 +45479,10 @@
           "ref": "H8426"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "416": {
     "words": {
@@ -44308,7 +45538,10 @@
           "ref": "H8250"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "417": {
     "words": {
@@ -44359,7 +45592,10 @@
           "ref": "H5863"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "418": {
     "significance": "(Note 4 + 1 + 8 = 13)",
@@ -44406,7 +45642,10 @@
           "ref": "H3446"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "419": {
     "notes": {
@@ -44430,7 +45669,10 @@
           "ref": "H2880"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "420": {
     "words": {
@@ -44598,7 +45840,10 @@
           "ref": "H8496"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "421": {
     "words": {
@@ -44679,7 +45924,10 @@
           "ref": "H8052"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "422": {
     "words": {
@@ -44735,7 +45983,10 @@
           "ref": "H7657"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "423": {
     "words": {
@@ -44762,7 +46013,10 @@
           "ref": "H6370"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "424": {
     "words": {
@@ -44804,7 +46058,10 @@
           "ref": "H8061"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "425": {
     "words": {
@@ -44854,7 +46111,10 @@
           "ref": "H8497"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "426": {
     "words": {
@@ -44905,7 +46165,10 @@
           "ref": "H8432"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "427": {
     "words": {
@@ -44926,7 +46189,10 @@
           "ref": "H7658"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "428": {
     "words": {
@@ -44961,7 +46227,10 @@
           "ref": "H4939"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "429": {
     "words": {
@@ -44996,7 +46265,10 @@
           "ref": "H7697"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "430": {
     "words": {
@@ -45142,7 +46414,10 @@
           "ref": "H8510"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "431": {
     "words": {
@@ -45174,7 +46449,10 @@
           "ref": "H8511"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "432": {
     "words": {
@@ -45205,7 +46483,10 @@
           "ref": "H8398"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "433": {
     "words": {
@@ -45231,7 +46512,10 @@
           "ref": "H8517"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "434": {
     "notes": {
@@ -45270,7 +46554,10 @@
           "ref": "H8062"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "435": {
     "words": {
@@ -45331,7 +46618,10 @@
           "ref": "H8518"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "436": {
     "words": {
@@ -45394,7 +46684,10 @@
           "ref": "H8513"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "437": {
     "words": {
@@ -45416,7 +46709,10 @@
           "ref": "H4865"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "438": {
     "words": {
@@ -45453,7 +46749,10 @@
           "ref": "H8520"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "439": {
     "words": {
@@ -45494,7 +46793,10 @@
           "ref": "H8433"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "440": {
     "words": {
@@ -45609,7 +46911,10 @@
           "ref": "H8537"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "441": {
     "words": {
@@ -45662,7 +46967,10 @@
           "ref": "H8382"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "442": {
     "words": {
@@ -45684,7 +46992,10 @@
           "ref": "H5875"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "443": {
     "words": {
@@ -45740,7 +47051,10 @@
           "ref": "H8462"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "444": {
     "words": {
@@ -45791,7 +47105,10 @@
           "ref": "H8514"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "445": {
     "significance": "The total value of the Single Letters; ה,ו,ז,ח,ט,,ל, נ,ס,HB:a'a,צ, and ק",
@@ -45888,7 +47205,10 @@
           "ref": "H8540"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "446": {
     "significance": "Number of Stars in the Northern hemisphere",
@@ -45959,7 +47279,10 @@
           "ref": "H7057"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "447": {
     "words": {
@@ -46001,7 +47324,10 @@
           "ref": "H8380"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "448": {
     "words": {
@@ -46068,7 +47394,10 @@
           "ref": "H8547"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "449": {
     "words": {
@@ -46082,7 +47411,10 @@
           "text": "Cloak"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "450": {
     "words": {
@@ -46257,7 +47589,10 @@
           "ref": "H8565"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "451": {
     "words": {
@@ -46316,7 +47651,10 @@
           "ref": "H8485"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "452": {
     "words": {
@@ -46352,7 +47690,10 @@
           "ref": "H8401"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "453": {
     "words": {
@@ -46393,7 +47734,10 @@
           "ref": "H8542"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "454": {
     "words": {
@@ -46449,7 +47793,10 @@
           "ref": "H8548"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "455": {
     "words": {
@@ -46500,7 +47847,10 @@
           "ref": "H8568"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "456": {
     "words": {
@@ -46553,7 +47903,10 @@
           "ref": "H8385"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "457": {
     "words": {
@@ -46575,7 +47928,10 @@
           "ref": "H861"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "458": {
     "words": {
@@ -46671,7 +48027,10 @@
           "ref": "H8465"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "459": {
     "words": {
@@ -46682,7 +48041,10 @@
           "ref": "H6460"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "460": {
     "words": {
@@ -46752,7 +48114,10 @@
           "ref": "H8551"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "461": {
     "words": {
@@ -46798,7 +48163,10 @@
           "ref": "H7163"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "462": {
     "words": {
@@ -46858,7 +48226,10 @@
           "ref": "H8569"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "463": {
     "words": {
@@ -46944,7 +48315,10 @@
           "ref": "H8570"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "464": {
     "words": {
@@ -46960,7 +48334,10 @@
           "ref": "H2589"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "465": {
     "words": {
@@ -46992,7 +48369,10 @@
           "ref": "H5390"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "466": {
     "words": {
@@ -47066,7 +48446,10 @@
           "ref": "H8437"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "467": {
     "words": {
@@ -47088,7 +48471,10 @@
           "ref": "H2978"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "468": {
     "words": {
@@ -47132,7 +48518,10 @@
           "ref": "H1007"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "470": {
     "words": {
@@ -47280,7 +48669,10 @@
           "ref": "H8525"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "471": {
     "words": {
@@ -47311,7 +48703,10 @@
           "ref": "H5219"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "472": {
     "words": {
@@ -47353,7 +48748,10 @@
           "ref": "H8581"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "473": {
     "words": {
@@ -47383,7 +48781,10 @@
           "ref": "H8395"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "474": {
     "words": {
@@ -47441,7 +48842,10 @@
           "ref": "H6257"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "475": {
     "words": {
@@ -47478,7 +48882,10 @@
           "ref": "H8582"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "476": {
     "words": {
@@ -47550,7 +48957,10 @@
           "ref": "H8583"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "477": {
     "words": {
@@ -47571,7 +48981,10 @@
           "ref": "H1948"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "478": {
     "words": {
@@ -47606,7 +49019,10 @@
           "ref": "H4258"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "479": {
     "words": {
@@ -47628,7 +49044,10 @@
           "ref": "H8408"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "480": {
     "words": {
@@ -47776,7 +49195,10 @@
           "ref": "H8596"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "481": {
     "words": {
@@ -47835,7 +49257,10 @@
           "ref": "H8499"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "482": {
     "words": {
@@ -47857,7 +49282,10 @@
           "ref": "H6503"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "483": {
     "words": {
@@ -47889,7 +49317,10 @@
           "ref": "H8441"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "484": {
     "words": {
@@ -47920,7 +49351,10 @@
           "ref": "H8527"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "485": {
     "words": {
@@ -47961,7 +49395,10 @@
           "ref": "H8584"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "486": {
     "words": {
@@ -48044,7 +49481,10 @@
           "ref": "H8484"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "487": {
     "words": {
@@ -48150,7 +49590,10 @@
           "ref": "H6608"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "489": {
     "words": {
@@ -48172,7 +49615,10 @@
           "ref": "H2955"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "490": {
     "words": {
@@ -48296,7 +49742,10 @@
           "ref": "H8550"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "491": {
     "words": {
@@ -48337,7 +49786,10 @@
           "ref": "H8519"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "492": {
     "words": {
@@ -48368,7 +49820,10 @@
           "ref": "H8436"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "493": {
     "words": {
@@ -48385,7 +49840,10 @@
           "ref": "H6609"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "494": {
     "words": {
@@ -48431,7 +49889,10 @@
           "ref": "H8599"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "495": {
     "words": {
@@ -48477,7 +49938,10 @@
           "ref": "H8553"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "496": {
     "notes": {
@@ -48540,7 +50004,10 @@
           "ref": "H8251"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "497": {
     "words": {
@@ -48566,7 +50033,10 @@
           "ref": "H4400"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "498": {
     "words": {
@@ -48588,7 +50058,10 @@
           "ref": "H4506"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "499": {
     "words": {
@@ -48602,7 +50075,10 @@
           "text": "Busy, arduous; an army; 'hosts'"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "500": {
     "words": {
@@ -48721,7 +50197,10 @@
           "ref": "H8557"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "501": {
     "words": {
@@ -48883,7 +50362,10 @@
           "ref": "H8572"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "502": {
     "words": {
@@ -48969,7 +50451,10 @@
           "ref": "H8444"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "503": {
     "significance": "ג (_) ר O The Cup of the Stolistes ש /_\\",
@@ -49042,7 +50527,10 @@
           "ref": "H8276"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "504": {
     "words": {
@@ -49094,7 +50582,10 @@
           "ref": "H8575"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "505": {
     "words": {
@@ -49156,7 +50647,10 @@
           "ref": "H8585"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "506": {
     "words": {
@@ -49261,7 +50755,10 @@
           "ref": "H8439"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "507": {
     "words": {
@@ -49298,7 +50795,10 @@
           "ref": "H7806"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "508": {
     "words": {
@@ -49420,7 +50920,10 @@
           "ref": "H8528"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "509": {
     "words": {
@@ -49487,7 +50990,10 @@
           "ref": "H8296"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "510": {
     "notes": {
@@ -49672,7 +51178,10 @@
           "ref": "H8603"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "511": {
     "words": {
@@ -49722,7 +51231,10 @@
           "ref": "H8616"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "512": {
     "significance": "= 9th Rt. 2 to the 9th power",
@@ -49744,7 +51256,10 @@
           "ref": "H6920"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "513": {
     "words": {
@@ -49770,7 +51285,10 @@
           "ref": "H8299"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "514": {
     "words": {
@@ -49802,7 +51320,10 @@
           "ref": "H8469"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "515": {
     "words": {
@@ -49882,7 +51403,10 @@
           "ref": "H8605"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "516": {
     "words": {
@@ -49923,7 +51447,10 @@
           "ref": "H8440"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "517": {
     "words": {
@@ -49967,7 +51494,10 @@
           "ref": "H8274"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "518": {
     "words": {
@@ -49978,7 +51508,10 @@
           "ref": "H2758"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "519": {
     "words": {
@@ -50010,7 +51543,10 @@
           "ref": "H7861"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "520": {
     "words": {
@@ -50151,7 +51687,10 @@
           "ref": "H8308"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "521": {
     "words": {
@@ -50196,7 +51735,10 @@
           "ref": "H8275"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "522": {
     "words": {
@@ -50207,7 +51749,10 @@
           "ref": "H1188"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "523": {
     "words": {
@@ -50239,7 +51784,10 @@
           "ref": "H7841"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "524": {
     "words": {
@@ -50255,7 +51803,10 @@
           "ref": "H7883"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "525": {
     "words": {
@@ -50272,7 +51823,10 @@
           "ref": "H8530"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "526": {
     "words": {
@@ -50324,7 +51878,10 @@
           "ref": "H8288"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "527": {
     "words": {
@@ -50345,7 +51902,10 @@
           "ref": "H6597"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "528": {
     "words": {
@@ -50386,7 +51946,10 @@
           "ref": "H8461"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "529": {
     "words": {
@@ -50417,7 +51980,10 @@
           "ref": "H8588"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "530": {
     "words": {
@@ -50487,7 +52053,10 @@
           "ref": "H8625"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "531": {
     "words": {
@@ -50513,7 +52082,10 @@
           "ref": "H5417"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "532": {
     "words": {
@@ -50539,7 +52111,10 @@
           "ref": "H7249"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "533": {
     "words": {
@@ -50560,7 +52135,10 @@
           "ref": "H6614"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "534": {
     "words": {
@@ -50582,7 +52160,10 @@
           "ref": "H5723"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "535": {
     "words": {
@@ -50598,7 +52179,10 @@
           "ref": "H7917"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "536": {
     "words": {
@@ -50643,7 +52227,10 @@
           "ref": "H8586"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "537": {
     "words": {
@@ -50678,7 +52265,10 @@
           "ref": "H6355"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "538": {
     "words": {
@@ -50715,7 +52305,15 @@
           "ref": "H7037"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "539": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "540": {
     "words": {
@@ -50832,7 +52430,10 @@
           "ref": "H8601"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "541": {
     "words": {
@@ -50859,7 +52460,10 @@
           "ref": "H8573"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "542": {
     "words": {
@@ -50895,7 +52499,10 @@
           "ref": "H4867"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "543": {
     "words": {
@@ -50927,7 +52534,10 @@
           "ref": "H8044"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "544": {
     "words": {
@@ -50959,7 +52569,10 @@
           "ref": "H6610"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "545": {
     "words": {
@@ -51021,7 +52634,10 @@
           "ref": "H8587"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "546": {
     "words": {
@@ -51125,7 +52741,10 @@
           "ref": "H8053"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "547": {
     "words": {
@@ -51136,7 +52755,10 @@
           "ref": "H1038"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "548": {
     "words": {
@@ -51185,7 +52807,10 @@
           "ref": "H8607"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "549": {
     "words": {
@@ -51211,7 +52836,10 @@
           "ref": "H5200"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "550": {
     "words": {
@@ -51314,7 +52942,10 @@
           "ref": "H8627"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "551": {
     "words": {
@@ -51345,7 +52976,10 @@
           "ref": "H8617"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "552": {
     "words": {
@@ -51372,7 +53006,10 @@
           "ref": "H7671"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "553": {
     "words": {
@@ -51394,7 +53031,10 @@
           "ref": "H5043"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "554": {
     "words": {
@@ -51404,7 +53044,10 @@
           "text": "Day Demon of 2nd Dec. ♓"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "555": {
     "words": {
@@ -51426,7 +53069,10 @@
           "ref": "H8114"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "556": {
     "words": {
@@ -51452,7 +53098,10 @@
           "ref": "H8289"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "557": {
     "words": {
@@ -51474,7 +53123,10 @@
           "ref": "H7223"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "558": {
     "words": {
@@ -51495,7 +53147,10 @@
           "ref": "H7842"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "559": {
     "words": {
@@ -51511,7 +53166,10 @@
           "ref": "H5880"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "560": {
     "words": {
@@ -51579,7 +53237,10 @@
           "ref": "H8608"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "561": {
     "words": {
@@ -51610,7 +53271,10 @@
           "ref": "H8443"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "562": {
     "words": {
@@ -51627,7 +53291,10 @@
           "ref": "H6094"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "563": {
     "words": {
@@ -51648,7 +53315,10 @@
           "ref": "H1649"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "564": {
     "words": {
@@ -51683,7 +53353,10 @@
           "ref": "H8287"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "565": {
     "words": {
@@ -51697,7 +53370,10 @@
           "text": "Praetoriani"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "566": {
     "words": {
@@ -51761,7 +53437,10 @@
           "ref": "H8303"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "567": {
     "words": {
@@ -51778,7 +53457,15 @@
           "ref": "H4610"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "568": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "569": {
     "words": {
@@ -51788,7 +53475,10 @@
           "text": "Fingers"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "570": {
     "words": {
@@ -51984,7 +53674,10 @@
           "ref": "H8629"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "571": {
     "words": {
@@ -52005,7 +53698,10 @@
           "ref": "H3771"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "572": {
     "words": {
@@ -52039,7 +53735,15 @@
           "ref": "H6907"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "573": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "574": {
     "words": {
@@ -52049,7 +53753,10 @@
           "text": "Chaldee. [Hath a general meaning of movement. S.D. p. 87]"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "575": {
     "words": {
@@ -52100,7 +53807,10 @@
           "ref": "H8185"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "576": {
     "words": {
@@ -52166,7 +53876,10 @@
           "ref": "H8620"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "577": {
     "words": {
@@ -52176,7 +53889,10 @@
           "text": "The Concealed of the Concealed; a name of GOD most High"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "578": {
     "words": {
@@ -52210,7 +53926,10 @@
           "text": "Sons of Adam"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "580": {
     "words": {
@@ -52409,7 +54128,10 @@
           "ref": "H8633"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "581": {
     "words": {
@@ -52440,7 +54162,20 @@
           "ref": "H8600"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "582": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "583": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "584": {
     "words": {
@@ -52451,7 +54186,10 @@
           "ref": "H6488"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "585": {
     "words": {
@@ -52507,7 +54245,10 @@
           "ref": "H8316"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "586": {
     "words": {
@@ -52549,7 +54290,10 @@
           "ref": "H8621"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "587": {
     "words": {
@@ -52566,7 +54310,10 @@
           "ref": "H6576"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "588": {
     "words": {
@@ -52587,7 +54334,10 @@
           "ref": "H6838"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "589": {
     "words": {
@@ -52604,7 +54354,10 @@
           "ref": "H7375"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "590": {
     "words": {
@@ -52671,7 +54424,10 @@
           "ref": "H8623"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "591": {
     "words": {
@@ -52682,7 +54438,10 @@
           "ref": "H8622"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "592": {
     "words": {
@@ -52693,7 +54452,15 @@
           "ref": "H1218"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "593": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "594": {
     "words": {
@@ -52710,7 +54477,10 @@
           "ref": "H6583"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "595": {
     "words": {
@@ -52721,7 +54491,10 @@
           "ref": "H3298"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "596": {
     "words": {
@@ -52753,7 +54526,15 @@
           "ref": "H8111"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "597": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "598": {
     "words": {
@@ -52770,7 +54551,15 @@
           "ref": "H8423"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "599": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "600": {
     "words": {
@@ -52883,7 +54672,10 @@
           "ref": "H8337"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "601": {
     "words": {
@@ -52909,7 +54701,10 @@
           "ref": "H8389"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "602": {
     "words": {
@@ -52959,7 +54754,10 @@
           "ref": "H8406"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "603": {
     "words": {
@@ -52981,7 +54779,10 @@
           "ref": "H1666"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "604": {
     "words": {
@@ -53002,7 +54803,10 @@
           "ref": "H107"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "605": {
     "words": {
@@ -53048,7 +54852,10 @@
           "ref": "H8592"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "606": {
     "words": {
@@ -53146,7 +54953,10 @@
           "ref": "H8471"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "607": {
     "words": {
@@ -53191,7 +55001,10 @@
           "ref": "H7798"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "608": {
     "words": {
@@ -53272,7 +55085,10 @@
           "ref": "H8646"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "609": {
     "words": {
@@ -53303,7 +55119,10 @@
           "ref": "H8473"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "610": {
     "words": {
@@ -53383,7 +55202,10 @@
           "ref": "H8345"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "611": {
     "words": {
@@ -53434,7 +55256,10 @@
           "ref": "H8452"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "612": {
     "words": {
@@ -53476,7 +55301,10 @@
           "ref": "H8645"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "613": {
     "significance": "The number of the Divine Precepts",
@@ -53524,6 +55352,11 @@
       ]
     }
   },
+  "614": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "615": {
     "words": {
       "strongs": [
@@ -53548,7 +55381,10 @@
           "ref": "H8411"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "616": {
     "words": {
@@ -53599,7 +55435,10 @@
           "ref": "H7344"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "617": {
     "words": {
@@ -53634,7 +55473,10 @@
           "ref": "H2679"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "618": {
     "words": {
@@ -53651,7 +55493,10 @@
           "ref": "H415"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "619": {
     "words": {
@@ -53683,7 +55528,10 @@
           "ref": "H1013"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "620": {
     "notes": {
@@ -53802,7 +55650,10 @@
           "ref": "H8347"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "621": {
     "words": {
@@ -53838,7 +55689,10 @@
           "ref": "H8493"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "622": {
     "significance": "[Vide I.R. G. 234]",
@@ -53857,7 +55711,10 @@
           "text": "Latitudines; Rechoboth"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "623": {
     "words": {
@@ -53874,7 +55731,10 @@
           "ref": "H1112"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "624": {
     "words": {
@@ -53899,7 +55759,10 @@
           "ref": "H5887"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "625": {
     "significance": "= 5 to the 4th power",
@@ -53927,7 +55790,10 @@
           "ref": "H4955"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "626": {
     "words": {
@@ -53944,7 +55810,10 @@
           "ref": "H6241"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "627": {
     "words": {
@@ -53955,7 +55824,10 @@
           "ref": "H1025"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "628": {
     "words": {
@@ -53977,7 +55849,10 @@
           "ref": "H1064"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "629": {
     "words": {
@@ -53987,7 +55862,10 @@
           "text": "The great trumpet"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "630": {
     "words": {
@@ -54056,7 +55934,10 @@
           "ref": "H8310"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "631": {
     "words": {
@@ -54066,7 +55947,10 @@
           "text": "Concealed Mystery"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "632": {
     "words": {
@@ -54082,7 +55966,10 @@
           "ref": "H1095"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "633": {
     "words": {
@@ -54104,7 +55991,10 @@
           "ref": "H8637"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "634": {
     "words": {
@@ -54115,7 +56005,10 @@
           "ref": "H6574"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "635": {
     "words": {
@@ -54131,7 +56024,10 @@
           "ref": "H8031"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "636": {
     "words": {
@@ -54153,7 +56049,10 @@
           "ref": "H8634"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "637": {
     "words": {
@@ -54167,7 +56066,10 @@
           "text": "Day Demon of 1st Dec. ♎"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "638": {
     "words": {
@@ -54178,7 +56080,10 @@
           "ref": "H5904"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "639": {
     "words": {
@@ -54188,7 +56093,10 @@
           "text": "The Tree of Knowledge"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "640": {
     "words": {
@@ -54282,7 +56190,10 @@
           "ref": "H8561"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "641": {
     "words": {
@@ -54307,7 +56218,10 @@
           "ref": "H8137"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "642": {
     "words": {
@@ -54317,7 +56231,10 @@
           "text": "Day Demon of 2nd Dec. ♏"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "643": {
     "words": {
@@ -54343,7 +56260,10 @@
           "ref": "H8638"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "644": {
     "significance": "(12 x 13 x 4) + 20 = number of letters in the five tablets of Enoch. [Vide Equinox VII]",
@@ -54360,7 +56280,10 @@
           "ref": "H8412"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "645": {
     "words": {
@@ -54387,7 +56310,10 @@
           "ref": "H8649"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "646": {
     "words": {
@@ -54438,7 +56364,10 @@
           "ref": "H7419"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "647": {
     "words": {
@@ -54460,7 +56389,10 @@
           "ref": "H7216"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "648": {
     "words": {
@@ -54471,7 +56403,10 @@
           "ref": "H4283"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "649": {
     "words": {
@@ -54488,7 +56423,10 @@
           "ref": "H8639"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "650": {
     "words": {
@@ -54580,7 +56518,10 @@
           "ref": "H8650"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "651": {
     "words": {
@@ -54622,7 +56563,10 @@
           "ref": "H8641"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "652": {
     "words": {
@@ -54633,7 +56577,10 @@
           "ref": "H4768"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "653": {
     "words": {
@@ -54649,7 +56596,10 @@
           "ref": "H2576"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "654": {
     "words": {
@@ -54665,7 +56615,10 @@
           "ref": "H8425"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "655": {
     "words": {
@@ -54681,7 +56634,10 @@
           "ref": "H8490"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "656": {
     "words": {
@@ -54741,7 +56697,10 @@
           "ref": "H8574"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "657": {
     "words": {
@@ -54767,7 +56726,10 @@
           "ref": "H1453"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "658": {
     "words": {
@@ -54778,7 +56740,10 @@
           "ref": "H1338"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "659": {
     "words": {
@@ -54789,7 +56754,10 @@
           "ref": "H588"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "660": {
     "words": {
@@ -54844,7 +56812,10 @@
           "ref": "H8648"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "661": {
     "words": {
@@ -54878,7 +56849,10 @@
           "ref": "H8642"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "662": {
     "words": {
@@ -54888,7 +56862,10 @@
           "text": "Corona Dei"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "663": {
     "words": {
@@ -54909,7 +56886,15 @@
           "ref": "H8647"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "664": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "665": {
     "words": {
@@ -54919,7 +56904,10 @@
           "text": "The Womb"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "666": {
     "significance": "☉. The Number of THE BEAST",
@@ -54967,7 +56955,10 @@
           "ref": "H5639"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "667": {
     "words": {
@@ -54984,7 +56975,10 @@
           "ref": "H1028"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "668": {
     "words": {
@@ -55001,7 +56995,10 @@
           "ref": "H5508"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "669": {
     "words": {
@@ -55012,7 +57009,10 @@
           "ref": "H322"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "670": {
     "words": {
@@ -55083,7 +57083,10 @@
           "ref": "H8652"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "671": {
     "words": {
@@ -55108,7 +57111,10 @@
           "ref": "H8390"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "672": {
     "words": {
@@ -55124,7 +57130,15 @@
           "ref": "H1048"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "673": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "674": {
     "words": {
@@ -55141,7 +57155,10 @@
           "ref": "H2777"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "675": {
     "words": {
@@ -55151,7 +57168,10 @@
           "text": "Briatic Palace of Netzach"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "676": {
     "words": {
@@ -55188,7 +57208,10 @@
           "ref": "H8032"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "677": {
     "words": {
@@ -55209,7 +57232,10 @@
           "ref": "H8594"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "678": {
     "words": {
@@ -55226,7 +57252,10 @@
           "ref": "H8475"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "679": {
     "words": {
@@ -55236,7 +57265,10 @@
           "text": "The chrysolite stone. [Cant. v. 14]"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "680": {
     "words": {
@@ -55288,7 +57320,10 @@
           "ref": "H8609"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "681": {
     "words": {
@@ -55330,7 +57365,10 @@
           "ref": "H8643"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "682": {
     "words": {
@@ -55352,7 +57390,20 @@
           "ref": "H6164"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "683": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "684": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "685": {
     "words": {
@@ -55363,7 +57414,10 @@
           "ref": "H5852"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "686": {
     "words": {
@@ -55394,7 +57448,10 @@
           "ref": "H8597"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "687": {
     "words": {
@@ -55410,7 +57467,10 @@
           "ref": "H7500"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "688": {
     "words": {
@@ -55421,7 +57481,15 @@
           "ref": "H7437"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "689": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "690": {
     "words": {
@@ -55457,7 +57525,10 @@
           "ref": "H7384"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "691": {
     "words": {
@@ -55473,7 +57544,10 @@
           "ref": "H8644"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "692": {
     "words": {
@@ -55495,7 +57569,10 @@
           "ref": "H6867"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "693": {
     "words": {
@@ -55517,7 +57594,10 @@
           "ref": "H1614"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "694": {
     "words": {
@@ -55528,7 +57608,10 @@
           "ref": "H1026"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "695": {
     "words": {
@@ -55545,7 +57628,10 @@
           "ref": "H8656"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "696": {
     "words": {
@@ -55566,7 +57652,10 @@
           "ref": "H8123"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "697": {
     "words": {
@@ -55576,7 +57665,15 @@
           "text": "Castella munita; domus munitae"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "698": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "699": {
     "words": {
@@ -55587,7 +57684,10 @@
           "ref": "H1667"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "700": {
     "words": {
@@ -55722,7 +57822,10 @@
           "ref": "H8353"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "701": {
     "words": {
@@ -55752,7 +57855,10 @@
           "ref": "H7613"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "702": {
     "words": {
@@ -55799,7 +57905,10 @@
           "ref": "H7676"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "703": {
     "words": {
@@ -55820,7 +57929,10 @@
           "ref": "H4526"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "704": {
     "words": {
@@ -55846,7 +57958,10 @@
           "ref": "H2705"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "705": {
     "words": {
@@ -55903,7 +58018,10 @@
           "ref": "H8653"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "706": {
     "words": {
@@ -55944,7 +58062,10 @@
           "ref": "H8663"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "707": {
     "words": {
@@ -55955,7 +58076,10 @@
           "ref": "H1039"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "708": {
     "words": {
@@ -56016,7 +58140,10 @@
           "ref": "H8477"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "709": {
     "significance": "The Seven Double Letters",
@@ -56028,7 +58155,10 @@
           "ref": "H7004"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "710": {
     "words": {
@@ -56109,7 +58239,15 @@
           "ref": "H8640"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "711": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "712": {
     "words": {
@@ -56135,7 +58273,10 @@
           "ref": "H8664"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "713": {
     "words": {
@@ -56171,7 +58312,10 @@
           "ref": "H8666"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "714": {
     "words": {
@@ -56187,7 +58331,10 @@
           "ref": "H7816"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "715": {
     "words": {
@@ -56213,7 +58360,10 @@
           "ref": "H8360"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "716": {
     "words": {
@@ -56239,7 +58389,10 @@
           "ref": "H7152"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "717": {
     "words": {
@@ -56250,7 +58403,10 @@
           "ref": "H3436"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "718": {
     "words": {
@@ -56266,7 +58422,15 @@
           "ref": "H7825"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "719": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "720": {
     "significance": ":6",
@@ -56313,7 +58477,10 @@
           "ref": "H6579"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "721": {
     "words": {
@@ -56335,7 +58502,10 @@
           "ref": "H8454"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "722": {
     "words": {
@@ -56357,7 +58527,10 @@
           "ref": "H7903"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "723": {
     "words": {
@@ -56368,7 +58541,10 @@
           "ref": "H706"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "724": {
     "words": {
@@ -56378,7 +58554,10 @@
           "text": "The end of the days"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "725": {
     "words": {
@@ -56389,7 +58568,10 @@
           "ref": "H797"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "726": {
     "words": {
@@ -56400,7 +58582,15 @@
           "ref": "H6947"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "727": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "728": {
     "words": {
@@ -56417,7 +58607,10 @@
           "ref": "H3159"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "729": {
     "significance": "= 9 to the 3rd power = 3 to the 6th power",
@@ -56428,7 +58621,10 @@
           "text": "[Vide K.D. L.C.K. p. 505]"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "730": {
     "words": {
@@ -56459,7 +58655,10 @@
           "ref": "H8655"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "731": {
     "words": {
@@ -56470,7 +58669,10 @@
           "ref": "H1029"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "732": {
     "words": {
@@ -56481,7 +58683,10 @@
           "ref": "H847"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "733": {
     "words": {
@@ -56491,7 +58696,10 @@
           "text": "The white head: a title of GOD most High"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "734": {
     "words": {
@@ -56501,7 +58709,10 @@
           "text": "To bring forth"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "735": {
     "words": {
@@ -56511,7 +58722,10 @@
           "text": "Tiphareth, 42-fold Name in Yetzirah"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "736": {
     "words": {
@@ -56538,7 +58752,10 @@
           "ref": "H7756"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "737": {
     "words": {
@@ -56564,7 +58781,10 @@
           "ref": "H7957"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "738": {
     "words": {
@@ -56580,7 +58800,10 @@
           "ref": "H7827"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "739": {
     "words": {
@@ -56591,7 +58814,10 @@
           "ref": "H7986"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "740": {
     "words": {
@@ -56617,7 +58843,10 @@
           "ref": "H8365"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "741": {
     "words": {
@@ -56634,7 +58863,10 @@
           "ref": "H4864"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "742": {
     "words": {
@@ -56666,7 +58898,15 @@
           "ref": "H4868"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "743": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "744": {
     "words": {
@@ -56682,7 +58922,10 @@
           "ref": "H7803"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "745": {
     "words": {
@@ -56703,7 +58946,10 @@
           "ref": "H6804"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "746": {
     "words": {
@@ -56730,7 +58976,10 @@
           "ref": "H8562"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "747": {
     "words": {
@@ -56747,7 +58996,10 @@
           "ref": "H7433"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "748": {
     "words": {
@@ -56779,7 +59031,10 @@
           "ref": "H8364"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "749": {
     "words": {
@@ -56795,7 +59050,10 @@
           "ref": "H5555"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "750": {
     "words": {
@@ -56856,7 +59114,10 @@
           "ref": "H8366"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "751": {
     "words": {
@@ -56878,7 +59139,10 @@
           "ref": "H8049"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "752": {
     "words": {
@@ -56888,10 +59152,26 @@
           "text": "Satan"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "753": {
-    "significance": "Abraham and Sarah. [Either spelling. Vide 243, 248, 505, & 510]"
+    "significance": "Abraham and Sarah. [Either spelling. Vide 243, 248, 505, & 510]",
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "754": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "755": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "756": {
     "words": {
@@ -56912,7 +59192,10 @@
           "ref": "H5777"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "757": {
     "words": {
@@ -56929,7 +59212,10 @@
           "ref": "H850"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "758": {
     "words": {
@@ -56960,7 +59246,10 @@
           "ref": "H7677"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "759": {
     "words": {
@@ -56977,7 +59266,10 @@
           "ref": "H5179"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "760": {
     "words": {
@@ -57027,7 +59319,20 @@
           "ref": "H8361"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "761": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "762": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "763": {
     "words": {
@@ -57038,7 +59343,10 @@
           "ref": "H1052"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "764": {
     "words": {
@@ -57049,7 +59357,10 @@
           "ref": "H6941"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "765": {
     "words": {
@@ -57060,7 +59371,20 @@
           "ref": "H1023"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "766": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "767": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "768": {
     "words": {
@@ -57071,7 +59395,15 @@
           "ref": "H1047"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "769": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "770": {
     "words": {
@@ -57127,7 +59459,10 @@
           "ref": "H8672"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "771": {
     "words": {
@@ -57137,7 +59472,10 @@
           "text": "L.A. Angel of ♍"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "772": {
     "words": {
@@ -57154,7 +59492,10 @@
           "ref": "H7597"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "773": {
     "words": {
@@ -57164,7 +59505,10 @@
           "text": "Lapis, seu canalis lapideus Potationis"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "774": {
     "words": {
@@ -57181,7 +59525,10 @@
           "ref": "H1339"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "775": {
     "words": {
@@ -57191,7 +59538,10 @@
           "text": "[Vide no. 934]"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "776": {
     "words": {
@@ -57212,7 +59562,10 @@
           "ref": "H8013"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "777": {
     "significance": "\"The Flaming Sword,\" if the path from Binah to Chesed be taken as = 3. For ג connects Arikh Anpin with Zauir Anpin",
@@ -57234,7 +59587,10 @@
           "ref": "H4967"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "778": {
     "words": {
@@ -57250,7 +59606,15 @@
           "ref": "H4917"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "779": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "780": {
     "words": {
@@ -57296,7 +59660,10 @@
           "ref": "H8610"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "781": {
     "words": {
@@ -57317,7 +59684,20 @@
           "ref": "H8668"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "782": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "783": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "784": {
     "words": {
@@ -57334,7 +59714,10 @@
           "ref": "H4968"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "785": {
     "words": {
@@ -57350,7 +59733,10 @@
           "ref": "H6594"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "786": {
     "words": {
@@ -57372,7 +59758,15 @@
           "ref": "H8237"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "787": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "788": {
     "words": {
@@ -57389,7 +59783,10 @@
           "ref": "H7829"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "789": {
     "words": {
@@ -57400,7 +59797,10 @@
           "ref": "H2694"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "790": {
     "words": {
@@ -57422,7 +59822,10 @@
           "ref": "H8671"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "791": {
     "words": {
@@ -57438,7 +59841,10 @@
           "ref": "H8272"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "792": {
     "words": {
@@ -57455,7 +59861,10 @@
           "ref": "H8665"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "793": {
     "words": {
@@ -57466,7 +59875,10 @@
           "ref": "H3090"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "794": {
     "words": {
@@ -57477,7 +59889,15 @@
           "ref": "H2669"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "795": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "796": {
     "words": {
@@ -57487,7 +59907,10 @@
           "text": "Calix horroris"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "797": {
     "words": {
@@ -57498,7 +59921,10 @@
           "ref": "H1036"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "798": {
     "words": {
@@ -57512,7 +59938,15 @@
           "text": "Consisting of Seven"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "799": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "800": {
     "words": {
@@ -57574,7 +60008,15 @@
           "ref": "H8367"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "801": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "802": {
     "significance": "401 x 2 = The Reflection of 401 which is אTh, GR:alpha & GR:omega",
@@ -57593,7 +60035,20 @@
           "text": "An ark, as of Noah or of Moses"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "803": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "804": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "805": {
     "words": {
@@ -57609,7 +60064,10 @@
           "ref": "H8331"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "806": {
     "words": {
@@ -57640,7 +60098,15 @@
           "ref": "H8332"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "807": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "808": {
     "words": {
@@ -57682,7 +60148,15 @@
           "ref": "H8480"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "809": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "810": {
     "words": {
@@ -57728,7 +60202,10 @@
           "ref": "H8100"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "811": {
     "words": {
@@ -57744,7 +60221,10 @@
           "ref": "H8669"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "812": {
     "words": {
@@ -57760,7 +60240,10 @@
           "ref": "H7154"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "813": {
     "words": {
@@ -57785,7 +60268,10 @@
           "ref": "H1665"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "814": {
     "words": {
@@ -57801,7 +60287,10 @@
           "ref": "H8460"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "815": {
     "words": {
@@ -57811,7 +60300,10 @@
           "text": "Ahasuerus"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "816": {
     "words": {
@@ -57837,7 +60329,15 @@
           "ref": "H8220"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "817": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "818": {
     "words": {
@@ -57858,7 +60358,10 @@
           "ref": "H8482"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "819": {
     "words": {
@@ -57869,7 +60372,10 @@
           "ref": "H7610"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "820": {
     "words": {
@@ -57910,7 +60416,10 @@
           "ref": "H8673"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "821": {
     "words": {
@@ -57926,7 +60435,10 @@
           "ref": "H2045"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "822": {
     "words": {
@@ -57942,7 +60454,10 @@
           "ref": "H7659"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "823": {
     "words": {
@@ -57956,7 +60471,15 @@
           "text": "Litterae"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "824": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "825": {
     "words": {
@@ -57972,7 +60495,10 @@
           "ref": "H7158"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "826": {
     "words": {
@@ -57983,7 +60509,15 @@
           "ref": "H8224"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "827": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "828": {
     "words": {
@@ -57994,7 +60528,15 @@
           "ref": "H6847"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "829": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "830": {
     "words": {
@@ -58030,7 +60572,15 @@
           "ref": "H8532"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "831": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "832": {
     "words": {
@@ -58047,7 +60597,10 @@
           "ref": "H4648"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "833": {
     "words": {
@@ -58061,7 +60614,15 @@
           "text": "Transiens super prevaricatione"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "834": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "835": {
     "words": {
@@ -58071,7 +60632,15 @@
           "text": "Brachia Mundi"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "836": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "837": {
     "words": {
@@ -58081,7 +60650,20 @@
           "text": "The profuse giver. [Cf. the Egyptian word Tat.]"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "838": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "839": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "840": {
     "words": {
@@ -58092,7 +60674,10 @@
           "ref": "H4991"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "841": {
     "words": {
@@ -58102,7 +60687,10 @@
           "text": "Laudes"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "842": {
     "words": {
@@ -58113,7 +60701,15 @@
           "ref": "H8399"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "843": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "844": {
     "words": {
@@ -58124,7 +60720,10 @@
           "ref": "H8431"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "845": {
     "words": {
@@ -58145,7 +60744,10 @@
           "ref": "H4992"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "846": {
     "words": {
@@ -58161,7 +60763,15 @@
           "ref": "H8564"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "847": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "848": {
     "words": {
@@ -58172,7 +60782,10 @@
           "ref": "H2858"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "849": {
     "words": {
@@ -58189,7 +60802,10 @@
           "ref": "H572"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "850": {
     "words": {
@@ -58225,7 +60841,10 @@
           "ref": "H8523"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "851": {
     "words": {
@@ -58247,7 +60866,10 @@
           "ref": "H8546"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "852": {
     "words": {
@@ -58264,7 +60886,10 @@
           "ref": "H6380"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "853": {
     "words": {
@@ -58274,7 +60899,15 @@
           "text": "An orchard"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "854": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "855": {
     "words": {
@@ -58285,7 +60918,10 @@
           "ref": "H4993"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "856": {
     "words": {
@@ -58302,7 +60938,10 @@
           "ref": "H4814"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "857": {
     "words": {
@@ -58312,7 +60951,10 @@
           "text": "My twin-sister. [\"Is\" written]"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "858": {
     "words": {
@@ -58322,7 +60964,10 @@
           "text": "\"To Thee be Power unto the Ages, my Lord\" [Vide 35 s.v. אGLA]"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "859": {
     "words": {
@@ -58332,7 +60977,10 @@
           "text": "Inunctio, copula, phy- lacterium, ornamentumve manus. [Connect with נShR]"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "860": {
     "words": {
@@ -58363,7 +61011,15 @@
           "ref": "H8674"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "861": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "862": {
     "words": {
@@ -58374,7 +61030,10 @@
           "ref": "H8403"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "863": {
     "words": {
@@ -58385,7 +61044,10 @@
           "ref": "H8457"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "864": {
     "words": {
@@ -58411,7 +61073,15 @@
           "ref": "H8481"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "865": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "866": {
     "words": {
@@ -58421,7 +61091,15 @@
           "text": "Latera aquilonis"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "867": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "868": {
     "words": {
@@ -58431,7 +61109,10 @@
           "text": "Semitae"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "869": {
     "words": {
@@ -58441,7 +61122,10 @@
           "text": "Qliphoth of Tiphareth"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "870": {
     "words": {
@@ -58463,7 +61147,15 @@
           "ref": "H4949"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "871": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "872": {
     "words": {
@@ -58473,7 +61165,25 @@
           "text": "Septiduum"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "873": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "874": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "875": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "876": {
     "words": {
@@ -58484,7 +61194,20 @@
           "ref": "H6143"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "877": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "878": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "880": {
     "words": {
@@ -58516,7 +61239,10 @@
           "ref": "H8612"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "881": {
     "words": {
@@ -58533,7 +61259,10 @@
           "ref": "H8258"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "882": {
     "words": {
@@ -58543,7 +61272,10 @@
           "text": "Dilationes fleminis"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "883": {
     "words": {
@@ -58560,7 +61292,10 @@
           "ref": "H2521"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "884": {
     "words": {
@@ -58577,7 +61312,10 @@
           "ref": "H2688"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "885": {
     "words": {
@@ -58588,7 +61326,15 @@
           "ref": "H8613"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "886": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "888": {
     "words": {
@@ -58599,7 +61345,10 @@
           "ref": "H6356"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "890": {
     "words": {
@@ -58626,7 +61375,15 @@
           "ref": "H8614"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "891": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "892": {
     "words": {
@@ -58643,7 +61400,10 @@
           "ref": "H8339"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "893": {
     "words": {
@@ -58654,7 +61414,15 @@
           "ref": "H8112"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "894": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "895": {
     "words": {
@@ -58670,7 +61438,10 @@
           "ref": "H3128"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "896": {
     "words": {
@@ -58681,7 +61452,15 @@
           "ref": "H6615"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "897": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "898": {
     "words": {
@@ -58697,7 +61476,15 @@
           "ref": "H8576"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "899": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "900": {
     "words": {
@@ -58738,7 +61525,10 @@
           "ref": "H8657"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "901": {
     "words": {
@@ -58754,7 +61544,10 @@
           "ref": "H7226"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "902": {
     "words": {
@@ -58764,7 +61557,10 @@
           "text": "Briatic Palace of Jesod — Malkuth"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "903": {
     "words": {
@@ -58774,7 +61570,15 @@
           "text": "Secret name of Cagliostro"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "905": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "906": {
     "words": {
@@ -58800,7 +61604,10 @@
           "ref": "H8293"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "907": {
     "words": {
@@ -58827,7 +61634,15 @@
           "ref": "H2800"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "909": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "910": {
     "words": {
@@ -58844,7 +61659,10 @@
           "ref": "H4971"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "911": {
     "words": {
@@ -58889,7 +61707,10 @@
           "ref": "H8670"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "912": {
     "words": {
@@ -58906,7 +61727,10 @@
           "ref": "H3380"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "913": {
     "words": {
@@ -58916,7 +61740,10 @@
           "text": "Berashith; \"in the Beginning.\" [With \"small\" B.] [Vide A Note on Genesis, Equinox II 163-185, and 2911]"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "914": {
     "words": {
@@ -58927,7 +61754,10 @@
           "ref": "H7839"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "916": {
     "words": {
@@ -58950,6 +61780,11 @@
       ]
     }
   },
+  "918": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "919": {
     "words": {
       "strongs": [
@@ -58970,7 +61805,10 @@
           "ref": "H5905"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "921": {
     "words": {
@@ -58993,6 +61831,21 @@
       ]
     }
   },
+  "923": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "924": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "925": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "926": {
     "words": {
       "strongs": [
@@ -59003,6 +61856,11 @@
         }
       ]
     }
+  },
+  "928": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "929": {
     "words": {
@@ -59023,7 +61881,10 @@
           "ref": "H3026"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "930": {
     "words": {
@@ -59039,7 +61900,10 @@
           "ref": "H8589"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "931": {
     "words": {
@@ -59050,7 +61914,10 @@
           "ref": "H8515"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "932": {
     "words": {
@@ -59067,7 +61934,10 @@
           "ref": "H1043"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "933": {
     "words": {
@@ -59077,7 +61947,10 @@
           "text": "Foedus nuditatis vel Sabbathi vel arcus"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "934": {
     "words": {
@@ -59087,7 +61960,10 @@
           "text": "Coruscatio vehementissima; splendor exactissime dimeticus"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "935": {
     "words": {
@@ -59115,6 +61991,16 @@
       ]
     }
   },
+  "936": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "937": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "938": {
     "words": {
       "strongs": [
@@ -59135,7 +62021,10 @@
           "ref": "H8521"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "940": {
     "words": {
@@ -59166,7 +62055,10 @@
           "ref": "H8595"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "941": {
     "words": {
@@ -59214,7 +62106,10 @@
           "text": "Angel of 1st Dec. ♋"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "948": {
     "words": {
@@ -59232,6 +62127,11 @@
       ]
     }
   },
+  "949": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "950": {
     "words": {
       "crowley": [
@@ -59247,7 +62147,10 @@
           "ref": "H8116"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "951": {
     "words": {
@@ -59264,7 +62167,15 @@
           "ref": "H3482"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "952": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "953": {
     "words": {
@@ -59276,6 +62187,16 @@
       ]
     }
   },
+  "954": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "955": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "956": {
     "words": {
       "strongs": [
@@ -59285,7 +62206,10 @@
           "ref": "H4183"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "957": {
     "words": {
@@ -59296,6 +62220,11 @@
         }
       ]
     }
+  },
+  "958": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "959": {
     "words": {
@@ -59323,7 +62252,15 @@
           "ref": "H4909"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "962": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "963": {
     "words": {
@@ -59333,7 +62270,10 @@
           "text": "Garland, Crown; a little wreath [Vide K.D. L.C.K. p. 614"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "964": {
     "words": {
@@ -59343,7 +62283,30 @@
           "text": "Memoriale iubilationis. [Note Root זKR, 227 q.v. showing phallic nature of this 'memorial']"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "965": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "966": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "968": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "969": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "970": {
     "words": {
@@ -59353,7 +62316,10 @@
           "text": "Angel of Water"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "971": {
     "words": {
@@ -59363,7 +62329,10 @@
           "text": "Shemhamphorasch, the 'Divided Name' of GOD"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "973": {
     "words": {
@@ -59374,7 +62343,15 @@
           "ref": "H7320"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "974": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "975": {
     "words": {
@@ -59397,6 +62374,11 @@
       ]
     }
   },
+  "976": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "977": {
     "words": {
       "strongs": [
@@ -59406,7 +62388,10 @@
           "ref": "H1203"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "980": {
     "words": {
@@ -59417,7 +62402,15 @@
           "ref": "H4931"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "982": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "983": {
     "words": {
@@ -59434,7 +62427,10 @@
           "ref": "H7153"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "984": {
     "words": {
@@ -59446,6 +62442,11 @@
       ]
     }
   },
+  "985": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "986": {
     "words": {
       "crowley": [
@@ -59454,7 +62455,10 @@
           "text": "Vehementia; obiectio rigorosa"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "988": {
     "words": {
@@ -59464,7 +62468,10 @@
           "text": "Foedus pacis"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "989": {
     "words": {
@@ -59474,7 +62481,20 @@
           "text": "Pascens inter Lilia"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "990": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "991": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "992": {
     "words": {
@@ -59485,6 +62505,16 @@
         }
       ]
     }
+  },
+  "993": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "994": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "996": {
     "words": {
@@ -59501,7 +62531,10 @@
           "ref": "H8070"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "998": {
     "words": {
@@ -59511,7 +62544,15 @@
           "text": "Foedus linguae"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "999": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1000": {
     "words": {
@@ -59537,7 +62578,15 @@
           "ref": "H8606"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1001": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1002": {
     "words": {
@@ -59547,7 +62596,15 @@
           "text": "The bank of a stream"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1004": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1005": {
     "words": {
@@ -59575,7 +62632,10 @@
           "ref": "H7884"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1007": {
     "words": {
@@ -59596,7 +62656,15 @@
           "ref": "H8635"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1009": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1010": {
     "words": {
@@ -59612,7 +62680,15 @@
           "ref": "H4849"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1011": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1012": {
     "words": {
@@ -59635,6 +62711,16 @@
         }
       ]
     }
+  },
+  "1014": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1015": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1016": {
     "words": {
@@ -59662,6 +62748,11 @@
         }
       ]
     }
+  },
+  "1018": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1020": {
     "words": {
@@ -59694,7 +62785,10 @@
           "text": "Qliphoth of ♍"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1025": {
     "words": {
@@ -59706,6 +62800,21 @@
       ]
     }
   },
+  "1026": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1030": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1031": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "1032": {
     "words": {
       "crowley": [
@@ -59714,7 +62823,15 @@
           "text": "Sphere of Primum Mobile"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1034": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1035": {
     "words": {
@@ -59725,7 +62842,10 @@
           "ref": "H6577"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1036": {
     "words": {
@@ -59738,6 +62858,11 @@
       ]
     }
   },
+  "1039": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "1040": {
     "words": {
       "strongs": [
@@ -59747,7 +62872,15 @@
           "ref": "H7157"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1042": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1044": {
     "words": {
@@ -59758,7 +62891,15 @@
           "ref": "H4990"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1045": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1047": {
     "words": {
@@ -59779,7 +62920,10 @@
           "ref": "H4290"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1050": {
     "words": {
@@ -59790,7 +62934,10 @@
           "ref": "H8661"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1052": {
     "words": {
@@ -59801,7 +62948,10 @@
           "ref": "H1053"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1056": {
     "words": {
@@ -59811,7 +62961,25 @@
           "text": "The lily"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1057": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1059": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1060": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1061": {
     "words": {
@@ -59825,7 +62993,35 @@
           "text": "[Vide I.R.Q. 939]"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1062": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1063": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1064": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1065": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1066": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1067": {
     "words": {
@@ -59836,7 +63032,10 @@
           "ref": "H1030"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1070": {
     "words": {
@@ -59847,7 +63046,10 @@
           "ref": "H6283"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1071": {
     "words": {
@@ -59871,6 +63073,11 @@
       ]
     }
   },
+  "1073": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "1074": {
     "words": {
       "strongs": [
@@ -59881,6 +63088,11 @@
         }
       ]
     }
+  },
+  "1075": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1080": {
     "words": {
@@ -59904,7 +63116,15 @@
           "text": "Tiphareth"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1082": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1085": {
     "words": {
@@ -59915,7 +63135,15 @@
           "ref": "H1024"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1090": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1091": {
     "words": {
@@ -59926,6 +63154,26 @@
         }
       ]
     }
+  },
+  "1092": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1094": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1096": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1098": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1100": {
     "words": {
@@ -59947,7 +63195,25 @@
           "ref": "H8662"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1101": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1102": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1104": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1106": {
     "words": {
@@ -59958,6 +63224,16 @@
         }
       ]
     }
+  },
+  "1107": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1110": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1112": {
     "words": {
@@ -59994,7 +63270,20 @@
           "ref": "H8307"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1118": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1120": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1121": {
     "words": {
@@ -60005,7 +63294,15 @@
           "ref": "H5855"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1124": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1125": {
     "words": {
@@ -60016,7 +63313,25 @@
           "ref": "H6914"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1126": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1128": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1131": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1132": {
     "words": {
@@ -60028,6 +63343,16 @@
         }
       ]
     }
+  },
+  "1134": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1135": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1136": {
     "words": {
@@ -60051,6 +63376,16 @@
       ]
     }
   },
+  "1141": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1145": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "1146": {
     "words": {
       "crowley": [
@@ -60066,7 +63401,10 @@
           "ref": "H8667"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1147": {
     "words": {
@@ -60077,6 +63415,16 @@
         }
       ]
     }
+  },
+  "1150": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1156": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1157": {
     "words": {
@@ -60099,6 +63447,31 @@
       ]
     }
   },
+  "1160": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1161": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1165": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1166": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1171": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "1175": {
     "words": {
       "crowley": [
@@ -60107,7 +63480,10 @@
           "text": "Conclave caesum"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1176": {
     "words": {
@@ -60118,7 +63494,10 @@
           "ref": "H6248"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1180": {
     "words": {
@@ -60129,7 +63508,15 @@
           "ref": "H8483"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1182": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1183": {
     "words": {
@@ -60151,7 +63538,15 @@
           "ref": "H8387"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1188": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1190": {
     "words": {
@@ -60162,7 +63557,15 @@
           "ref": "H8580"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1192": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1196": {
     "words": {
@@ -60172,7 +63575,20 @@
           "text": "Fasciculi; rami palmarum"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1198": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1199": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1200": {
     "words": {
@@ -60183,7 +63599,10 @@
           "ref": "H7193"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1202": {
     "words": {
@@ -60235,7 +63654,15 @@
           "text": "A water-trough"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1207": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1210": {
     "words": {
@@ -60257,7 +63684,10 @@
           "ref": "H8659"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1214": {
     "words": {
@@ -60270,6 +63700,11 @@
       ]
     }
   },
+  "1215": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "1219": {
     "words": {
       "crowley": [
@@ -60278,7 +63713,10 @@
           "text": "Formator eius quod in principiis"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1220": {
     "words": {
@@ -60294,6 +63732,16 @@
       ]
     }
   },
+  "1221": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1223": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "1225": {
     "significance": "= ♀.",
     "words": {
@@ -60303,7 +63751,45 @@
           "text": "The Ancient of the Ancient Ones"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1226": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1231": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1239": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1240": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1242": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1255": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1256": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1260": {
     "words": {
@@ -60313,7 +63799,30 @@
           "text": "Angels of Netzach and of Geburah of Briah"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1266": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1271": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1274": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1278": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1279": {
     "words": {
@@ -60324,6 +63833,16 @@
         }
       ]
     }
+  },
+  "1280": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1290": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1294": {
     "words": {
@@ -60337,6 +63856,16 @@
   },
   "1296": {
     "significance": "= 6 to the 4th power. 4 Rt."
+  },
+  "1298": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1299": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1301": {
     "words": {
@@ -60359,11 +63888,66 @@
       ]
     }
   },
+  "1309": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1311": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1313": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1316": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1317": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1320": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "1321": {
     "significance": "The Lily of the Valleys"
   },
+  "1327": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "1331": {
     "significance": "3 Rt."
+  },
+  "1336": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1337": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1346": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1348": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1349": {
     "words": {
@@ -60374,10 +63958,28 @@
           "ref": "H4182"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1350": {
     "significance": "The numerical value of the 9 Paths of the Lesser Beard: viz. נ, ס, HB:a'a, פ, צ, ק, ר, ש, and ת"
+  },
+  "1351": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1352": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1355": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1357": {
     "words": {
@@ -60389,6 +63991,26 @@
       ]
     }
   },
+  "1358": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1359": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1360": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1364": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "1370": {
     "words": {
       "strongs": [
@@ -60398,7 +64020,10 @@
           "ref": "H6253"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1376": {
     "words": {
@@ -60410,6 +64035,11 @@
         }
       ]
     }
+  },
+  "1378": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1380": {
     "words": {
@@ -60427,6 +64057,11 @@
         }
       ]
     }
+  },
+  "1386": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1396": {
     "words": {
@@ -60447,7 +64082,20 @@
           "text": "Tria Capita"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1408": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1431": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1445": {
     "words": {
@@ -60457,7 +64105,15 @@
           "text": "The remnant of his heritage"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1455": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1460": {
     "words": {
@@ -60477,7 +64133,10 @@
           "text": "Septem heptaeterides"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1482": {
     "words": {
@@ -60492,6 +64151,11 @@
   "1495": {
     "significance": "The total numerical value of the Paths of the Tree; i.e. of the Beards conjoined; i.e. of the whole Hebrew Alphabet"
   },
+  "1500": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "1542": {
     "words": {
       "crowley": [
@@ -60501,6 +64165,21 @@
         }
       ]
     }
+  },
+  "1552": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1554": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1577": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1610": {
     "words": {
@@ -60523,6 +64202,16 @@
       ]
     }
   },
+  "1702": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1708": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "1755": {
     "words": {
       "crowley": [
@@ -60531,7 +64220,15 @@
           "text": "Holy, Holy, Holy, Lord GOD of Hosts!"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1768": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "1770": {
     "words": {
@@ -60544,6 +64241,11 @@
       ]
     }
   },
+  "1784": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "1788": {
     "words": {
       "strongs": [
@@ -60555,8 +64257,33 @@
       ]
     }
   },
+  "1813": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1836": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1844": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "1854": {
     "significance": "::7"
+  },
+  "1954": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "1988": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "2080": {
     "significance": "☿",
@@ -60567,7 +64294,15 @@
           "text": "Spirit of ☿"
         }
       ]
-    }
+    },
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "2112": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "2197": {
     "significance": "3 Rt."
@@ -60582,8 +64317,28 @@
       ]
     }
   },
+  "2236": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "2368": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "2401": {
     "significance": "= 7 to the 4th power"
+  },
+  "2557": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "2583": {
+    "sharded": [
+      "case-notebooks"
+    ]
   },
   "2671": {
     "words": {
@@ -60595,6 +64350,16 @@
       ]
     }
   },
+  "2809": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "2960": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
   "3125": {
     "significance": "5th Rt."
   },
@@ -60602,6 +64367,24 @@
     "significance": "32x(10 to the 2nd power) The paths of the Whole Tree in excelsis"
   },
   "3321": {
-    "significance": "☽."
+    "significance": "☽.",
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "3394": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "5000": {
+    "sharded": [
+      "case-notebooks"
+    ]
+  },
+  "7731": {
+    "sharded": [
+      "case-notebooks"
+    ]
   }
 }

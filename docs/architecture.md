@@ -476,22 +476,23 @@ Do not simplify them without testing on a real iPhone:
 
 ## Scripts
 
-| Script                                                | Runs        | Inputs                                    | Purpose                                                      |
-| ----------------------------------------------------- | ----------- | ----------------------------------------- | ------------------------------------------------------------ |
-| `gen:search`                                          | `prebuild`  | `content/recordings/`                     | Full-text index + section texts for recordings search.       |
-| `hoist:en`                                            | `postbuild` | `out/`                                    | Moves the English export to the root.                        |
-| `gen:redirects`                                       | `postbuild` | `out/`, `content/recordings/`             | Redirect pages at Ann Davies's pre-speaker addresses.        |
-| `gen:sw`                                              | `postbuild` | `out/`, `scripts/sw.template.js`          | Generates the offline service worker.                        |
-| `check:schemas`                                       | CI          | `schemas.ts`                              | Fails if the generated JSON Schemas are stale.               |
-| `gen:schemas`                                         | manual      | `schemas.ts`                              | Regenerates JSON Schema sidecars and VS Code wiring.         |
-| `gen:translations`                                    | manual      | `content/data/en/`, `content/messages/en` | Creates or resyncs translated-locale skeletons.              |
-| `sync:books`                                          | manual      | `pdf.rosicrucian.dev/catalog.json`        | Snapshots the listed Books' catalog entries (committed).     |
-| `gen:gematria-words`                                  | manual      | `scripts/vendor/*.json`                   | Builds `public/data/gematria-words.json` (committed).        |
-| `gen:appicon` `gen:favicon` `gen:social` `gen:splash` | manual      | `assets/cube.svg`                         | Icon, favicon, social card, and iOS splash images.           |
-| `gen:cube-pdf`                                        | manual      | data layer                                | Printable Cube of Space PDF (writes to `local/`).            |
-| `optimize:tarot` `zip:tarot`                          | maintainer  | original card scans                       | Card image derivatives and the downloadable zip.             |
-| `scripts/stage-r2-audio.ts`                           | maintainer  | Ann Davies's source MP3s                  | Stages her audio for R2; checks keys against the repository. |
-| `scripts/gen-paul-case.ts`                            | frozen      | private OCR                               | Produced `scripts/vendor/paul-case.json` once.               |
+| Script                                                | Runs        | Inputs                                    | Purpose                                                                     |
+| ----------------------------------------------------- | ----------- | ----------------------------------------- | --------------------------------------------------------------------------- |
+| `gen:search`                                          | `prebuild`  | `content/recordings/`                     | Full-text index + section texts for recordings search.                      |
+| `hoist:en`                                            | `postbuild` | `out/`                                    | Moves the English export to the root.                                       |
+| `gen:redirects`                                       | `postbuild` | `out/`, `content/recordings/`             | Redirect pages at Ann Davies's pre-speaker addresses.                       |
+| `gen:sw`                                              | `postbuild` | `out/`, `scripts/sw.template.js`          | Generates the offline service worker.                                       |
+| `check:schemas`                                       | CI          | `schemas.ts`                              | Fails if the generated JSON Schemas are stale.                              |
+| `gen:schemas`                                         | manual      | `schemas.ts`                              | Regenerates JSON Schema sidecars and VS Code wiring.                        |
+| `gen:translations`                                    | manual      | `content/data/en/`, `content/messages/en` | Creates or resyncs translated-locale skeletons.                             |
+| `sync:books`                                          | manual      | `pdf.rosicrucian.dev/catalog.json`        | Snapshots the listed Books' catalog entries (committed).                    |
+| `gen:gematria-words`                                  | manual      | `scripts/vendor/*.json`                   | Builds `public/data/gematria-words.json` (committed).                       |
+| `gen:gematria-notebooks`                              | manual      | `../books` (the Gematria Notebooks)       | Builds `scripts/vendor/gematria-notebooks.json`; then `gen:gematria-words`. |
+| `gen:appicon` `gen:favicon` `gen:social` `gen:splash` | manual      | `assets/cube.svg`                         | Icon, favicon, social card, and iOS splash images.                          |
+| `gen:cube-pdf`                                        | manual      | data layer                                | Printable Cube of Space PDF (writes to `local/`).                           |
+| `optimize:tarot` `zip:tarot`                          | maintainer  | original card scans                       | Card image derivatives and the downloadable zip.                            |
+| `scripts/stage-r2-audio.ts`                           | maintainer  | Ann Davies's source MP3s                  | Stages her audio for R2; checks keys against the repository.                |
+| `scripts/gen-paul-case.ts`                            | frozen      | private OCR                               | Produced `scripts/vendor/paul-case.json` once.                              |
 
 "Maintainer" scripts need files that are not in the repository; they are
 documented so their outputs are understood, not so contributors run them.

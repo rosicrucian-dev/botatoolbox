@@ -31,6 +31,7 @@ export const BOOK_FILES: ReadonlyArray<string> = [
   'oracle-of-tarot',
   'school-of-ageless-wisdom',
   'true-and-invisible-rosicrucian-order-1927',
+  'gematria-notebooks',
 ]
 
 /** A word after a book's title on the list, `title • word`, where the

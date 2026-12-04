@@ -37,9 +37,21 @@ gitignored). This vendored JSON is therefore the effective source of
 truth for contributors — treat it as regenerable only by a maintainer
 with the scans.
 
+## `gematria-notebooks.json`
+
+_The Gematria Notebooks of Paul Foster Case_, number by number, built by
+`scripts/gen-gematria-notebooks.ts` (`npm run gen:gematria-notebooks`)
+from the books repository's edition (`../books`,
+`books/gematria-notebooks/2009-compilation`): Case's notebooks as Ron
+Ferrare copied and enlarged them, published by permission of B.O.T.A. and
+the Fraternity of the Hidden Light (the edition's `RIGHTS.md`; not CC0 and
+not public domain). The edition is where its text is corrected; regenerate
+this from it, then `gen:gematria-words`, which serves it in shards.
+
 ## Regenerate
 
-The vendored inputs above feed one build:
+The vendored inputs above feed one build (after `npm run
+gen:gematria-notebooks` when the books edition changed):
 
 ```
 npm run gen:gematria-words

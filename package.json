@@ -35,6 +35,7 @@
     "zip:tarot": "node --experimental-strip-types scripts/zip-tarot.ts",
     "gen:cube-pdf": "node --experimental-strip-types scripts/gen-cube-pdf.ts",
     "sync:books": "node --experimental-strip-types scripts/sync-books.ts",
+    "gen:gematria-notebooks": "node --experimental-strip-types scripts/gen-gematria-notebooks.ts",
     "gen:gematria-words": "node --experimental-strip-types scripts/gen-gematria-words.ts",
     "gen:search": "npm run gen:search:recordings",
     "gen:search:recordings": "node --experimental-strip-types scripts/gen-recordings-search.ts",

@@ -9,13 +9,14 @@ import {
   GematriaActionKey,
   keypadTileClass,
 } from '@/components/gematria/GematriaKeypad'
-import { GematriaNoteSection } from '@/components/gematria/GematriaNoteSection'
+import { GematriaNoteSource } from '@/components/gematria/GematriaNoteSection'
 import { GematriaSources } from '@/components/gematria/GematriaSources'
 import { GematriaWordSection } from '@/components/gematria/GematriaWordSection'
 import { ToolLayout } from '@/components/layout/ToolLayout'
 import { MajorImage } from '@/components/tarot/CardImage'
 import { GEMATRIA_SOURCES } from '@/content/data/gematria-sources'
 import {
+  hasNote,
   wordMatchesForSpelling,
   wordsForNumber,
 } from '@/content/data/gematria-words'
@@ -75,8 +76,8 @@ export function GematriaClient({ cardByGlyph }: { cardByGlyph: CardByGlyph }) {
   // number-keyed (shown for the total regardless of the exact spelling); the
   // Crowley/Strong's matches are for the exact word the user built.
   const { status, dict, retry } = useGematriaDict()
-  const notes = useMemo(
-    () => (dict ? wordsForNumber(dict, total)?.notes : undefined),
+  const entry = useMemo(
+    () => (dict ? wordsForNumber(dict, total) : undefined),
     [dict, total],
   )
   const matches = useMemo(
@@ -85,7 +86,7 @@ export function GematriaClient({ cardByGlyph }: { cardByGlyph: CardByGlyph }) {
   )
   // The sources, in registry order, that have something to show for this word.
   const sections = GEMATRIA_SOURCES.filter((s) =>
-    s.kind === 'note' ? !!notes?.[s.id] : !!matches[s.id]?.length,
+    s.kind === 'note' ? hasNote(entry, s.id) : !!matches[s.id]?.length,
   )
 
   // Tarot cards are pinned to ⅑ width (matching Freeform's gap scheme)
@@ -248,10 +249,10 @@ export function GematriaClient({ cardByGlyph }: { cardByGlyph: CardByGlyph }) {
           <div className="space-y-6 border-t border-zinc-200 pt-4 dark:border-zinc-800">
             {sections.map((source) =>
               source.kind === 'note' ? (
-                <GematriaNoteSection
+                <GematriaNoteSource
                   key={source.id}
-                  label={source.label}
-                  text={notes![source.id]!}
+                  source={source}
+                  entry={entry}
                   number={total}
                 />
               ) : (

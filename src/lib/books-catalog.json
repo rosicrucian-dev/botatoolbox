@@ -79,6 +79,16 @@
         "print": "true-and-invisible-rosicrucian-order-1927.pdf",
         "screen": "true-and-invisible-rosicrucian-order-1927-screen.pdf"
       }
+    },
+    {
+      "work": "gematria-notebooks",
+      "edition": "2009-compilation",
+      "title": "The Gematria Notebooks of Paul Foster Case",
+      "author": "Paul Foster Case",
+      "pdfs": {
+        "print": "gematria-notebooks.pdf",
+        "screen": "gematria-notebooks-screen.pdf"
+      }
     }
   ]
 }
