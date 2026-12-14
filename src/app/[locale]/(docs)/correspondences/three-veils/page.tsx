@@ -1,5 +1,4 @@
-import { PageHeading } from '@/components/layout/PageHeading'
-import { TableQuizLink } from '@/components/memorization/TableQuizLink'
+import { TableHeading } from '@/components/memorization/TableHeading'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { getThreeVeils } from '@/content/data'
@@ -28,12 +27,15 @@ export default async function ThreeVeilsPage({
           { label: 'Three Veils' },
         ]}
       />
-      <PageHeading>Three Veils</PageHeading>
+      <TableHeading
+        title="Three Veils"
+        href="/correspondences/three-veils"
+        locale={rawLocale}
+      />
       <DataTable
         head={['Name', 'Meaning']}
         rows={threeVeils.map((v) => [v.name, v.meaning])}
       />
-      <TableQuizLink href="/correspondences/three-veils" />
     </article>
   )
 }

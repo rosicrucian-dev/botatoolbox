@@ -1,7 +1,7 @@
 // The Memorization quizzes (src/lib/quizzes.ts): every table's quizzes
 // build from the table's own data, every card's answer can be picked,
 // every card shows the table's FIRST column, and every quiz and table
-// is reachable — from /memorization and from the table's own page.
+// is reachable from the Quiz menu on the table's own page.
 // Ported from the Hermetic Order of Atlantis's test/quizzes.test.ts.
 //
 //   npm test
@@ -19,9 +19,9 @@ import {
 } from '../src/content/data/index.ts'
 import { letters, letterType } from '../src/lib/hebrew.ts'
 import { DEFAULT_LOCALE, LOCALES } from '../src/lib/locales.ts'
-import { quizHref, tableQuizzesHref } from '../src/lib/memorization.ts'
-import { getQuizGroups, getQuizTables } from '../src/lib/quizzes.ts'
-import { getTableGroups, tables as rawTables } from '../src/lib/tables.ts'
+import { quizHref } from '../src/lib/memorization.ts'
+import { getQuizTables } from '../src/lib/quizzes.ts'
+import { tables as rawTables } from '../src/lib/tables.ts'
 
 const tables = getQuizTables(DEFAULT_LOCALE)
 const all = tables.flatMap((t) => t.quizzes.map((q) => ({ table: t, q })))
@@ -95,20 +95,10 @@ test('the quizzes, by table, in the tables’ own order', () => {
   )
 })
 
-test('every table has its quizzes, grouped as /correspondences groups them', () => {
+test('every table has its quizzes, in the tables order', () => {
   assert.deepEqual(
     tables.map((t) => t.href),
     rawTables.map((t) => t.href),
-  )
-  assert.deepEqual(
-    getQuizGroups(DEFAULT_LOCALE).map((g) => [
-      g.group,
-      g.tables.map((t) => t.href),
-    ]),
-    getTableGroups(DEFAULT_LOCALE).map((g) => [
-      g.group,
-      g.tables.map((t) => t.href),
-    ]),
   )
 })
 
@@ -333,7 +323,7 @@ test('every locale builds the same quizzes over the same cards', () => {
     assert.deepEqual(shape(locale), shape(DEFAULT_LOCALE), locale)
 })
 
-test('every quiz has its page, and every table page links to its quizzes', () => {
+test('every quiz has its page, and every table page has its Quiz menu', () => {
   const docs = join(process.cwd(), 'src/app/[locale]/(docs)')
   assert.ok(
     existsSync(join(docs, 'memorization/quizzes/[table]/[quiz]/page.tsx')),
@@ -343,14 +333,16 @@ test('every quiz has its page, and every table page links to its quizzes', () =>
   for (const href of hrefs)
     assert.match(href, /^\/memorization\/quizzes\/[a-z-]+\/[a-z-]+$/)
   for (const table of tables) {
-    assert.equal(tableQuizzesHref(table.href), `/memorization#${table.slug}`)
     const source = readFileSync(
       join(docs, ...table.href.split('/').filter(Boolean), 'page.tsx'),
       'utf8',
     )
+    // The menu beside the heading (13 December 2026): TableHeading
+    // finds the table's quizzes by this href.
     assert.ok(
-      source.includes(`<TableQuizLink href="${table.href}" />`),
-      `${table.href} has no link to its quizzes`,
+      source.includes(`href="${table.href}"`) &&
+        source.includes('<TableHeading'),
+      `${table.href} has no Quiz menu`,
     )
   }
 })

@@ -1,5 +1,4 @@
-import { PageHeading } from '@/components/layout/PageHeading'
-import { TableQuizLink } from '@/components/memorization/TableQuizLink'
+import { TableHeading } from '@/components/memorization/TableHeading'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { TextLink } from '@/components/ui/TextLink'
@@ -42,7 +41,11 @@ export default async function MinorArcana({
           { label: 'Minor Arcana' },
         ]}
       />
-      <PageHeading>Minor Arcana</PageHeading>
+      <TableHeading
+        title="Minor Arcana"
+        href="/correspondences/minor-arcana"
+        locale={rawLocale}
+      />
 
       {suits.map((suit) => (
         <section key={suit.suit} className="space-y-4">
@@ -64,7 +67,6 @@ export default async function MinorArcana({
           />
         </section>
       ))}
-      <TableQuizLink href="/correspondences/minor-arcana" />
     </article>
   )
 }

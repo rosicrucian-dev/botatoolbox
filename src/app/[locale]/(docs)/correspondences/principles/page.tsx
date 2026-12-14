@@ -1,5 +1,4 @@
-import { PageHeading } from '@/components/layout/PageHeading'
-import { TableQuizLink } from '@/components/memorization/TableQuizLink'
+import { TableHeading } from '@/components/memorization/TableHeading'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { getGunas } from '@/content/data'
@@ -40,7 +39,11 @@ export default async function PrinciplesPage({
           { label: 'Three Principles' },
         ]}
       />
-      <PageHeading>Three Principles</PageHeading>
+      <TableHeading
+        title="Three Principles"
+        href="/correspondences/principles"
+        locale={rawLocale}
+      />
       <DataTable
         head={[
           'Symbol',
@@ -63,7 +66,6 @@ export default async function PrinciplesPage({
           g.principle,
         ])}
       />
-      <TableQuizLink href="/correspondences/principles" />
     </article>
   )
 }

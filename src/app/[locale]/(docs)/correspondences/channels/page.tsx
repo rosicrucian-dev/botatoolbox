@@ -1,5 +1,4 @@
-import { PageHeading } from '@/components/layout/PageHeading'
-import { TableQuizLink } from '@/components/memorization/TableQuizLink'
+import { TableHeading } from '@/components/memorization/TableHeading'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { Dash } from '@/components/ui/TableCells'
@@ -47,7 +46,11 @@ export default async function ChannelsPage({
           { label: 'Twelve Channels' },
         ]}
       />
-      <PageHeading>Twelve Channels</PageHeading>
+      <TableHeading
+        title="Twelve Channels"
+        href="/correspondences/channels"
+        locale={rawLocale}
+      />
       <DataTable
         head={['#', 'Symbol', 'Channel', 'Stage', 'Process', 'Key', 'Body']}
         rows={stages.map((x, i) => {
@@ -67,7 +70,6 @@ export default async function ChannelsPage({
           ]
         })}
       />
-      <TableQuizLink href="/correspondences/channels" />
     </article>
   )
 }

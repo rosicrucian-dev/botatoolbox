@@ -24,8 +24,8 @@
 // reads the data barrel, and hands a quiz down as a plain object.
 //
 // The order is src/lib/tables.ts's — the tables, their headings and the
-// table titles all come from there — so /memorization lists the quizzes
-// as /correspondences lists the tables. Every table has its quizzes:
+// table titles all come from there — so the quizzes stand in the order
+// /correspondences lists the tables. Every table has its quizzes:
 // a table added there without a builder here fails the build, loudly.
 
 import {
@@ -51,7 +51,7 @@ import { defineLocalized } from '@/content/data/localized'
 import { letters, letterType } from '@/lib/hebrew'
 import { type Locale } from '@/lib/locales'
 import { tableSlug } from '@/lib/memorization'
-import { getTables, TABLE_GROUPS, type TableGroup } from '@/lib/tables'
+import { getTables, type TableGroup } from '@/lib/tables'
 import {
   LETTER_OF_SENSE,
   SUB_ORDER,
@@ -553,12 +553,3 @@ export const getQuizTables = defineLocalized(
     })
   },
 )
-
-/** The quiz tables under each heading, as /correspondences groups them. */
-export const getQuizGroups = defineLocalized((locale) => {
-  const tables = getQuizTables(locale)
-  return TABLE_GROUPS.map((group) => ({
-    group,
-    tables: tables.filter((t) => t.group === group),
-  })).filter((g) => g.tables.length > 0)
-})

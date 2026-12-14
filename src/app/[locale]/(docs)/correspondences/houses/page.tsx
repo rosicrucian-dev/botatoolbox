@@ -1,5 +1,4 @@
-import { PageHeading } from '@/components/layout/PageHeading'
-import { TableQuizLink } from '@/components/memorization/TableQuizLink'
+import { TableHeading } from '@/components/memorization/TableHeading'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { getHouses } from '@/content/data'
@@ -29,7 +28,11 @@ export default async function HousesPage({
           { label: 'Houses' },
         ]}
       />
-      <PageHeading>Houses</PageHeading>
+      <TableHeading
+        title="Houses"
+        href="/correspondences/houses"
+        locale={rawLocale}
+      />
       <DataTable
         head={['House', 'Definition']}
         rows={houses.map((h) => [
@@ -39,7 +42,6 @@ export default async function HousesPage({
           h.definition,
         ])}
       />
-      <TableQuizLink href="/correspondences/houses" />
     </article>
   )
 }

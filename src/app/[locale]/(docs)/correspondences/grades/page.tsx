@@ -6,8 +6,7 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/catalyst/table'
-import { PageHeading } from '@/components/layout/PageHeading'
-import { TableQuizLink } from '@/components/memorization/TableQuizLink'
+import { TableHeading } from '@/components/memorization/TableHeading'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { getGrades, getSephiroth } from '@/content/data'
 import { toLocale } from '@/lib/locales'
@@ -39,7 +38,11 @@ export default async function GradesPage({
           { label: 'Grades' },
         ]}
       />
-      <PageHeading>Grades</PageHeading>
+      <TableHeading
+        title="Grades"
+        href="/correspondences/grades"
+        locale={rawLocale}
+      />
       <Table className="[--gutter:1rem] sm:[--gutter:1.5rem] lg:[--gutter:2rem]">
         <TableHead>
           <TableRow>
@@ -73,7 +76,6 @@ export default async function GradesPage({
           })}
         </TableBody>
       </Table>
-      <TableQuizLink href="/correspondences/grades" />
     </article>
   )
 }

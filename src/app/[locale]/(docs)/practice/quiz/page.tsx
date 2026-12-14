@@ -6,8 +6,10 @@ import { MovedTo } from '@/components/nav/MovedTo'
 // second copy meant two places to fix a fact; this stub then pointed at
 // the Reference, "a redirect to the school" being a decision still to
 // be made. That site has since switched its Reference section off, so
-// the quizzes came home as Memorization's first practice, and this
-// address — public and crawled — now names where they are.
+// the quizzes came home as Memorization's first practice. Memorization's
+// index went on 13 December 2026, each table's quizzes opening from the
+// Quiz menu on its own page, so this address — public and crawled — names
+// the tables.
 export default function QuizRedirect() {
-  return <MovedTo to="/memorization" what="The quiz" />
+  return <MovedTo to="/correspondences" what="The quiz" />
 }

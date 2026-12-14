@@ -6,8 +6,7 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/catalyst/table'
-import { PageHeading } from '@/components/layout/PageHeading'
-import { TableQuizLink } from '@/components/memorization/TableQuizLink'
+import { TableHeading } from '@/components/memorization/TableHeading'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { getNumerology } from '@/content/data'
 import { toLocale } from '@/lib/locales'
@@ -33,7 +32,11 @@ export default async function NumerologyPage({
           { label: 'Numerology' },
         ]}
       />
-      <PageHeading>Numerology</PageHeading>
+      <TableHeading
+        title="Numerology"
+        href="/correspondences/numerology"
+        locale={rawLocale}
+      />
 
       <Table className="[--gutter:1rem] sm:[--gutter:1.5rem] lg:[--gutter:2rem]">
         <TableHead>
@@ -53,7 +56,6 @@ export default async function NumerologyPage({
           ))}
         </TableBody>
       </Table>
-      <TableQuizLink href="/correspondences/numerology" />
     </article>
   )
 }

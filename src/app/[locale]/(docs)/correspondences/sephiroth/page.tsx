@@ -1,5 +1,4 @@
-import { PageHeading } from '@/components/layout/PageHeading'
-import { TableQuizLink } from '@/components/memorization/TableQuizLink'
+import { TableHeading } from '@/components/memorization/TableHeading'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { getSephiroth } from '@/content/data'
@@ -29,7 +28,11 @@ export default async function SephirothPage({
           { label: 'Sephiroth' },
         ]}
       />
-      <PageHeading>Sephiroth</PageHeading>
+      <TableHeading
+        title="Sephiroth"
+        href="/correspondences/sephiroth"
+        locale={rawLocale}
+      />
       <DataTable
         head={['#', 'Sephirah', 'Meaning', 'Astrological']}
         rows={[...sephiroth].reverse().map((s, i) => [
@@ -41,7 +44,6 @@ export default async function SephirothPage({
           s.astrological,
         ])}
       />
-      <TableQuizLink href="/correspondences/sephiroth" />
     </article>
   )
 }

@@ -1,5 +1,4 @@
-import { PageHeading } from '@/components/layout/PageHeading'
-import { TableQuizLink } from '@/components/memorization/TableQuizLink'
+import { TableHeading } from '@/components/memorization/TableHeading'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { Dash } from '@/components/ui/TableCells'
@@ -45,7 +44,11 @@ export default async function ForcesPage({
           { label: 'Seven Forces' },
         ]}
       />
-      <PageHeading>Seven Forces</PageHeading>
+      <TableHeading
+        title="Seven Forces"
+        href="/correspondences/forces"
+        locale={rawLocale}
+      />
       <DataTable
         head={[
           'Symbol',
@@ -77,7 +80,6 @@ export default async function ForcesPage({
           ]
         })}
       />
-      <TableQuizLink href="/correspondences/forces" />
     </article>
   )
 }

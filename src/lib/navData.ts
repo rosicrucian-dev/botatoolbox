@@ -79,22 +79,20 @@ export const navGroups: Array<RawNavGroup> = [
     // November to 13 December 2026, and are the Reference's last row
     // again (see there).
     //
-    // MEMORIZATION (2 December 2026, the user's call) is the quizzes on
-    // the correspondence tables, filed as a practice of their own
-    // because flash cards and other memory work are to stand beside
-    // them; /memorization lists them (src/lib/quizzes.ts). The quizzes
-    // were retired here on 10 November 2026 because the Hermetic Order
-    // carried them; that site has since switched its Reference section
-    // off, so this is their only home again.
+    // MEMORIZATION, the quizzes on the correspondence tables, was a row
+    // here from 2 to 13 December 2026, when its index page went (the
+    // user's call): each table's quizzes open from the Quiz menu beside
+    // its heading (src/components/memorization/), and /memorization is a
+    // stub to /correspondences. The quizzes themselves kept their
+    // addresses, /memorization/quizzes/<table>/<quiz>.
     //
     // There was a Practice group before, the Quiz and the Words of
-    // Power, retired on 10 November 2026; /practice/quiz (now a stub to
-    // /memorization) and /practice/words-of-power are its stubs. Flat,
-    // because every row keeps its own top-level namespace. Alphabetical:
-    // Meditations, Memorization.
+    // Power, retired on 10 November 2026; /practice/quiz and
+    // /practice/words-of-power are its stubs. Flat, because every row
+    // keeps its own top-level namespace.
     slug: 'practice',
     flat: true,
-    links: [{ href: '/meditations' }, { href: '/memorization' }],
+    links: [{ href: '/meditations' }],
   },
   {
     // REFERENCE: what is LOOKED UP. A row per thing rather than per

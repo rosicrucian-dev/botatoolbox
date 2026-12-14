@@ -13,9 +13,9 @@ import { useEffect } from 'react'
 // Doesn't run on same-page hash navigation (e.g. /docs#section) — the
 // pathname does not change, and Next.js handles those itself. A link
 // INTO another page at an anchor does change the pathname, so it lands
-// on the anchor instead of the top: the foot of each correspondence
-// table links to /memorization#<table> (2 December 2026), and forcing
-// the top there left the reader at the head of a long list.
+// on the anchor instead of the top: forcing the top there left the
+// reader at the head of a long list (2 December 2026, when Memorization's
+// index, since gone, was linked into at a table's quizzes).
 export function ScrollToTop() {
   const pathname = usePathname()
   useEffect(() => {

@@ -188,19 +188,16 @@ their own breadcrumbs: `/healing/` belongs to no nav row for the trail
 to derive a group from. The Words of Power came over from Reference. An
 earlier Practice group (the Quiz and the Words of Power) was retired on
 10 November 2026, which is why `/practice/quiz` (a stub to
-`/memorization` since 2 December 2026) and `/practice/words-of-power` are
-stubs under a group that exists.
+`/correspondences` since 13 December 2026) and `/practice/words-of-power`
+are stubs under a group that exists.
 
-**Memorization** (2 December 2026) is the practices that build memory,
-a section per kind on `/memorization`; the one kind so far is the
-**Quizzes**, listed straight onto that page with no heading of their own
-while they are alone; a "Quizzes" heading goes back when flash cards come
-to stand beside them (at `/memorization/flashcards/…`).
-The quizzes are grouped as `/correspondences` groups the tables — the
-same `TABLE_GROUPS` headings and table order from `src/lib/tables.ts`,
-each table a subheading (its slug is the block's id) over a row per
-quiz — and a row opens `/memorization/quizzes/<table>/<quiz>/` with the
-first card dealt. They were retired here on 10 November 2026 because the
+**The quizzes** (2 December 2026) open from the **Quiz menu** beside
+each correspondence table's heading, at
+`/memorization/quizzes/<table>/<quiz>/` with the first card dealt.
+**Memorization** was a Practice row from 2 to 13 December 2026, an index
+listing every table's quizzes; it went (the user's call), and
+`/memorization` is a stub to `/correspondences`. The quizzes kept their
+addresses. They were retired here on 10 November 2026 because the
 Hermetic Order of Aquarius carried them; that site has since switched
 its Reference section off, so they came back, ported from its
 `src/lib/study/quizzes.ts`. `src/lib/quizzes.ts` builds them, **from each
@@ -215,12 +212,14 @@ asks for that column's own name shows it alone. The player
 or shown card back three cards later, shows the verdict BESIDE the Next
 button so nothing jumps between cards, and scores and saves nothing.
 The addresses are `src/lib/memorization.ts`, dependency-free so the
-quiet "Quiz yourself on this table →" at the foot of each table's page
-(`TableQuizLink`) can link to `/memorization#<table>`. The quiz pages
+client Quiz menu can read them. Each table's page has that menu beside
+its heading (`TableHeading`, `QuizMenu`, 13 December 2026, as the
+Hermetic Order of Atlantis has it), and each quiz page has it too,
+naming the quiz it is on; a quiz's breadcrumb goes back to its table. The quiz pages
 are `noindex` and are kept out of the sitemap and the search index:
 their cards are dealt in the browser, so the exported HTML holds only a
 heading. `test/quizzes.test.ts` holds the quiz set, the first-column
-rule and the foot links.
+rule and each table's Quiz menu.
 
 **Tools** (`src/lib/tools.ts`) is one sidebar row per tool, and a tool's
 href IS one of its views: `/gematria` is the calculator, `/astrology` is
@@ -290,7 +289,7 @@ to `/correspondences/phases` and not through `/correspondences/tattvas`:
 | `/correspondences/tattvas`, `/correspondences/elements`               | `/correspondences/phases`       |
 | `/files/lesser-ritual-of-the-pentagram`, `/files/tarot-back`          | `/archive`                      |
 | `/community`                                                          | `/about`                        |
-| `/practice/quiz`                                                      | `/memorization`                 |
+| `/practice/quiz`, `/memorization`                                     | `/correspondences`              |
 
 `/tarot/major-arcana` listed the 22 Keys as text beside a
 `/tarot/tableau` that drew them; one of the two had to be the index, and

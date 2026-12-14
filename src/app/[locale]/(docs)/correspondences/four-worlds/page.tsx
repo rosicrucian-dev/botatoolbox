@@ -1,5 +1,4 @@
-import { PageHeading } from '@/components/layout/PageHeading'
-import { TableQuizLink } from '@/components/memorization/TableQuizLink'
+import { TableHeading } from '@/components/memorization/TableHeading'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { getFourWorlds } from '@/content/data'
@@ -28,7 +27,11 @@ export default async function FourWorldsPage({
           { label: 'Four Worlds' },
         ]}
       />
-      <PageHeading>Four Worlds</PageHeading>
+      <TableHeading
+        title="Four Worlds"
+        href="/correspondences/four-worlds"
+        locale={rawLocale}
+      />
       <DataTable
         head={['World', 'Principle', 'Element']}
         rows={fourWorlds.map((w) => [
@@ -39,7 +42,6 @@ export default async function FourWorldsPage({
           w.element,
         ])}
       />
-      <TableQuizLink href="/correspondences/four-worlds" />
     </article>
   )
 }

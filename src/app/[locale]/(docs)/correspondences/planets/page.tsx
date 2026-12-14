@@ -1,5 +1,4 @@
-import { PageHeading } from '@/components/layout/PageHeading'
-import { TableQuizLink } from '@/components/memorization/TableQuizLink'
+import { TableHeading } from '@/components/memorization/TableHeading'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { LinkList } from '@/components/ui/TableCells'
@@ -47,7 +46,11 @@ export default async function PlanetsPage({
           { label: 'Planets' },
         ]}
       />
-      <PageHeading>Planets</PageHeading>
+      <TableHeading
+        title="Planets"
+        href="/correspondences/planets"
+        locale={rawLocale}
+      />
       <DataTable
         head={['Symbol', 'Planet', 'Rules', 'Exaltation', 'Alchemy', 'Color']}
         rows={planets.map((p) => [
@@ -69,7 +72,6 @@ export default async function PlanetsPage({
           p.color,
         ])}
       />
-      <TableQuizLink href="/correspondences/planets" />
     </article>
   )
 }

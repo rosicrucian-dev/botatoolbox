@@ -1,5 +1,4 @@
-import { PageHeading } from '@/components/layout/PageHeading'
-import { TableQuizLink } from '@/components/memorization/TableQuizLink'
+import { TableHeading } from '@/components/memorization/TableHeading'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { PlayLink } from '@/components/nav/PlayLink'
 import { TattvaSymbol } from '@/components/tattva/TattvaSymbol'
@@ -99,7 +98,11 @@ export default async function PhasesPage({
           { label: 'Five Phases' },
         ]}
       />
-      <PageHeading>Five Phases</PageHeading>
+      <TableHeading
+        title="Five Phases"
+        href="/correspondences/phases"
+        locale={rawLocale}
+      />
 
       <DataTable
         head={[
@@ -169,7 +172,6 @@ export default async function PhasesPage({
             ))}
         </div>
       </section>
-      <TableQuizLink href="/correspondences/phases" />
     </article>
   )
 }

@@ -119,9 +119,6 @@
     "nav./meditations/pattern-trestleboard.title": {
       "type": "string"
     },
-    "nav./memorization.title": {
-      "type": "string"
-    },
     "nav./minor-arcana.title": {
       "type": "string"
     },
@@ -236,6 +233,9 @@
     "quiz.justMissed": {
       "type": "string"
     },
+    "quiz.menu": {
+      "type": "string"
+    },
     "quiz.missed": {
       "type": "string"
     },
@@ -252,9 +252,6 @@
       "type": "string"
     },
     "quiz.show": {
-      "type": "string"
-    },
-    "quiz.tableLink": {
       "type": "string"
     },
     "quiz.typeToSearch": {
@@ -393,9 +390,6 @@
       "type": "string"
     },
     "meta./meditations/pattern-trestleboard.description": {
-      "type": "string"
-    },
-    "meta./memorization.description": {
       "type": "string"
     },
     "meta./words-of-power.description": {

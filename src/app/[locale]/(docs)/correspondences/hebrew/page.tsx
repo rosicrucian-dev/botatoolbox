@@ -1,5 +1,4 @@
-import { PageHeading } from '@/components/layout/PageHeading'
-import { TableQuizLink } from '@/components/memorization/TableQuizLink'
+import { TableHeading } from '@/components/memorization/TableHeading'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { TextLink } from '@/components/ui/TextLink'
@@ -37,7 +36,11 @@ export default async function Hebrew({
           { label: 'Hebrew' },
         ]}
       />
-      <PageHeading>Hebrew</PageHeading>
+      <TableHeading
+        title="Hebrew"
+        href="/correspondences/hebrew"
+        locale={rawLocale}
+      />
       <DataTable
         head={[
           'Letter',
@@ -64,7 +67,6 @@ export default async function Hebrew({
           </TextLink>,
         ])}
       />
-      <TableQuizLink href="/correspondences/hebrew" />
     </article>
   )
 }
