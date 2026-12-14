@@ -98,9 +98,8 @@ export const navGroups: Array<RawNavGroup> = [
   },
   {
     // REFERENCE: what is LOOKED UP. A row per thing rather than per
-    // shelf of things — Correspondences (the tables' own index,
-    // src/lib/tables.ts), the two Arcana, the Cube of Space and the
-    // Tree of Life. It was eight table rows, and beside it stood
+    // shelf of things — the two Arcana, the Cube of Space, the Tree of
+    // Life and Correspondences (the tables' own index, src/lib/tables.ts). It was eight table rows, and beside it stood
     // a Devices group (the Cube and the Tree) and a Tarot group (four
     // pages, two of them tables), so the same material was spread over
     // three headings by HOW it is drawn instead of by what it is.
@@ -108,14 +107,18 @@ export const navGroups: Array<RawNavGroup> = [
     // Flat, because each of these keeps its own top-level namespace:
     // /major-arcana is the tableau and /correspondences/major-arcana is
     // the Keys' table, which is a table and is filed with the tables.
+    //
+    // CORRESPONDENCES COMES LAST (13 December 2026, the user's call), as
+    // on the Hermetic Order of Atlantis: the Tarot's cards and the two
+    // diagrams, then the tables, which index everything above them.
     slug: 'reference',
     flat: true,
     links: [
-      { href: '/correspondences' },
       { href: '/major-arcana' },
       { href: '/minor-arcana' },
       { href: '/cube-of-space' },
       { href: '/tree-of-life' },
+      { href: '/correspondences' },
     ],
   },
   {
