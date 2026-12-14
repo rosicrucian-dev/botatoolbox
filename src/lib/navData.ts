@@ -75,9 +75,10 @@ export const navGroups: Array<RawNavGroup> = [
     // kind's own index behind it (25 November 2026). Meditations is the
     // guided sittings, which were a group of their own with a row each;
     // /meditations lists them now (src/lib/meditations.ts), the way
-    // /texts lists the texts. The Words of Power stood here from 25
-    // November to 13 December 2026, and are the Reference's last row
-    // again (see there).
+    // /texts lists the texts. The Words of Power are the intoning: a
+    // table of the names with a player behind each row. They stood last
+    // in the Reference for an afternoon on 13 December 2026 and came
+    // back here the same day, after Meditations (the user's call).
     //
     // MEMORIZATION, the quizzes on the correspondence tables, was a row
     // here from 2 to 13 December 2026, when its index page went (the
@@ -89,10 +90,11 @@ export const navGroups: Array<RawNavGroup> = [
     // There was a Practice group before, the Quiz and the Words of
     // Power, retired on 10 November 2026; /practice/quiz and
     // /practice/words-of-power are its stubs. Flat, because every row
-    // keeps its own top-level namespace.
+    // keeps its own top-level namespace. Meditations, then Words of
+    // Power.
     slug: 'practice',
     flat: true,
-    links: [{ href: '/meditations' }],
+    links: [{ href: '/meditations' }, { href: '/words-of-power' }],
   },
   {
     // REFERENCE: what is LOOKED UP. A row per thing rather than per
@@ -106,13 +108,6 @@ export const navGroups: Array<RawNavGroup> = [
     // Flat, because each of these keeps its own top-level namespace:
     // /major-arcana is the tableau and /correspondences/major-arcana is
     // the Keys' table, which is a table and is filed with the tables.
-    //
-    // THE WORDS OF POWER ARE THE LAST ROW (13 December 2026, the user's
-    // call), back from Practice: the names with their letters and how
-    // each is said, looked up as the rest of the Reference is, a player
-    // behind each row. The Hermetic Order of Atlantis's Reference ends
-    // with them too, so the two sites agree. Their address, /words-of-power,
-    // did not move.
     slug: 'reference',
     flat: true,
     links: [
@@ -121,7 +116,6 @@ export const navGroups: Array<RawNavGroup> = [
       { href: '/minor-arcana' },
       { href: '/cube-of-space' },
       { href: '/tree-of-life' },
-      { href: '/words-of-power' },
     ],
   },
   {
