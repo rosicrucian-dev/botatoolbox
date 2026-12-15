@@ -118,6 +118,14 @@ export default async function RecordingTranscript({
         ]}
       />
       <PageHeading>{recordingHeading(g, rec)}</PageHeading>
+      {/* What the source says about this talk ("His first lecture in a
+          year and a half…"): ours, not the speaker's, so it stands apart
+          from the transcript, whose paragraphs are numbered and timed. */}
+      {rec.note && (
+        <p className="border-l-2 border-zinc-200 pl-3 text-sm text-zinc-600 dark:border-zinc-700 dark:text-zinc-400">
+          {rec.note}
+        </p>
+      )}
       <TranscriptPlayer
         src={recordingAudioUrl(rec.audioPath)}
         durationSeconds={rec.durationSeconds}

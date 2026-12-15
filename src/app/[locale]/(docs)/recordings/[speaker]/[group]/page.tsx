@@ -173,13 +173,6 @@ function Recordings({
             <span className="truncate text-zinc-900 dark:text-zinc-100">
               {r.title}
             </span>
-            {/* What the source says beyond the date: Lotterhand's last
-                  class is "Final Talk". */}
-            {r.note && (
-              <span className="truncate text-sm text-zinc-500 dark:text-zinc-400">
-                {r.note}
-              </span>
-            )}
           </span>
           <span className="shrink-0 text-sm text-zinc-500 dark:text-zinc-400">
             {minutes(r.durationSeconds)}

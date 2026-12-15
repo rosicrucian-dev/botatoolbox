@@ -54,7 +54,8 @@ export interface Recording {
   catalogNumber?: string
   /** ISO date, where the source gives one. */
   date?: string
-  /** Anything the source said beyond the date ("Final Talk"). */
+  /** Anything the source said beyond the date ("Final Talk"), shown on
+   *  the recording's own page above the transcript, not in the lists. */
   note?: string
   /** The Major Arcana Key this one is about, where its group is not. */
   key?: number
