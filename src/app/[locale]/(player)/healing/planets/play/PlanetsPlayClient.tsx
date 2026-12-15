@@ -26,12 +26,13 @@ export interface PlanetSlideData {
   cardNum?: number
   cardSlug?: string
   cardName?: string
-  isSetup: false
 }
 
-// THE EXERCISE FROM THE START (no ?idx): the instructions, then two
-// slides a planet — its Key alone, centred on its colour, for as long as
-// the reader likes, then IAO to intone. Each plays the planet's tone.
+// THE EXERCISE FROM THE START (no ?idx): two slides a planet, from
+// Saturn — its Key alone, centred on its colour, for as long as the
+// reader likes, then IAO to intone. Each plays the planet's tone. It
+// opens on Saturn's Key at once: the instructions slide before it, with
+// its "click to continue", was taken out on 15 December 2026.
 //
 // There was a timed minute here with a breathing circle (four 16-second
 // box breaths, then IAO on its own): it was taken out on 15 December
@@ -61,22 +62,7 @@ function buildSlides(
         ]
       : [{ ...planet, step: 'iao' as Step }]
   })
-  if (!guided) return expanded
-  const setup = {
-    isSetup: true as const,
-    step: undefined,
-    label: null,
-    chakra: null,
-    glyph: null,
-    note: undefined,
-    color: undefined,
-    cardNum: undefined,
-    cardSlug: undefined,
-    cardName: undefined,
-    bgColor: undefined,
-    textColor: undefined,
-  }
-  return [setup, ...expanded]
+  return expanded
 }
 
 export function PlanetsPlayClient({
@@ -105,7 +91,7 @@ export function PlanetsPlayClient({
   const { playCurrent } = useToneOnIdx({
     note: current?.note,
     idx,
-    autoplay: guided && !current?.isSetup,
+    autoplay: guided,
   })
 
   const card = (
@@ -139,31 +125,13 @@ export function PlanetsPlayClient({
             )
           : null
       }
-      renderLeft={(slide) => {
-        if (slide.isSetup) {
-          return (
-            <div className="max-w-md space-y-3">
-              <div className="text-xl leading-relaxed md:text-2xl">
-                {t('player.healing.setup')}
-              </div>
-              <div className="pt-2 text-sm italic opacity-60">
-                <span className="pointer-coarse:hidden">
-                  {t('player.common.clickToContinue')}
-                </span>
-                <span className="hidden pointer-coarse:inline">
-                  {t('player.common.tapToContinue')}
-                </span>
-              </div>
-            </div>
-          )
-        }
-        return card(
+      renderLeft={(slide) =>
+        card(
           slide,
           'max-h-[33svh] max-w-full object-contain md:max-h-[50vh] md:max-w-[280px]',
         )
-      }}
+      }
       renderRight={(slide) => {
-        if (slide.isSetup) return null
         return (
           <div className="text-center">
             <div className="font-serif text-[min(10vh,28vw)] leading-none font-semibold md:text-[min(20vh,40vw)]">

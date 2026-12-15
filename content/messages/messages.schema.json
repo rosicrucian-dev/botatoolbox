@@ -182,9 +182,6 @@
     "player.healing.planetsTitle": {
       "type": "string"
     },
-    "player.healing.setup": {
-      "type": "string"
-    },
     "player.healing.signsTitle": {
       "type": "string"
     },

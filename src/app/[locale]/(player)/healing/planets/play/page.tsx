@@ -26,7 +26,6 @@ export default async function PlanetsPlayPage({
         cardNum: card?.num,
         cardSlug: card?.slug,
         cardName: card?.name,
-        isSetup: false as const,
       }
     })
   return <PlanetsPlayClient planets={slides} />
