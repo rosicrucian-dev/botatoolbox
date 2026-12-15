@@ -25,14 +25,23 @@ import {
 const present = existsSync('content/recordings/recordings')
 
 test(
-  'both speakers are read, each with groups',
+  'every speaker is read, each with groups',
   { skip: !present && 'recordings submodule not checked out' },
   () => {
     assert.deepEqual(
       getSpeakers().map((s) => s.id),
-      ['ann-davies', 'jason-lotterhand'],
+      ['ann-davies', 'jason-lotterhand', 'joseph-nolen'],
     )
     for (const s of getSpeakers()) assert.ok(groupsOf(s.id).length > 0, s.id)
+  },
+)
+
+test(
+  "a speaker with groupOrder 'sort' keeps the repository's order",
+  { skip: !present && 'recordings submodule not checked out' },
+  () => {
+    const sorts = groupsOf('joseph-nolen').map((g) => g.sort)
+    assert.deepEqual(sorts, [...sorts].sort((a, b) => a - b))
   },
 )
 

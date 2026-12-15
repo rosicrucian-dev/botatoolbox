@@ -26,6 +26,9 @@ export interface Speaker {
   name: string
   /** Their order in the repository. */
   sort: number
+  /** "sort": list their groups by each group's `sort`, as the repository
+   *  orders them (Joseph Nolen's: workshops, lectures, then the chants). */
+  groupOrder?: 'sort'
   /** Their years, where known. */
   dates?: string
   /** Who they were, in a sentence or two. */
@@ -104,13 +107,17 @@ function listOrder(recordings: ReadonlyArray<Recording>): Recording[] {
 }
 
 /**
- * The order a speaker's groups are listed in: the repository's where any
- * group is a Key (Lotterhand's run 0 to 21, and anything placed before them
- * by its `sort`), else alphabetically by title, as Ann Davies's series have
- * always been listed here.
+ * The order a speaker's groups are listed in: the repository's where the
+ * speaker asks for it (`groupOrder: "sort"`) or any group is a Key
+ * (Lotterhand's run 0 to 21, and anything placed before them by its
+ * `sort`), else alphabetically by title, as Ann Davies's series have always
+ * been listed here.
  */
-function groupOrder(groups: RecordingGroup[]): RecordingGroup[] {
-  if (groups.some((g) => g.key !== undefined))
+function groupOrder(
+  groups: RecordingGroup[],
+  speaker: Speaker,
+): RecordingGroup[] {
+  if (speaker.groupOrder === 'sort' || groups.some((g) => g.key !== undefined))
     return groups.sort((a, b) => a.sort - b.sort)
   return groups.sort((a, b) => natural(a.title, b.title))
 }
@@ -130,7 +137,8 @@ function load() {
   const speakers: Speaker[] = []
   const groups = new Map<string, RecordingGroup[]>()
   for (const id of dirs(CORPUS)) {
-    speakers.push(read<Speaker>(join(CORPUS, id, 'speaker.json')))
+    const speaker = read<Speaker>(join(CORPUS, id, 'speaker.json'))
+    speakers.push(speaker)
     groups.set(
       id,
       groupOrder(
@@ -138,6 +146,7 @@ function load() {
           const group = read<RecordingGroup>(join(CORPUS, id, g, 'group.json'))
           return { ...group, recordings: listOrder(group.recordings) }
         }),
+        speaker,
       ),
     )
   }
