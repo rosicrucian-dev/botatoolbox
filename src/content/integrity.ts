@@ -346,6 +346,13 @@ export function runIntegrityChecks(root: string = process.cwd()): void {
           existsSync(join(pub, rel)),
           `missing image public/${rel} for minor card "${m.slug}" (style "${style.id}")`,
         )
+        if (style.plain) {
+          const bare = `tarot/minor/${style.id}-plain/${m.slug}.jpg`
+          expect(
+            existsSync(join(pub, bare)),
+            `missing image public/${bare} for minor card "${m.slug}" (style "${style.id}", plain)`,
+          )
+        }
       }
     }
   }

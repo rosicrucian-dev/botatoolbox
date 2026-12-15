@@ -86,6 +86,7 @@ function Prompt({ prompt }: { prompt: QuizPrompt }) {
       <div className="w-40 sm:w-48">
         <MinorImage
           card={prompt}
+          plain
           alt={prompt.name}
           className="w-full rounded-sm"
         />

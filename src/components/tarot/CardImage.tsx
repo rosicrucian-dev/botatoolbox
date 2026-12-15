@@ -36,9 +36,13 @@ export function MajorImage({
 export function MinorImage({
   card,
   alt,
+  plain = false,
   ...img
 }: {
   card: Pick<MinorEntry, 'slug'>
+  // Without the key word printed on the card, where the style has such a
+  // copy: for the quizzes, whose answer it is (see tarot-styles.ts).
+  plain?: boolean
 } & ImgProps) {
   const { minorStyle } = useTarotStyle()
   const width = img.width ?? 1000
@@ -46,7 +50,7 @@ export function MinorImage({
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={minorImage(card, minorStyle)}
+      src={minorImage(card, minorStyle, plain)}
       alt={alt}
       {...img}
       width={width}

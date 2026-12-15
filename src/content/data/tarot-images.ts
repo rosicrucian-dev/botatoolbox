@@ -7,7 +7,11 @@
 // Locale-free: images are shared across languages (slugs/nums never
 // translate).
 
-import { DEFAULT_MAJOR_STYLE, DEFAULT_MINOR_STYLE } from './tarot-styles'
+import {
+  DEFAULT_MAJOR_STYLE,
+  DEFAULT_MINOR_STYLE,
+  MINOR_STYLES,
+} from './tarot-styles'
 
 import type { MinorEntry } from './minor-arcana'
 import type { TarotCard } from './tarot'
@@ -35,9 +39,16 @@ export function thumbImage(
 
 // Image URL for a minor-arcana card, in the given art style. Parallels
 // cardImage above; files live at /public/tarot/minor/<style>/<slug>.jpg.
+// `plain` asks for the copy without the key word (a quiz, where the key
+// word is the answer), at <style>-plain/, if the style has one.
 export function minorImage(
   card: Pick<MinorEntry, 'slug'>,
   style: string = DEFAULT_MINOR_STYLE,
+  plain = false,
 ): string {
-  return `/tarot/minor/${style}/${card.slug}.jpg`
+  const dir =
+    plain && MINOR_STYLES.some((s) => s.id === style && s.plain)
+      ? `${style}-plain`
+      : style
+  return `/tarot/minor/${dir}/${card.slug}.jpg`
 }

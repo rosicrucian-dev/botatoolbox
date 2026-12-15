@@ -17,6 +17,8 @@ import {
   getStages,
   getTarot,
 } from '../src/content/data/index.ts'
+import { minorImage } from '../src/content/data/tarot-images.ts'
+import { MINOR_STYLES } from '../src/content/data/tarot-styles.ts'
 import { letters, letterType } from '../src/lib/hebrew.ts'
 import { DEFAULT_LOCALE, LOCALES } from '../src/lib/locales.ts'
 import { quizHref } from '../src/lib/memorization.ts'
@@ -345,4 +347,24 @@ test('every quiz has its page, and every table page has its Quiz menu', () => {
       `${table.href} has no Quiz menu`,
     )
   }
+})
+
+// The Minor Arcana quizzes ask for the key word, and the AI Render cards
+// print it at their foot: the quiz shows the same card without it
+// (`plain`, src/content/data/tarot-styles.ts). Every other page keeps it,
+// and a style with no plain copy is shown as it is.
+test('a minor card in a quiz is the copy without its key word', () => {
+  for (const style of MINOR_STYLES) {
+    const shown = minorImage({ slug: '3-wands' }, style.id, true)
+    assert.equal(
+      shown,
+      `/tarot/minor/${style.plain ? `${style.id}-plain` : style.id}/3-wands.jpg`,
+    )
+    assert.ok(existsSync(join('public', shown)), shown)
+    assert.equal(
+      minorImage({ slug: '3-wands' }, style.id),
+      `/tarot/minor/${style.id}/3-wands.jpg`,
+    )
+  }
+  assert.ok(MINOR_STYLES.some((s) => s.plain))
 })

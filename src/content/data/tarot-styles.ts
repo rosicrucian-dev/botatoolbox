@@ -8,6 +8,7 @@
 // Directory layout:
 //   public/tarot/major/<style>/<num>-<slug>.jpg   (+ <style>/thumbs/…)
 //   public/tarot/minor/<style>/<slug>.jpg
+//   public/tarot/minor/<style>-plain/<slug>.jpg   (a style with `plain`)
 //
 // Dependency-free on purpose (no imports) so it can be shared by the data
 // helpers, the persisted store, the Settings page, and the Files registry
@@ -23,6 +24,11 @@ export interface TarotStyle {
   // 1400×2436; AI Render Keys are 1400×2394 and its minors 724×1238,
   // both framed edge to edge).
   aspectRatio: number
+  // Minor styles only: the set also exists WITHOUT ITS KEY WORDS, at
+  // public/tarot/minor/<id>-plain/, the same size. The Minor Arcana
+  // quizzes show it, because there the key word printed on the card is
+  // the answer (15 December 2026). A style without it is shown as it is.
+  plain?: boolean
 }
 
 // Width of the rendered card thumbnail, in px. Used to derive thumb heights
@@ -41,7 +47,7 @@ export const MAJOR_STYLES: ReadonlyArray<TarotStyle> = [
 // second one is again a one-line edit; the Settings page shows the
 // Minor Arcana picker only while there is more than one to pick.
 export const MINOR_STYLES: ReadonlyArray<TarotStyle> = [
-  { id: 'ai-render', label: 'AI Render', aspectRatio: 724 / 1238 },
+  { id: 'ai-render', label: 'AI Render', aspectRatio: 724 / 1238, plain: true },
 ]
 
 // Default style shown to users with no saved preference (and baked into the

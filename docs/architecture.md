@@ -500,10 +500,13 @@ The tarot art styles are listed in `src/content/data/tarot-styles.ts`, one
 registry per arcana; **AI Render is the default for both** (20 November
 2026): the cards painted by an image model after the official drawings. Its
 images (`public/tarot/major/ai-render/` with `thumbs/`,
-`public/tarot/minor/ai-render/`) are
+`public/tarot/minor/ai-render/` and `ai-render-plain/`) are
 not made by `optimize:tarot`: they are written by the deck's own tool,
 ../tarot-studio (`notes/toolbox-export.py`), and re-running that replaces them.
-Its Minors are framed as the official cards are, title boxes and no key words.
+Its Minors carry their key words in a strip at the foot (number, key word,
+the suit's sign). `ai-render-plain/` is the same 56 cards framed as the
+official cards are, without key words, and only the Minor Arcana quizzes show
+it, since there the key word is the answer (`plain` in `tarot-styles.ts`).
 The Files downloads and their previews stay the Traditional and Modern Majors
 that the zips hold.
 
