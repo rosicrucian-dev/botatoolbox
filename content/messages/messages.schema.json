@@ -179,9 +179,6 @@
     "player.healing.intoneThenTap": {
       "type": "string"
     },
-    "player.healing.meditate": {
-      "type": "string"
-    },
     "player.healing.planetsTitle": {
       "type": "string"
     },

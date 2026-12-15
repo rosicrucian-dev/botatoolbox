@@ -47,44 +47,6 @@
   --container-2xl: 40rem;
   --container-3xl: 50rem;
   --container-5xl: 66rem;
-
-  /*
-   * Box / four-fold breath — 4s inhale, 4s hold full, 4s exhale, 4s
-   * hold empty. Total cycle 16s; the Planets countdown is 64s so the
-   * visual ends exactly on the start of a new breath. Linear timing
-   * so the transitions feel like even, paced breath rather than eased
-   * ramps.
-   *
-   * The scale (0.4↔1) and opacity (0.2↔0.45) extremes below are the
-   * shared breath-circle look; the canonical values live in
-   * `src/lib/breathVisual.ts` (used by the JS-driven <BreathCircle>). A
-   * static @keyframes can't import TS, so these mirror that file by
-   * hand — keep them in sync, including the reduced-motion override in
-   * the base layer.
-   */
-  --animate-breathe: breathe 16s linear infinite;
-  @keyframes breathe {
-    0% {
-      transform: scale(0.4);
-      opacity: 0.2;
-    }
-    25% {
-      transform: scale(1);
-      opacity: 0.45;
-    }
-    50% {
-      transform: scale(1);
-      opacity: 0.45;
-    }
-    75% {
-      transform: scale(0.4);
-      opacity: 0.2;
-    }
-    100% {
-      transform: scale(0.4);
-      opacity: 0.2;
-    }
-  }
 }
 
 @layer base {
@@ -163,9 +125,6 @@
 /*
  * Reduced motion: kill decorative animation, keep function.
  *   - Page navigations snap instead of cross-fading.
- *   - The healing player's breathing circle holds its fully-expanded
- *     state instead of pulsing (it's a pacing visual; a frozen circle
- *     still shows what the timer text says).
  *   - The paragraph arrival keeps a plain wash instead of fading, so the
  *     destination is still named without movement.
  */
@@ -179,11 +138,6 @@
   ::view-transition-old(*),
   ::view-transition-new(*) {
     animation: none !important;
-  }
-
-  .animate-breathe {
-    animation: none;
-    opacity: 0.45;
   }
 }
 

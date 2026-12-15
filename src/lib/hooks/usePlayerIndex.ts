@@ -24,9 +24,8 @@ interface PlayerIndex {
 // advancing. Forgetting to prime in the click handler is what causes "no
 // sound on first slide change" bugs on iOS.
 //
-// One player (healing/planets) deliberately does NOT use this hook: its
-// idx handler must also reset breath-phase state synchronously in the
-// same update, which this fixed handler can't express.
+// The Planets healing player keeps its own idx: from the start it opens on
+// an instructions slide, and its ?idx counts planets rather than slides.
 export function usePlayerIndex({ slidesLength }: Options): PlayerIndex {
   const sp = useSearchParams()
   const raw = Number(sp.get('idx') ?? '0')

@@ -12,10 +12,10 @@ import { usePrefersReducedMotion } from '@/lib/hooks/usePrefersReducedMotion'
 
 // A configurable paced-breath circle: expands on the inhale, holds, and
 // contracts on the exhale, cycling `cycles` times before calling
-// `onComplete`. Unlike the hard-coded `animate-breathe` CSS box-breath in
-// the Healing/Planets player (a fixed 16s cycle baked into keyframe
-// percentages), each segment's duration here is arbitrary. Meant to be
-// borrowable by any page that needs a breath guide.
+// `onComplete`. Each segment's duration is arbitrary. Meant to be
+// borrowable by any page that needs a breath guide; no page uses one now
+// (the Healing/Planets player's own CSS circle was taken out on 15
+// December 2026, so as not to set the reader's breath to a pattern).
 //
 // This component is now just the markup + labels: the clock lives in
 // `useBreathSequence`, and the look (scale/opacity extremes) in

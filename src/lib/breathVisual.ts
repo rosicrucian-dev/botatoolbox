@@ -1,11 +1,9 @@
 // The visual contract for the paced-breath circle: the scale/opacity
 // extremes between the fully-exhaled and fully-inhaled states. This is the
 // single source of truth for the *look* of a breath circle, independent of
-// what drives it (a JS rAF clock in <BreathCircle> / useBreathSequence, or
-// the CSS `@keyframes breathe` box-breath used by the Healing/Planets
-// player). The CSS keyframe in `src/styles/tailwind.css` mirrors these
-// numbers by hand — a static @keyframes can't import TS — so if you change
-// them here, update that keyframe (and its reduced-motion override) to match.
+// what drives it (a JS rAF clock in <BreathCircle> / useBreathSequence).
+// The Healing/Planets player's CSS box-breath, which mirrored these numbers,
+// was taken out on 15 December 2026 with the player's breathing circle.
 export const BREATH_MIN_SCALE = 0.4 // fully exhaled
 export const BREATH_MAX_SCALE = 1 // fully inhaled
 export const BREATH_MIN_OPACITY = 0.2
