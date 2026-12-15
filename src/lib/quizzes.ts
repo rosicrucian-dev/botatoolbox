@@ -235,10 +235,10 @@ const BUILDERS: Record<string, Builder> = {
         }),
       )(slug, title, (c) => [c.keyword])
     return [
+      minor('all', 'Keywords • All suits'),
       ...suits.map((s) =>
         minor(s.suit.toLowerCase(), `Keywords • ${s.suit}`, s.suit),
       ),
-      minor('all', 'Keywords • All suits'),
     ]
   },
 

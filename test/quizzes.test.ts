@@ -47,7 +47,7 @@ test('the quizzes, by table, in the tables’ own order', () => {
           'human-faculty',
         ],
       ],
-      ['minor-arcana', ['wands', 'cups', 'swords', 'pentacles', 'all']],
+      ['minor-arcana', ['all', 'wands', 'cups', 'swords', 'pentacles']],
       ['hebrew', ['name', 'transliteration', 'meaning', 'value', 'type']],
       [
         'principles',
