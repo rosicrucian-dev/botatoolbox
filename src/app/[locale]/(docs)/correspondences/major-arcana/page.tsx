@@ -2,7 +2,7 @@ import { TableHeading } from '@/components/memorization/TableHeading'
 import { SetBreadcrumbs } from '@/components/nav/Breadcrumbs'
 import { DataTable } from '@/components/ui/DataTable'
 import { TextLink } from '@/components/ui/TextLink'
-import { getSuits, getTarot } from '@/content/data'
+import { getTarot } from '@/content/data'
 import { letters } from '@/lib/hebrew'
 import { toLocale } from '@/lib/locales'
 import { localizedMetadata } from '@/lib/nav'
@@ -13,7 +13,10 @@ export const generateMetadata = localizedMetadata(
 )
 
 // THE KEYS' TABLE — every Major Arcanum's letter, path, astrology,
-// colour, note and Intelligence, and the four suits under it.
+// colour, note and Intelligence. The suits' own table (playing card,
+// world, element, letter) sat under it until 15 December 2026, as it
+// did on the Hermetic Order of Aquarius; on both sites it now heads
+// /correspondences/minor-arcana, above the suits it summarizes.
 //
 // SEVEN COLUMNS, which is the Hermetic Order of Aquarius's cut and is
 // now this one (10 November 2026). This page carried thirteen, and the
@@ -34,7 +37,6 @@ export default async function MajorArcanaTable({
   const { locale: rawLocale } = await params
   const locale = toLocale(rawLocale)
   const { cards } = getTarot(locale)
-  const { suits } = getSuits(locale)
   return (
     <article className="space-y-8">
       <SetBreadcrumbs
@@ -72,22 +74,6 @@ export default async function MajorArcanaTable({
           c.intelligence,
         ])}
       />
-
-      <section className="space-y-4">
-        <h2 className="text-xl font-semibold text-zinc-900 dark:text-zinc-100">
-          Suits
-        </h2>
-        <DataTable
-          head={['Tarot', 'Playing card', 'World', 'Element', 'Letter']}
-          rows={suits.map((s) => [
-            s.tarot,
-            s.playingCard,
-            s.world,
-            s.element,
-            s.letter,
-          ])}
-        />
-      </section>
     </article>
   )
 }
