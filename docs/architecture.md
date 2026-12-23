@@ -168,6 +168,10 @@ rosicrucian.dev's and the Hermetic Order of Aquarius's lists are theirs.
 What each book is (its title and author) is that repository's
 catalog, snapshotted into `src/lib/books-catalog.json` by
 `npm run sync:books` and committed, so a build never needs the network.
+The Books page shows the year of the source edition in its own column.
+`src/lib/booksCatalog.ts` reads it from dated edition IDs such as `1927`
+and `1887-vaughan-waite`. Undated typescripts have a blank year. The
+catalog's `published` field dates the modern PDFs.
 Where a title alone would pass for another book, `TITLE_QUALIFIERS` in
 `books.ts` adds a word after it on the list (`The True and Invisible
 Rosicrucian Order • Original Edition`); the catalog's title is left as the

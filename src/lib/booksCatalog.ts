@@ -19,6 +19,8 @@ const CatalogBookSchema = z.object({
 })
 
 export interface ListedBook extends z.infer<typeof CatalogBookSchema> {
+  /** The source edition's year, when known. */
+  year?: string
   /** The edition for screens: a 6 × 8.5in page, for a tablet or computer. */
   screenUrl: string
   /** The edition for printing, on US Letter. */
@@ -39,6 +41,9 @@ export const books: ReadonlyArray<ListedBook> = BOOK_FILES.map((file) => {
   const qualifier = TITLE_QUALIFIERS[file]
   return {
     ...entry,
+    // Dated edition IDs are a year with optional labels (1887-vaughan-waite).
+    // The catalog's 'published' field dates the modern PDFs.
+    year: /^(\d{4})(?:-[a-z]+)*$/.exec(entry.edition)?.[1],
     title: qualifier ? `${entry.title} • ${qualifier}` : entry.title,
     screenUrl: PDF_BASE_URL + entry.pdfs.screen,
     printUrl: PDF_BASE_URL + entry.pdfs.print,

@@ -3,7 +3,7 @@
 // Rosicrucian Developers publishes public-domain texts and texts used
 // by permission. The books repository (github.com/rosicrucian-dev/books)
 // keeps the Markdown sources. Its release workflow sets each book as
-// two PDFs each, one for screens (a 6 × 8.5in page) and one for printing
+// two PDFs, one for screens (a 6 × 8.5in page) and one for printing
 // (US Letter), published to pdf.rosicrucian.dev on every push there.
 // Nothing of a book is stored here: the PDFs stay on that host, and what
 // each book IS (its title and author) is the repository's catalog,
@@ -42,7 +42,7 @@ export const BOOK_FILES: ReadonlyArray<string> = [
  *  title stays the book's title (it is set on the PDF's title page). */
 export const TITLE_QUALIFIERS: Readonly<Record<string, string>> = {
   'true-and-invisible-rosicrucian-order-1927': 'Original Edition',
-  'true-and-invisible-rosicrucian-order-1933': 'Third Edition (1933)',
+  'true-and-invisible-rosicrucian-order-1933': 'Third Edition',
 }
 
 export const PDF_BASE_URL = 'https://pdf.rosicrucian.dev/'
