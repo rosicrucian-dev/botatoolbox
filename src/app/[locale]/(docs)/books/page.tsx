@@ -5,12 +5,10 @@ import { localizedMetadata } from '@/lib/nav'
 
 export const generateMetadata = localizedMetadata('Books', '/books')
 
-// THE BOOKS (2 December 2026): Rosicrucian Developers' editions of the
-// public-domain texts, as PDFs. The other half of the Archive: the Archive
-// is each document as it survived, the nearest thing to the primary
-// source; a Book is a text set fresh from a named edition to be read. So
-// a work can be on both shelves (The Life Power, the 1919 Thirty-Two
-// Paths), and that is meant.
+// THE BOOKS (2 December 2026): Rosicrucian Developers' editions of texts
+// in the public domain or published by permission, as PDFs.
+// The Archive presents the original documents. Books offers new
+// typesettings of named editions. A work can appear on both shelves.
 //
 // Which books, and in what order, is src/lib/books.ts; what each one is
 // comes from the books repository's catalog (src/lib/booksCatalog.ts).

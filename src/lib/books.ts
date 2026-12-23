@@ -1,8 +1,8 @@
 // THE BOOKS TOOLBOX LISTS (2 December 2026), at /books, a Library row.
 //
-// The books are Rosicrucian Developers' own editions: public-domain texts
-// kept as Markdown in the books repository
-// (github.com/rosicrucian-dev/books) and set by its release workflow as
+// Rosicrucian Developers publishes public-domain texts and texts used
+// by permission. The books repository (github.com/rosicrucian-dev/books)
+// keeps the Markdown sources. Its release workflow sets each book as
 // two PDFs each, one for screens (a 6 × 8.5in page) and one for printing
 // (US Letter), published to pdf.rosicrucian.dev on every push there.
 // Nothing of a book is stored here: the PDFs stay on that host, and what
@@ -31,6 +31,7 @@ export const BOOK_FILES: ReadonlyArray<string> = [
   'oracle-of-tarot',
   'school-of-ageless-wisdom',
   'true-and-invisible-rosicrucian-order-1927',
+  'true-and-invisible-rosicrucian-order-1933',
   'gematria-notebooks',
 ]
 
@@ -41,6 +42,7 @@ export const BOOK_FILES: ReadonlyArray<string> = [
  *  title stays the book's title (it is set on the PDF's title page). */
 export const TITLE_QUALIFIERS: Readonly<Record<string, string>> = {
   'true-and-invisible-rosicrucian-order-1927': 'Original Edition',
+  'true-and-invisible-rosicrucian-order-1933': 'Third Edition (1933)',
 }
 
 export const PDF_BASE_URL = 'https://pdf.rosicrucian.dev/'
