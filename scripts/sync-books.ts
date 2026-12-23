@@ -16,16 +16,10 @@ import { BOOK_FILES, BOOKS_CATALOG_URL } from '../src/lib/books.ts'
 const OUT = join('src', 'lib', 'books-catalog.json')
 
 // What the page shows; the catalog carries more (imprint, contents, …).
-const KEEP = [
-  'work',
-  'edition',
-  'title',
-  'author',
-  'pdfs',
-] as const
+const KEEP = ['name', 'work', 'edition', 'title', 'author', 'pdfs'] as const
 
 interface CatalogBook {
-  pdfs: { print: string; screen: string }
+  name: string
   [key: string]: unknown
 }
 
@@ -37,8 +31,8 @@ const catalog = (
 ) as { books: Array<CatalogBook> }
 
 const books = BOOK_FILES.map((file) => {
-  const entry = catalog.books.find((b) => b.pdfs.print === `${file}.pdf`)
-  if (!entry) throw new Error(`the catalog has no ${file}.pdf`)
+  const entry = catalog.books.find((b) => b.name === file)
+  if (!entry) throw new Error(`the catalog has no entry for ${file}`)
   return Object.fromEntries(
     KEEP.filter((k) => entry[k] !== undefined).map((k) => [k, entry[k]]),
   )

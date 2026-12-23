@@ -1,103 +1,113 @@
 {
   "books": [
     {
+      "name": "chaldean-oracles-1895-westcott",
       "work": "chaldean-oracles",
       "edition": "1895-westcott",
       "title": "The Chaldæan Oracles of Zoroaster",
       "author": "Collectanea Hermetica, Volume VI",
       "pdfs": {
-        "print": "chaldean-oracles-1895-westcott.pdf",
-        "screen": "chaldean-oracles-1895-westcott-screen.pdf"
+        "screen": "chaldean-oracles-1895-westcott.pdf",
+        "print": "chaldean-oracles-1895-westcott-print.pdf"
       }
     },
     {
+      "name": "cloud-upon-the-sanctuary-1909-de-steiger",
       "work": "cloud-upon-the-sanctuary",
       "edition": "1909-de-steiger",
       "title": "The Cloud upon the Sanctuary",
       "author": "Karl von Eckartshausen",
       "pdfs": {
-        "print": "cloud-upon-the-sanctuary-1909-de-steiger.pdf",
-        "screen": "cloud-upon-the-sanctuary-1909-de-steiger-screen.pdf"
+        "screen": "cloud-upon-the-sanctuary-1909-de-steiger.pdf",
+        "print": "cloud-upon-the-sanctuary-1909-de-steiger-print.pdf"
       }
     },
     {
+      "name": "confessio-fraternitatis-1887-vaughan-waite",
       "work": "confessio-fraternitatis",
       "edition": "1887-vaughan-waite",
       "title": "Confessio Fraternitatis",
       "author": "Rosicrucian Manifestos",
       "pdfs": {
-        "print": "confessio-fraternitatis-1887-vaughan-waite.pdf",
-        "screen": "confessio-fraternitatis-1887-vaughan-waite-screen.pdf"
+        "screen": "confessio-fraternitatis-1887-vaughan-waite.pdf",
+        "print": "confessio-fraternitatis-1887-vaughan-waite-print.pdf"
       }
     },
     {
+      "name": "fama-fraternitatis-1887-vaughan-waite",
       "work": "fama-fraternitatis",
       "edition": "1887-vaughan-waite",
       "title": "Fama Fraternitatis",
       "author": "Rosicrucian Manifestos",
       "pdfs": {
-        "print": "fama-fraternitatis-1887-vaughan-waite.pdf",
-        "screen": "fama-fraternitatis-1887-vaughan-waite-screen.pdf"
+        "screen": "fama-fraternitatis-1887-vaughan-waite.pdf",
+        "print": "fama-fraternitatis-1887-vaughan-waite-print.pdf"
       }
     },
     {
+      "name": "kybalion-1908",
       "work": "kybalion",
       "edition": "1908",
       "title": "The Kybalion",
       "author": "Three Initiates",
       "pdfs": {
-        "print": "kybalion-1908.pdf",
-        "screen": "kybalion-1908-screen.pdf"
+        "screen": "kybalion-1908.pdf",
+        "print": "kybalion-1908-print.pdf"
       }
     },
     {
+      "name": "oracle-of-tarot",
       "work": "oracle-of-tarot",
       "edition": "typescript",
       "title": "The Oracle of Tarot",
       "author": "Paul Foster Case",
       "pdfs": {
-        "print": "oracle-of-tarot.pdf",
-        "screen": "oracle-of-tarot-screen.pdf"
+        "screen": "oracle-of-tarot.pdf",
+        "print": "oracle-of-tarot-print.pdf"
       }
     },
     {
+      "name": "school-of-ageless-wisdom",
       "work": "school-of-ageless-wisdom",
       "edition": "typescript",
       "title": "The School of Ageless Wisdom",
       "author": "Paul Foster Case",
       "pdfs": {
-        "print": "school-of-ageless-wisdom.pdf",
-        "screen": "school-of-ageless-wisdom-screen.pdf"
+        "screen": "school-of-ageless-wisdom.pdf",
+        "print": "school-of-ageless-wisdom-print.pdf"
       }
     },
     {
+      "name": "true-and-invisible-rosicrucian-order-1927",
       "work": "true-and-invisible-rosicrucian-order",
       "edition": "1927",
       "title": "The True and Invisible Rosicrucian Order",
       "author": "Paul Case",
       "pdfs": {
-        "print": "true-and-invisible-rosicrucian-order-1927.pdf",
-        "screen": "true-and-invisible-rosicrucian-order-1927-screen.pdf"
+        "screen": "true-and-invisible-rosicrucian-order-1927.pdf",
+        "print": "true-and-invisible-rosicrucian-order-1927-print.pdf"
       }
     },
     {
+      "name": "true-and-invisible-rosicrucian-order-1933",
       "work": "true-and-invisible-rosicrucian-order",
       "edition": "1933",
       "title": "The True and Invisible Rosicrucian Order",
       "author": "Paul Foster Case",
       "pdfs": {
-        "print": "true-and-invisible-rosicrucian-order-1933.pdf",
-        "screen": "true-and-invisible-rosicrucian-order-1933-screen.pdf"
+        "screen": "true-and-invisible-rosicrucian-order-1933.pdf",
+        "print": "true-and-invisible-rosicrucian-order-1933-print.pdf"
       }
     },
     {
+      "name": "gematria-notebooks",
       "work": "gematria-notebooks",
       "edition": "2009-compilation",
       "title": "The Gematria Notebooks of Paul Foster Case",
       "author": "Paul Foster Case",
       "pdfs": {
-        "print": "gematria-notebooks.pdf",
-        "screen": "gematria-notebooks-screen.pdf"
+        "screen": "gematria-notebooks.pdf",
+        "print": "gematria-notebooks-print.pdf"
       }
     }
   ]

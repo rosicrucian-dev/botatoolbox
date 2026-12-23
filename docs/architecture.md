@@ -159,10 +159,11 @@ unknown) and its format, read from the file's extension.
 The Books (2 December 2026) are the other half of the Archive: the
 Archive is each document as it survived, the nearest to a primary source,
 and a Book is Rosicrucian Developers' edition of a text, set from a named
-printing to be read, so one work may be on both shelves. They are PDFs
-on `pdf.rosicrucian.dev`, two per book (screen and print), built and
-uploaded by the books repository (`../books`) on every push; nothing of a
-book is stored here. `src/lib/books.ts` is the hand-edited list of which
+printing to be read, so one work may be on both shelves. Each row has
+one Download link to the default PDF on `pdf.rosicrucian.dev`. The site
+matches each book by the catalog's stable `name` and links to `pdfs.screen`.
+The books repository builds and hosts the files.
+`src/lib/books.ts` is the hand-edited list of which
 published books toolbox shows and in what order, the site's own choice as
 rosicrucian.dev's and the Hermetic Order of Aquarius's lists are theirs.
 What each book is (its title and author) is that repository's

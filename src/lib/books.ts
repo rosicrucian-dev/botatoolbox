@@ -2,9 +2,8 @@
 //
 // Rosicrucian Developers publishes public-domain texts and texts used
 // by permission. The books repository (github.com/rosicrucian-dev/books)
-// keeps the Markdown sources. Its release workflow sets each book as
-// two PDFs, one for screens (a 6 × 8.5in page) and one for printing
-// (US Letter), published to pdf.rosicrucian.dev on every push there.
+// keeps the Markdown sources and publishes the default PDF for each
+// book at pdf.rosicrucian.dev.
 // Nothing of a book is stored here: the PDFs stay on that host, and what
 // each book IS (its title and author) is the repository's catalog,
 // snapshotted into ./books-catalog.json by `npm run sync:books`.
@@ -14,13 +13,13 @@
 // rosicrucian.dev's (../website, src/lib/books.ts) and the Hermetic Order
 // of Aquarius's (src/data/books.json) are theirs; it began as a copy of
 // rosicrucian.dev's seven. To add a book: publish it in the books
-// repository (its publication.json), add its print PDF's name here, then
+// repository (its publication.json), add its catalog name here, then
 // `npm run sync:books`.
 //
 // Dependency-free (pure literals): scripts/sync-books.ts imports it under
 // plain node.
 
-/** Each book by its print PDF's name, without `.pdf`: the work, and the
+/** Each book by its stable catalog name: the work, and the
  *  edition where the work has more than one (the repository's rule). */
 export const BOOK_FILES: ReadonlyArray<string> = [
   'chaldean-oracles-1895-westcott',

@@ -12,13 +12,10 @@ export const generateMetadata = localizedMetadata('Books', '/books')
 //
 // Which books, and in what order, is src/lib/books.ts; what each one is
 // comes from the books repository's catalog (src/lib/booksCatalog.ts).
-// The PDFs are on pdf.rosicrucian.dev, so the links are plain <a>s and
-// not LocaleLinks. A row is not one link, as an Archive row is, because a
-// book has two PDFs: one for screens, one for printing.
-//
-// Year and PDF stay aligned with their headings, even on undated rows.
+// The PDF links go straight to the shared host. Empty years keep their
+// column so that the downloads align with the header.
 const GRID =
-  'grid grid-cols-[minmax(0,1fr)_3rem_3.5rem] items-baseline gap-x-3 sm:grid-cols-[minmax(0,1fr)_5rem_9rem] sm:gap-x-6'
+  'grid grid-cols-[minmax(0,1fr)_3rem_4.75rem] items-baseline gap-x-3 sm:grid-cols-[minmax(0,1fr)_5rem_6rem] sm:gap-x-6'
 
 const PDF_LINK =
   'text-sm font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-4 transition hover:decoration-zinc-900 dark:text-zinc-100 dark:decoration-zinc-600 dark:hover:decoration-zinc-100'
@@ -38,7 +35,7 @@ export default function Books() {
         </div>
         <ul className="divide-y divide-zinc-200 dark:divide-zinc-800">
           {books.map((book) => (
-            <li key={book.pdfs.print} className={`${GRID} py-3`}>
+            <li key={book.name} className={`${GRID} py-3`}>
               <div className="space-y-0.5 wrap-anywhere">
                 <p className="font-medium text-zinc-900 dark:text-zinc-100">
                   {book.title}
@@ -50,22 +47,13 @@ export default function Books() {
               <span className="text-sm text-zinc-600 tabular-nums dark:text-zinc-400">
                 {book.year}
               </span>
-              <div className="flex flex-col items-start gap-2 sm:flex-row sm:gap-4">
-                <a
-                  href={book.screenUrl}
-                  className={PDF_LINK}
-                  aria-label={`${book.title}, PDF for screens`}
-                >
-                  Screen
-                </a>
-                <a
-                  href={book.printUrl}
-                  className={PDF_LINK}
-                  aria-label={`${book.title}, PDF for printing`}
-                >
-                  Print
-                </a>
-              </div>
+              <a
+                href={book.pdfUrl}
+                className={`${PDF_LINK} justify-self-start`}
+                aria-label={`Download ${book.title} (PDF)`}
+              >
+                Download
+              </a>
             </li>
           ))}
         </ul>

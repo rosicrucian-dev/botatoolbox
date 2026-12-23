@@ -11,20 +11,18 @@ import { BOOK_FILES, PDF_BASE_URL, TITLE_QUALIFIERS } from './books'
 import snapshot from './books-catalog.json'
 
 const CatalogBookSchema = z.object({
+  name: z.string(),
   work: z.string(),
   edition: z.string(),
   title: z.string(),
   author: z.string(),
-  pdfs: z.object({ print: z.string(), screen: z.string() }),
+  pdfs: z.object({ screen: z.string() }),
 })
 
 export interface ListedBook extends z.infer<typeof CatalogBookSchema> {
   /** The source edition's year, when known. */
   year?: string
-  /** The edition for screens: a 6 × 8.5in page, for a tablet or computer. */
-  screenUrl: string
-  /** The edition for printing, on US Letter. */
-  printUrl: string
+  pdfUrl: string
 }
 
 const catalog = z
@@ -32,7 +30,7 @@ const catalog = z
   .parse(snapshot).books
 
 export const books: ReadonlyArray<ListedBook> = BOOK_FILES.map((file) => {
-  const entry = catalog.find((b) => b.pdfs.print === `${file}.pdf`)
+  const entry = catalog.find((b) => b.name === file)
   if (!entry) {
     throw new Error(
       `src/lib/books.ts lists ${file}, which src/lib/books-catalog.json lacks: run npm run sync:books`,
@@ -45,7 +43,6 @@ export const books: ReadonlyArray<ListedBook> = BOOK_FILES.map((file) => {
     // The catalog's 'published' field dates the modern PDFs.
     year: /^(\d{4})(?:-[a-z]+)*$/.exec(entry.edition)?.[1],
     title: qualifier ? `${entry.title} • ${qualifier}` : entry.title,
-    screenUrl: PDF_BASE_URL + entry.pdfs.screen,
-    printUrl: PDF_BASE_URL + entry.pdfs.print,
+    pdfUrl: PDF_BASE_URL + entry.pdfs.screen,
   }
 })
