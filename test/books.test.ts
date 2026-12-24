@@ -10,16 +10,17 @@ test('each book has one default download at its permanent address', () => {
     BOOK_FILES,
   )
   for (const book of books) {
+    if (book.year !== undefined) assert.match(book.year, /^\d{4}$/)
     assert.equal(book.pdfUrl, `${PDF_BASE_URL}${book.name}.pdf`)
   }
 })
 
-test('the collected serial has its own date range and a single screen PDF', () => {
+test('the collected serial shows its first year and a single screen PDF', () => {
   const serial = books.find(
     (book) => book.name === 'law-of-chemical-equilibrium',
   )
   assert.ok(serial)
-  assert.equal(serial.year, '1909–1910')
+  assert.equal(serial.year, '1909')
   assert.equal(
     serial.title,
     'The Law of Chemical Equilibrium • Collected Articles',

@@ -14,7 +14,7 @@ export const generateMetadata = localizedMetadata('Books', '/books')
 // comes from the books repository's catalog (src/lib/booksCatalog.ts).
 // Each row links directly to the hosted PDF, like the documents in Archive.
 const GRID =
-  'grid grid-cols-[minmax(0,1fr)_5.25rem] items-baseline gap-x-3 sm:gap-x-6'
+  'grid grid-cols-[minmax(0,1fr)_3rem] items-baseline gap-x-3 sm:grid-cols-[minmax(0,1fr)_5rem] sm:gap-x-6'
 
 const ROW = `${GRID} -mx-2 rounded-sm px-2 py-3 transition hover:bg-zinc-50 dark:hover:bg-zinc-800/50`
 
@@ -43,7 +43,7 @@ export default function Books() {
                     {book.author}
                   </p>
                 </div>
-                <span className="text-sm whitespace-nowrap text-zinc-600 tabular-nums dark:text-zinc-400">
+                <span className="text-sm text-zinc-600 tabular-nums dark:text-zinc-400">
                   {book.year}
                 </span>
               </a>

@@ -46,10 +46,9 @@ export const TITLE_QUALIFIERS: Readonly<Record<string, string>> = {
   'true-and-invisible-rosicrucian-order-1933': 'Third Edition',
 }
 
-/** The dated New Thought issues span two years. The PDF identifies
- * the 1922 reprints used for the first two articles separately. */
+/** Use the first documented year for serials whose edition ID has no date. */
 export const YEAR_LABELS: Readonly<Record<string, string>> = {
-  'law-of-chemical-equilibrium': '1909–1910',
+  'law-of-chemical-equilibrium': '1909',
 }
 
 export const PDF_BASE_URL = 'https://pdf.rosicrucian.dev/'

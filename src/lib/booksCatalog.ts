@@ -25,7 +25,7 @@ const CatalogBookSchema = z.object({
 })
 
 export interface ListedBook extends z.infer<typeof CatalogBookSchema> {
-  /** The source edition’s year or range, when known. */
+  /** The first year of the source edition, when known. */
   year?: string
   pdfUrl: string
 }
