@@ -56,6 +56,17 @@
       }
     },
     {
+      "name": "law-of-chemical-equilibrium",
+      "work": "law-of-chemical-equilibrium",
+      "edition": "collected",
+      "title": "The Law of Chemical Equilibrium",
+      "author": "Paul F. Case",
+      "pdfs": {
+        "screen": "law-of-chemical-equilibrium.pdf",
+        "print": "law-of-chemical-equilibrium-print.pdf"
+      }
+    },
+    {
       "name": "oracle-of-tarot",
       "work": "oracle-of-tarot",
       "edition": "typescript",

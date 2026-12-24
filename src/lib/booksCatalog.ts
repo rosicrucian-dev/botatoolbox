@@ -7,7 +7,12 @@
 
 import { z } from 'zod'
 
-import { BOOK_FILES, PDF_BASE_URL, TITLE_QUALIFIERS } from './books'
+import {
+  BOOK_FILES,
+  PDF_BASE_URL,
+  TITLE_QUALIFIERS,
+  YEAR_LABELS,
+} from './books'
 import snapshot from './books-catalog.json'
 
 const CatalogBookSchema = z.object({
@@ -20,7 +25,7 @@ const CatalogBookSchema = z.object({
 })
 
 export interface ListedBook extends z.infer<typeof CatalogBookSchema> {
-  /** The source edition's year, when known. */
+  /** The source edition’s year or range, when known. */
   year?: string
   pdfUrl: string
 }
@@ -41,7 +46,7 @@ export const books: ReadonlyArray<ListedBook> = BOOK_FILES.map((file) => {
     ...entry,
     // Dated edition IDs are a year with optional labels (1887-vaughan-waite).
     // The catalog's 'published' field dates the modern PDFs.
-    year: /^(\d{4})(?:-[a-z]+)*$/.exec(entry.edition)?.[1],
+    year: YEAR_LABELS[file] ?? /^(\d{4})(?:-[a-z]+)*$/.exec(entry.edition)?.[1],
     title: qualifier ? `${entry.title} • ${qualifier}` : entry.title,
     pdfUrl: PDF_BASE_URL + entry.pdfs.screen,
   }

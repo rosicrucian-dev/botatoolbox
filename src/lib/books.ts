@@ -27,6 +27,7 @@ export const BOOK_FILES: ReadonlyArray<string> = [
   'confessio-fraternitatis-1887-vaughan-waite',
   'fama-fraternitatis-1887-vaughan-waite',
   'kybalion-1908',
+  'law-of-chemical-equilibrium',
   'oracle-of-tarot',
   'school-of-ageless-wisdom',
   'true-and-invisible-rosicrucian-order-1927',
@@ -40,8 +41,15 @@ export const BOOK_FILES: ReadonlyArray<string> = [
  *  enlarged editions that kept its name. Toolbox's own: the catalog's
  *  title stays the book's title (it is set on the PDF's title page). */
 export const TITLE_QUALIFIERS: Readonly<Record<string, string>> = {
+  'law-of-chemical-equilibrium': 'Collected Articles',
   'true-and-invisible-rosicrucian-order-1927': 'Original Edition',
   'true-and-invisible-rosicrucian-order-1933': 'Third Edition',
+}
+
+/** The dated New Thought issues span two years. The PDF identifies
+ * the 1922 reprints used for the first two articles separately. */
+export const YEAR_LABELS: Readonly<Record<string, string>> = {
+  'law-of-chemical-equilibrium': '1909–1910',
 }
 
 export const PDF_BASE_URL = 'https://pdf.rosicrucian.dev/'
