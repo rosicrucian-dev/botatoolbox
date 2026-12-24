@@ -151,16 +151,16 @@ Recordings and the Texts. The Archive (2 December 2026) is the old documents tha
 were the Archive section of `/files`; they are still `files.json`
 entries, and `getFiles` hands them to `/archive` as `archive` and keeps
 them out of the sections `/files` lists, matching on the English
-`section` because the field is translatable. It is a catalogue, oldest
-first: each row shows the year of the document's `date` (optional in `files.json`,
-YYYY[-MM[-DD]], the date of the document and not of the scan; blank when
-unknown) and its format, read from the file's extension.
+`section` because the field is translatable. Archive rows sort alphabetically
+by the displayed title in each locale. Each row shows the document's year
+from the optional `date` field in `files.json` (YYYY[-MM[-DD]]) and the
+format from the file extension. Unknown years stay blank.
 
 The Books (2 December 2026) are the other half of the Archive: the
 Archive is each document as it survived, the nearest to a primary source,
 and a Book is Rosicrucian Developers' edition of a text, set from a named
-printing to be read, so one work may be on both shelves. Each row has
-one Download link to the default PDF on `pdf.rosicrucian.dev`. The site
+printing to be read, so one work may be on both shelves. Each book's
+entire row links to its default PDF on `pdf.rosicrucian.dev`. The site
 matches each book by the catalog's stable `name` and links to `pdfs.screen`.
 The books repository builds and hosts the files.
 `src/lib/books.ts` is the hand-edited list of which

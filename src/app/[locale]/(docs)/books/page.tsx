@@ -12,13 +12,11 @@ export const generateMetadata = localizedMetadata('Books', '/books')
 //
 // Which books, and in what order, is src/lib/books.ts; what each one is
 // comes from the books repository's catalog (src/lib/booksCatalog.ts).
-// The PDF links go straight to the shared host. Empty years keep their
-// column so that the downloads align with the header.
+// Each row links directly to the hosted PDF, like the documents in Archive.
 const GRID =
-  'grid grid-cols-[minmax(0,1fr)_3rem_4.75rem] items-baseline gap-x-3 sm:grid-cols-[minmax(0,1fr)_5rem_6rem] sm:gap-x-6'
+  'grid grid-cols-[minmax(0,1fr)_3rem] items-baseline gap-x-3 sm:grid-cols-[minmax(0,1fr)_5rem] sm:gap-x-6'
 
-const PDF_LINK =
-  'text-sm font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-4 transition hover:decoration-zinc-900 dark:text-zinc-100 dark:decoration-zinc-600 dark:hover:decoration-zinc-100'
+const ROW = `${GRID} -mx-2 rounded-sm px-2 py-3 transition hover:bg-zinc-50 dark:hover:bg-zinc-800/50`
 
 export default function Books() {
   return (
@@ -31,28 +29,23 @@ export default function Books() {
         >
           <span>Title</span>
           <span>Year</span>
-          <span>PDF</span>
         </div>
         <ul className="divide-y divide-zinc-200 dark:divide-zinc-800">
           {books.map((book) => (
-            <li key={book.name} className={`${GRID} py-3`}>
-              <div className="space-y-0.5 wrap-anywhere">
-                <p className="font-medium text-zinc-900 dark:text-zinc-100">
-                  {book.title}
-                </p>
-                <p className="text-sm text-zinc-600 dark:text-zinc-400">
-                  {book.author}
-                </p>
-              </div>
-              <span className="text-sm text-zinc-600 tabular-nums dark:text-zinc-400">
-                {book.year}
-              </span>
-              <a
-                href={book.pdfUrl}
-                className={`${PDF_LINK} justify-self-start`}
-                aria-label={`Download ${book.title} (PDF)`}
-              >
-                Download
+            <li key={book.name}>
+              <a href={book.pdfUrl} className={ROW}>
+                <div className="space-y-0.5 wrap-anywhere">
+                  <p className="font-medium text-zinc-900 dark:text-zinc-100">
+                    {book.title}
+                    <span className="sr-only"> (PDF)</span>
+                  </p>
+                  <p className="text-sm text-zinc-600 dark:text-zinc-400">
+                    {book.author}
+                  </p>
+                </div>
+                <span className="text-sm text-zinc-600 tabular-nums dark:text-zinc-400">
+                  {book.year}
+                </span>
               </a>
             </li>
           ))}

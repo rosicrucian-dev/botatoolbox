@@ -14,13 +14,8 @@ export const generateMetadata = localizedMetadata('Archive', '/archive')
 // one `direct`: a plain link to the asset on the CDN, which the browser
 // opens inline, so it is an <a> and not a LocaleLink.
 //
-// A CATALOGUE, NOT A BARE LIST: a museum collection seen over time, so
-// each row carries what a reader of old documents asks first — when it
-// is from, and what it is. Oldest first (getFiles sorts), the undated
-// last with the Date cell left empty. The columns are a grid on every row, header included, so a
-// further column (an author, a source) is one more track and one more
-// cell. Format is read from the file's extension, never stored: the
-// data repository keeps nothing derived.
+// getFiles sorts by the displayed title. Undated documents keep a blank
+// Date cell. The file extension determines the format.
 
 const GRID =
   'grid grid-cols-[minmax(0,1fr)_5.5rem_3.5rem] items-baseline gap-x-4 sm:grid-cols-[minmax(0,1fr)_7rem_4rem]'

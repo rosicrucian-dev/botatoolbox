@@ -62,18 +62,10 @@ export const getFiles = defineLocalized((locale) => {
 
   const fileBySlug = byKey(files, 'slug', 'file.slug')
 
-  // The /archive page's list, oldest first: a collection read over
-  // time. A dated entry sorts by its `date` (YYYY[-MM[-DD]], so a plain
-  // string compare is chronological, and a bare year goes before the
-  // months of that year); the undated follow, in manifest order (the
-  // sort is stable).
+  // Sort the Archive by the title readers see in the selected language.
   const archive = files
     .filter((f) => archiveSlugs.has(f.slug))
-    .toSorted((a, b) =>
-      a.date && b.date
-        ? a.date.localeCompare(b.date)
-        : Number(!a.date) - Number(!b.date),
-    )
+    .toSorted((a, b) => a.name.localeCompare(b.name, locale))
 
   // Stable section ordering for the /files index (insertion order of
   // first occurrence in `files`). The Archive is not one of them: it has
